@@ -16,6 +16,9 @@ from ingest.criteria import split_criteria
 from ingest.parse import Trial, parse_study
 
 URL = os.environ.get("TEST_DATABASE_URL")
+if os.environ.get("CI") and not URL:
+    # In CI these tests must run, never skip: a green run proves the database code works.
+    raise RuntimeError("TEST_DATABASE_URL must be set in CI")
 pytestmark = pytest.mark.skipif(not URL, reason="TEST_DATABASE_URL not set")
 
 
