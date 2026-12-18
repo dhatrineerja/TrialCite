@@ -1,0 +1,30 @@
+# TrialCite development log
+
+One entry per working session, newest first.
+
+## 2026-12-18
+
+- Did:
+  - Re-ran the hosting test locally from a fresh venv: 5 of 5 checks pass; 380 MB memory; search about 2.3 s, nearly all of it reranking; startup 48.5 s.
+  - Ran Part 2 on a private free ZeroGPU Space: 5 of 5 checks pass; search 0.48 s on the server, 1.2-1.5 s round trip; 22 s to answer after a restart; no GPU quota used. Wrote ADR-0011 (accepted: ZeroGPU Space, HF PRO as fallback) and deleted the test Space.
+  - Recorded Groq, Gemini and Kaggle free-tier limits from the owner's accounts (DATA.md, Sections 6 and 10).
+  - Re-read the NIST licence page and the TREC 2022 page for ADR-0002.
+  - Wrote ADR-0001 (breast cancer scope), ADR-0002 (TREC benchmark and terms) and ADR-0012 (LLM fallback); the owner accepted all three. ADR-0001 now states that the code stays disease-agnostic. ADR-0012 was revised the same day: Gemini Flash Lite is a live backup after Groq, except for EEA, Swiss, UK or unknown-country visitors (~15 → ~115 searches a day).
+  - Counted recruiting trials for wider scopes (65,331 in total; 18,927 cancer) and wrote the widening path into ADR-0001: four levels, design rules for Stage 1, and a new stretch Stage 9 (all cancer, `v1.1-oncology`) in PLAN.md.
+  - Wrote `docs/SAFETY.md`.
+  - Added the repository layout, `pyproject.toml` (ruff, mypy, pytest), a placeholder test and the CI workflow.
+- Learned:
+  - Groq's free plan allows only 100 requests and 200K tokens per day per model. One LLM call per rule is not possible; the matcher must check all of a trial's rules in one call, and the benchmark can't run on the free plan in one go. Groq's Llama chat models are enterprise-only, so the free models are gpt-oss-120b, gpt-oss-20b and qwen3.8-27b.
+  - Gemini's Flash models allow only 20 requests a day, but Gemma 4 through the Gemini API allows 14.4K, which makes it the practical choice for offline benchmark runs (ADR-0012).
+  - Kaggle gives 30 GPU hours, enough for Stage 4 extraction and for building the 2021 benchmark index.
+  - The NIST licence page could only be read in fragments by the fetch tool; the owner copied the full wording into ADR-0002 by hand. It asks that anyone distributing NIST data include a set statement, so NIST files stay out of the repo and are downloaded by scripts.
+  - On ZeroGPU, `PORT` is 7861 and already taken by the platform; the app must listen on `GRADIO_SERVER_PORT` or 7860. `gradio_client` 2.0 renamed `hf_token` to `token`.
+- Blocked on: nothing.
+- Next: push so CI runs on GitHub; checkpoint note; tag `v0.0-groundwork`.
+
+## 2026-12-17
+
+- Did: Wrote the build plan, pitch and data checks; ran Part 1 of the ZeroGPU hosting test locally (5 of 5 checks pass).
+- Learned: Free Hugging Face accounts can no longer create Docker Spaces; Gemini's free tier can't serve EEA, Swiss or UK users.
+- Blocked on: nothing.
+- Next: Stage 0 decisions and CI.

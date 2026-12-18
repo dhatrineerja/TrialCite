@@ -2,7 +2,7 @@
 
 **Question:** Can a free Hugging Face account host the TrialCite API as a Gradio Space on ZeroGPU, now that Docker Spaces need PRO?
 
-**Status:** Part 1 (local) done, 17 Dec 2026. Part 2 (Space) needs a Hugging Face login.
+**Status:** Done. Part 1 (local) 17 Dec 2026, re-run 18 Dec 2026. Part 2 (Space) 18 Dec 2026: **5 of 5 checks pass on a free ZeroGPU Space.**
 
 ## What the docs say (17 Dec 2026)
 
@@ -57,28 +57,36 @@ It declares one tiny `@spaces.GPU` function in case ZeroGPU refuses apps that ha
 
 **Takeaway:** memory is no problem; reranking time grows with the number of trials and the text length. On a 2-vCPU Space, expect it to be about 2-4× slower. Rerank short text (title, conditions and the key inclusion lines, about 300-800 characters) for 20-30 candidates, which keeps it at about 1-2 s locally. Re-measure on the Space.
 
-## Part 2: On the Space (pending)
+## Part 2: On the Space (18 Dec 2026)
 
-Steps:
-
-1. Log in: `hf auth login` (create a **write** token at https://huggingface.co/settings/tokens).
-2. `.venv\Scripts\python.exe deploy.py`: creates a **private** Space `<you>/trialcite-hosting-test` on ZeroGPU and uploads `app.py`, `requirements.txt` and `README.md`.
-3. Wait for the build (Logs tab), then: `set HF_TOKEN=...` and `.venv\Scripts\python.exe check.py https://<you>-trialcite-hosting-test.hf.space`
-4. Record the results below, then `deploy.py --delete`.
+Private Space `dhatrineerja/trialcite-hosting-test`, created from a **free** account with `deploy.py`; Gradio 6.0.1, Python 3.12.12.
 
 | Check | Result |
 |---|---|
-| Space created on ZeroGPU from a free account | |
-| Build succeeds (`spaces`, `torch`, `fastembed`) | |
-| App starts (uvicorn on 7860, Gradio mounted) | |
-| 1. Custom `GET /health` reachable from outside | |
-| 2. Custom `POST /search` reachable from outside | |
-| 3. Gradio HTTP API | |
-| 4. `gradio_client` | |
-| 5. UI | |
-| CPU count and memory reported by `/health` | |
-| Search latency (5 runs) | |
-| Cold start after sleep | |
+| Space created on ZeroGPU from a free account | ✅ Accepted (`space_hardware="zero-a10g"`) |
+| Build succeeds (`spaces`, `torch`, `fastembed`) | ✅ About 1 minute |
+| App starts (uvicorn, Gradio mounted) | ✅ After one fix (below) |
+| 1. Custom `GET /health` reachable from outside | ✅ PASS |
+| 2. Custom `POST /search` reachable from outside | ✅ PASS |
+| 3. Gradio HTTP API | ✅ PASS |
+| 4. `gradio_client` | ✅ PASS (after a fix to `check.py`, below) |
+| 5. UI | ✅ PASS |
+| CPU count and memory reported by `/health` | 192 CPUs, 2,147 GB: these are the **host's** figures, not our share, which the platform doesn't report. Process memory 963 MB (380 MB locally; the Space also loads `torch` for `spaces`) |
+| Search latency (5 runs) | Round trip **1.2-1.5 s**; on the server **0.48 s** (retrieve 5-7 ms, rerank ~470 ms). The rest is network and the Hugging Face proxy |
+| Startup | 8.8-10.5 s (fetch 0.4 s, model load 2.3 s, embedding 300 trials 4-5 s) |
+| Cold start (pause, then restart, until `/health` answers) | **22 s** |
+| GPU quota used | None: the only `@spaces.GPU` function is never called |
+
+**Fixes needed on the way:**
+
+1. **Port.** The first start failed with `[Errno 98] address already in use` on port 7861. On ZeroGPU, `PORT` is set to `7861` and the platform already uses it; `GRADIO_SERVER_PORT` is not set. `app.py` now listens on `GRADIO_SERVER_PORT` or 7860, which is where the Space routes outside traffic. **The real API must do the same.**
+2. **`gradio_client` 2.0** renamed `hf_token` to `token`; `check.py` is updated.
+
+**Speed compared with local:** reranking 30 trials took ~470 ms on the Space against ~2.3 s on the 8-CPU laptop, so the Space's CPU share is not the bottleneck feared in Part 1.
+
+**Not tested here:** how long an idle ZeroGPU Space waits before it sleeps (the docs give 48 h for free CPU Spaces only); behaviour under several users at once; and whether Hugging Face's terms object to a CPU-only app on ZeroGPU hardware (the Hub Terms of Service were not read). These go into ADR-0011's risks.
+
+**Result under the decision rule below:** checks 1-2 pass, so **ZeroGPU can host the API as designed**, with custom FastAPI routes.
 
 **Decision rule:**
 - If checks 1-2 pass → ZeroGPU can host the API as designed.

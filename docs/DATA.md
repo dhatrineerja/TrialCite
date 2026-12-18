@@ -12,13 +12,16 @@ Plan Stage 0 needs these facts written down before any build work starts. Each e
 
 | # | Finding | Effect | Action |
 |---|---|---|---|
-| 1 | **Free Hugging Face accounts can no longer create Docker Spaces** (PRO, $9/month, is required) | The planned "FastAPI in Docker on Hugging Face Spaces" is no longer free | **Blocker for Stage 6.** Choose a host in ADR-0011 (options in [Section 7](#7-hugging-face-spaces-blocker)) |
-| 2 | Gemini free tier: Google may use inputs to improve its products, and human reviewers may read them. Apps that serve users in the **EEA, Switzerland or UK** must use paid services | Gemini can't be a free fallback for a public app open to those regions | Geo-limit the fallback, or keep Gemini for offline use only (ADR-0012) |
+| 1 | **Free Hugging Face accounts can no longer create Docker Spaces** (PRO, $9/month, is required) | The planned "FastAPI in Docker on Hugging Face Spaces" is no longer free | **Resolved 18 Dec 2026:** ADR-0011 picks a free Gradio Space on ZeroGPU; tested, 5 of 5 checks pass |
+| 2 | Gemini free tier: Google may use inputs to improve its products, and human reviewers may read them. Apps that serve users in the **EEA, Switzerland or UK** must use paid services | Gemini can't be a free fallback for a public app open to those regions | Decided in ADR-0012: geo-limited live backup, skipped for those regions |
 | 3 | Neon free tier: **1 GB per project** (the report assumed 500 MB), pgvector included | More room than planned. Breast cancer fits easily | Scope stays breast cancer; wider oncology possible with per-trial vectors |
 | 4 | ClinicalTrials.gov terms require **stating modifications** and showing the processed date | The app must say how trial text was changed (split into rules, fields extracted) | Stage 6 UI task (added to the plan) |
 | 5 | Vercel Hobby is **personal or non-commercial use only** | Fine for an unpaid, non-commercial project | No paid features, ads or charges on the site |
 | 6 | Llama 3.1 is gated, and its acceptable-use policy covers medical and health uses | Extra compliance work for no gain | Use Qwen2.5-7B-Instruct (Apache-2.0) for extraction |
 | 7 | Langfuse Hobby: 50k units a month; every trace, observation and score counts | Benchmark runs could use up the month's quota | Trace live traffic to the cloud; trace benchmark runs on a sample only, or self-host Langfuse locally |
+| 8 | Groq free plan: **100 requests and 200K tokens per day per model** (checked 18 Dec 2026) | About 5 full queries a day per model; benchmark runs don't fit | One call per trial, not per rule; cache everything; rotate models; evaluation on Kaggle or over several days ([Section 6](#6-llm-providers)) |
+| 9 | Gemini free tier: Flash models allow only 20 requests a day; Flash Lite 500; **Gemma 4 allows 14.4K a day** but only 16K tokens a minute (checked 18 Dec 2026) | Gemma 4 through the Gemini API is the only free quota large enough for benchmark runs | Gemma 4 for offline evaluation; Flash Lite as a live backup after Groq, never for EEA, Swiss, UK or unknown-country visitors (ADR-0012) |
+| 10 | Kaggle: 30 GPU hours and 20 TPU hours (checked 18 Dec 2026; reset period not shown) | Enough for Stage 4 extraction and for building the benchmark index | Build the `bench_2021` index on Kaggle (ADR-0010 option A) |
 
 ---
 
@@ -84,6 +87,8 @@ A live pull of **recruiting breast cancer trials** (`query.cond=breast cancer`, 
 
 For comparison, the same query counts other recruiting trials: lung cancer 2,335; "cancer" 18,919.
 
+Recounted 18 Dec 2026: breast cancer 2,453; "cancer" 18,927; diabetes 1,972; heart failure 1,010; Alzheimer's 605; **everything recruiting 65,331**. The widening path built on these counts is in [ADR-0001](adr/0001-disease-area-and-scope.md#widening-path-owner-widening-is-a-real-goal-18-dec-2026).
+
 **Storage estimate on Neon (1 GB per project).** These are estimates; measure the real size in Stage 1.
 
 | Item | Breast cancer | All "cancer" (×7.7) |
@@ -133,11 +138,33 @@ Full details are in [PLAN.md, Stage 3b](PLAN.md#benchmark-facts-checked-17-dec-2
 
 | Item | Value | Status |
 |---|---|---|
-| Production models | `llama-3.1-8b-instant`, `llama-3.3-70b-versatile`, `openai/gpt-oss-120b`, `openai/gpt-oss-20b` | ✅ |
-| **Free-plan rate limits** | **Not confirmed.** The public page has separate Free and Developer tabs, and the table that loaded was labelled as Developer base limits. Read the Free numbers from your console | ❌ **You:** console.groq.com → Settings → Limits |
+| Production models | `llama-3.1-8b-instant`, `llama-3.3-70b-versatile`, `openai/gpt-oss-120b`, `openai/gpt-oss-20b` (the two Llama models are enterprise-only; see below) | ✅ |
+| **Free-plan rate limits** | See the table below (read by the owner from console.groq.com → Settings → Limits, 18 Dec 2026) | ✅ |
 | Data retention | "By default, Groq does not retain customer data for inference requests"; abuse logs are kept up to 30 days; Zero Data Retention available | ✅ |
 | Training on inputs | No statement that API inputs are used for training. The Services Agreement and DPA were not read | ⚠️ |
 | Notes | Limits apply per organisation; cached tokens don't count towards limits | ✅ |
+
+**Free-plan limits (owner's console, 18 Dec 2026)**
+
+| Model | Requests / min | Requests / day | Tokens / min | Tokens / day |
+|---|---|---|---|---|
+| `openai/gpt-oss-120b` | 10 | 100 | 8K | 200K |
+| `openai/gpt-oss-20b` | 10 | 100 | 8K | 200K |
+| `qwen/qwen3.8-27b` | 10 | 100 | 8K | 200K |
+| `openai/gpt-oss-safeguard-20b` | 3 | 100 | 2K | 200K |
+| `allam-2-7b` | 10 | 100 | 6K | 500K |
+| `meta-llama/llama-prompt-guard-2-22m` | 10 | 100 | 15K | 500K |
+| `meta-llama/llama-prompt-guard-2-86m` | 10 | 100 | 15K | 500K |
+
+`llama-3.1-8b-instant` and `llama-3.3-70b-versatile` are **enterprise-only**, not on the free plan (owner's console, 18 Dec 2026). The `llama-prompt-guard` rows above are prompt-safety classifiers, not chat models.
+
+**Effect: this is the tightest limit in the project.** 100 requests and 200K tokens a day per model is far below what one-call-per-rule needs (top 10 trials × ~19 rules ≈ 190 calls per query). Plan for:
+
+- **One LLM call per trial**, checking all its rules at once: about 10 calls and roughly 30-40K tokens per query, so only **about 5 full queries a day per model** at 200K tokens.
+- Stage 4's structured fields must remove as many rules from the live LLM path as possible (goal G1 now matters for capacity, not only quality).
+- **Benchmark runs can't use Groq's free plan at scale** (125 topics × 10 trials ≈ 1,250 calls). Cache every call, run the benchmark over several days, or run an open model on Kaggle for evaluation.
+- Spreading load across models with separate quotas (for example gpt-oss-120b, then gpt-oss-20b, then qwen3.8-27b) multiplies daily capacity; this feeds ADR-0012.
+- The live demo needs the response cache and the sample queries on the home page.
 
 ### Gemini ⚠️
 
@@ -145,7 +172,7 @@ Full details are in [PLAN.md, Stage 3b](PLAN.md#benchmark-facts-checked-17-dec-2
 
 | Item | Value | Status |
 |---|---|---|
-| Free-tier limits for text models (Flash etc.) | **Not listed on the public page**; it says to see the per-project limits in AI Studio | ❌ **You:** aistudio.google.com → rate limits |
+| Free-tier limits for text models (Flash etc.) | See the table below (read by the owner from AI Studio → rate limits, 18 Dec 2026) | ✅ |
 | Limit scope | Per project, not per key; daily limits reset at midnight Pacific | ✅ |
 | Use of inputs, free tier | "Content used to improve our products"; "human reviewers may read, annotate, and process your API input and output"; "Do not submit sensitive, confidential, or personal information to the Unpaid Services." | ✅ |
 | Use of inputs, paid tier | Not used to improve products | ✅ |
@@ -153,9 +180,33 @@ Full details are in [PLAN.md, Stage 3b](PLAN.md#benchmark-facts-checked-17-dec-2
 | Age | Users of the API must be 18 or older | ✅ |
 | Purpose | For developers building for "professional or business purposes, not for consumer use" | ✅ |
 
+**Free-tier limits, text and embedding models (owner's AI Studio, 18 Dec 2026)**
+
+| Model | Category | Requests / min | Tokens / min | Requests / day |
+|---|---|---|---|---|
+| Gemma 4 31B | Other models | 30 | 16K | **14.4K** |
+| Gemma 4 26B | Other models | 30 | 16K | **14.4K** |
+| Gemini 3.5 Flash Lite | Text-out | 15 | 250K | 500 |
+| Gemini 3.1 Flash Lite | Text-out | 15 | 250K | 500 |
+| Gemini 2.5 Flash Lite | Text-out | 10 | 250K | 20 |
+| Gemini 4 Hydrogen | Text-out | 5 | 250K | 20 |
+| Gemini 3.8 Flash | Text-out | 5 | 250K | 20 |
+| Gemini 3.6 Flash | Text-out | 5 | 250K | 20 |
+| Gemini 3 Flash | Text-out | 5 | 250K | 20 |
+| Gemini Embedding 1 / 2 | Other models | 100 | 30K | 1K |
+| Gemini 4 Neon, Gemini 4 Carbon, Gemini 3.1 Pro, Gemini 2 Flash, Gemini 2 Flash Lite | Text-out | 0 (not on the free tier) | 0 | 0 |
+
+No daily token limit is shown. Audio, image, live and agent models are left out because TrialCite doesn't use them.
+
+**Effect on capacity:**
+
+- The Flash models (20 requests a day) are too small to matter. The **Flash Lite models (500 a day)** are 5× Groq's daily request limit.
+- **Gemma 4 (14.4K requests a day)** is the only free quota big enough for benchmark runs. Its 16K tokens a minute is the bottleneck: at about 4K tokens per trial check that is about 4 calls a minute, so a 1,250-call benchmark run takes about 5-6 hours. That's slow but workable offline with caching.
+- Gemma's open-weight licence (Gemma Terms of Use) is **not checked yet**. Through the API, the Gemini API terms above apply; check the Gemma terms before running Gemma on Kaggle.
+
 **Effect:** Fictional patients only is already a rule; it is now required, not just recommended. For the public demo, either serve the Gemini fallback only outside the EEA, Switzerland and UK (using Vercel's geolocation headers), or drop Gemini from the live path and use a second Groq model as the fallback. Record the choice in ADR-0012.
 
-## 7. Hugging Face Spaces (blocker)
+## 7. Hugging Face Spaces (blocker, resolved by ADR-0011)
 
 **Sources:** https://huggingface.co/docs/hub/spaces-overview, /docs/hub/spaces-gpus, /docs/hub/spaces-sdks-docker, https://huggingface.co/pricing, https://huggingface.co/pro, the huggingface/skills repository on GitHub.
 
@@ -167,7 +218,9 @@ Full details are in [PLAN.md, Stage 3b](PLAN.md#benchmark-facts-checked-17-dec-2
 | Free exception | Free personal accounts "can still host up to 2 Gradio Spaces running on ZeroGPU" (the HF skills doc adds: a verified email and an account older than 30 days) |
 | Secrets | Set in Space settings; for Docker, build secrets are at `/run/secrets/<NAME>` and runtime secrets are environment variables |
 
-**Options for ADR-0011 (none verified yet):**
+**Result (18 Dec 2026):** option 2 was tested on a free account and works: 5 of 5 checks, custom FastAPI routes included ([spikes/zerogpu-hosting/RESULTS.md](../spikes/zerogpu-hosting/RESULTS.md)). Chosen in [ADR-0011](adr/0011-api-host.md).
+
+**Options for ADR-0011 (as considered):**
 
 1. **HF PRO ($9/month).** The original design works unchanged, but "fully free" no longer holds. Say so honestly in the README and pitch.
 2. **A Gradio Space on ZeroGPU (free).** Wrap the API in a Gradio app; Gradio is built on FastAPI and exposes an API. This needs a spike: confirm that ZeroGPU Spaces accept CPU-only apps and custom routes.
@@ -201,9 +254,27 @@ Full details are in [PLAN.md, Stage 3b](PLAN.md#benchmark-facts-checked-17-dec-2
 
 **Budget:** At roughly 15-25 units per agentic query, 50k units is about 2,000-3,000 live queries a month. A full benchmark run (125 topics × 10 trials × ~19 rules) would use most of the month. Send benchmark traces to a local self-hosted Langfuse, or sample them.
 
-## 10. Kaggle GPU ❌
+## 10. Kaggle GPU ✅
 
-Not checked: the quota is only shown in your account. **You:** kaggle.com → Settings, or the notebook editor's accelerator panel. Record the weekly GPU hours here.
+**Source:** the owner's Kaggle account → Settings → Quotas, read 18 Dec 2026.
+
+| Quota | Limit | Used on 18 Dec 2026 |
+|---|---|---|
+| Kaggle GPU | **30 hours** | 0 |
+| Kaggle TPU | 20 hours | 0 |
+| Private datasets | 214.75 GB | 63.37 MB |
+| Private models | 214.75 GB | 0 |
+| Daily AI Models | $10.00 | $0.00 |
+| Monthly AI Models | $100.00 | $0.00 |
+
+The screen doesn't say how often the GPU and TPU hours reset. Kaggle has described them as weekly; confirm with the (i) tooltip next to each quota.
+
+**Effect:**
+
+- **Stage 4 fits easily.** Embedding 2,454 trials and running Qwen2.5-7B over about 46,700 rules (batched per trial) should take a few GPU hours, not 30. Measure it in Stage 4.
+- **The benchmark index can be built here.** Embedding the 375k-trial 2021 snapshot on a GPU is a one-off job, well within one week's hours. The 1.7 GB corpus fits easily in private datasets.
+- **An open model on Kaggle is another way to run the benchmark,** without any API's daily request limit (see ADR-0012).
+- **"AI Models" credits ($10 a day, $100 a month): not checked.** It isn't clear which models they cover, whether they can be called from outside a notebook, or what the terms say about inputs. If they cover hosted LLM calls, they could pay for evaluation runs. Read Kaggle's documentation before relying on them.
 
 ## 11. Model licences ✅
 
@@ -235,9 +306,11 @@ The MedCPT model cards add: outputs are "not intended for direct diagnostic use 
 
 ## Still open (needs you)
 
-| # | Check | Where |
-|---|---|---|
-| 1 | Groq free-plan limits for the chosen model | console.groq.com → Settings → Limits |
-| 2 | Gemini free-tier limits for Flash models | aistudio.google.com → rate limits |
-| 3 | Kaggle weekly GPU hours | Kaggle settings |
-| 4 | Choose the hosting option (ADR-0011) | Decision |
+Groq, Gemini and Kaggle limits were all recorded on 18 Dec 2026 (Sections 6 and 10).
+
+| # | Check | Blocks Stage 0? | Needed by | Where |
+|---|---|---|---|---|
+| 1 | Hugging Face terms for CPU-only apps on ZeroGPU; idle time before sleep; several users at once | No | Stage 6, before going live (ADR-0011) | huggingface.co/terms-of-service; load test |
+| 2 | Gemma Terms of Use. Only matters if Gemma is downloaded and run on Kaggle; through the Gemini API, the Gemini terms apply | No | Stage 3, if that route is chosen | ai.google.dev/gemma/terms |
+| 3 | Kaggle GPU reset period (weekly?) | No | Stage 4, only if a job needs most of the 30 h | Kaggle → Settings → Quotas, (i) tooltip |
+| 4 | What Kaggle's "AI Models" credits cover, and their terms | No | Stage 3, if Gemma is too slow or not good enough | Kaggle → Settings → Quotas, (i) tooltip; Kaggle docs |

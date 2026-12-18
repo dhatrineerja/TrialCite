@@ -73,7 +73,7 @@ def t_gradio_api():
 def t_gradio_client():
     from gradio_client import Client
 
-    c = Client(BASE, hf_token=TOKEN) if TOKEN else Client(BASE)
+    c = Client(BASE, token=TOKEN) if TOKEN else Client(BASE)
     t = time.time()
     r = c.predict(QUERY, 5, api_name="/search")
     return f"{round((time.time() - t) * 1000)} ms | {len(r['results'])} results"

@@ -183,5 +183,10 @@ app = gr.mount_gradio_app(api, demo, path="/")
 if __name__ == "__main__":
     import uvicorn
 
-    # HF Spaces route traffic to port 7860.
-    uvicorn.run(app, host="0.0.0.0", port=int(os.environ.get("PORT", "7860")))
+    # Gradio Spaces route outside traffic to GRADIO_SERVER_PORT (7860). On
+    # ZeroGPU, PORT can point at a port the platform already uses (seen: 7861
+    # "address already in use"), so it is only a last resort.
+    port_env = {k: os.environ.get(k) for k in ("GRADIO_SERVER_PORT", "PORT")}
+    print(f"port env: {port_env}", flush=True)
+    port = int(port_env["GRADIO_SERVER_PORT"] or "7860")
+    uvicorn.run(app, host="0.0.0.0", port=port)

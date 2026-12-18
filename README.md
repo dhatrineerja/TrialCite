@@ -1,5 +1,7 @@
 # TrialCite
 
+[![CI](https://github.com/dhatrineerja/TrialCite/actions/workflows/ci.yml/badge.svg)](https://github.com/dhatrineerja/TrialCite/actions/workflows/ci.yml)
+
 **Clinical trial matching where every eligibility call quotes its source.**
 
 Describe a fictional patient and get a shortlist of recruiting clinical trials. Each eligibility rule is marked *met*, *not met* or *unknown*. Every *met* or *not met* verdict comes with a quote from the trial's own text and a link to the record on ClinicalTrials.gov. If the system cannot cite the text, it says *unknown* rather than guessing.
@@ -15,6 +17,9 @@ Describe a fictional patient and get a shortlist of recruiting clinical trials. 
 | [docs/PLAN.md](docs/PLAN.md) | Stages, checkpoints, evaluation protocol, risks |
 | [docs/PITCH.md](docs/PITCH.md) | The project in two minutes |
 | [docs/DATA.md](docs/DATA.md) | Data sources, terms, provider limits and model licences, each with the date it was checked |
+| [docs/SAFETY.md](docs/SAFETY.md) | Fictional patients only, disclaimer wording, data handling |
+| [docs/adr/](docs/adr/) | Decision records |
+| [docs/DEVLOG.md](docs/DEVLOG.md) | Development log |
 | [spikes/zerogpu-hosting/](spikes/zerogpu-hosting/) | Hosting test for the API |
 
 ## Data

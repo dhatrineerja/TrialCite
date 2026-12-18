@@ -7,9 +7,9 @@
 |---|---|
 | **Project name** | TrialCite |
 | **Owner** | Dhatri Neerja |
-| **Plan version** | 1.1, 17 Dec 2026 (added the benchmark index to Stage 3; benchmark facts checked) |
+| **Plan version** | 1.2, 18 Dec 2026 (Stage 0 decisions: ADR-0001, 0002, 0012; widening path and stretch Stage 9) |
 | **Companion document** | [PITCH.md](PITCH.md) |
-| **Status** | Stage 0: not started |
+| **Status** | Stage 0: in progress |
 
 **Not medical advice.** TrialCite is a research project. It uses fictional patients only. It helps a doctor check trials faster and does not make decisions.
 
@@ -47,7 +47,7 @@
 ### Non-goals
 
 - Clinical validation, or any claim of clinical use.
-- Covering all 500,000+ studies. Scope is **recruiting trials in one disease area** (proposed: oncology, starting with breast cancer).
+- Covering all 500,000+ studies in v1. v1 scope is **recruiting breast cancer trials** (ADR-0001). Widening is a real goal, planned in stages after v1 (see [Stage 9](#stage-9-stretch-widen-the-scope) and ADR-0001's widening path); the design must not block it.
 - Beating TrialGPT. We claim it only if both run on the same benchmark under the same conditions.
 - Handling real patient data. Fictional patients only, everywhere, including logs and tests.
 
@@ -145,7 +145,7 @@ trialcite/
 ├── retrieval/                 # Filters, hybrid search, reranker
 ├── matcher/                   # Per-criterion verdicts, citation checker
 ├── agent/                     # Agent loop, tools, step cap
-├── api/                       # FastAPI app, Dockerfile, rate limits, cache, LLM fallback
+├── api/                       # FastAPI app mounted in Gradio (ZeroGPU Space), rate limits, cache, LLM fallback
 ├── web/                       # Next.js site
 ├── notebooks/                 # Kaggle notebook copies
 ├── eval/
@@ -185,22 +185,26 @@ The order follows the source report's build plan, with a set-up stage before it 
 **Tasks**
 
 - [ ] Create the public repository with the layout above, a licence and CI running lint and an empty test.
-- [ ] Choose the disease area and write it down (ADR-0001). Proposed: breast cancer, then widen to oncology if storage allows.
-  - *Measured 17 Dec 2026: 2,454 recruiting breast cancer trials, about 46,700 rules, an estimated 200-300 MB on Neon (1 GB limit). See [DATA.md, Section 3](DATA.md#3-scope-and-storage-test).*
-- [ ] Check current free-tier limits on each provider's own dashboard: Groq, Gemini, Neon, Kaggle GPU hours, Hugging Face Spaces, Vercel Hobby, Langfuse Hobby. Record the figures and the date checked in `docs/DATA.md`. The source report notes that several of these were unconfirmed.
-  - *Public pages checked 17 Dec 2026; see [DATA.md](DATA.md). Still open: Groq and Gemini free limits, and Kaggle GPU hours (each needs your account).*
-- [ ] **Choose the API host (ADR-0011).** Free Hugging Face accounts can no longer create Docker Spaces. Options are in [DATA.md, Section 7](DATA.md#7-hugging-face-spaces-blocker).
-- [ ] **Choose the LLM fallback policy (ADR-0012).** Gemini's free tier can't serve users in the EEA, Switzerland or UK, and Google may use inputs to improve its products.
-- [ ] Check access and terms for the TREC Clinical Trials track data (2021/2022) and record what is allowed (ADR-0002). If access fails, pick an alternative public set and record why.
+  - *18 Dec 2026: repository public; layout, `pyproject.toml` and `.github/workflows/ci.yml` (ruff, mypy, pytest) added and passing locally. Tick once CI is green on GitHub.*
+- [x] Choose the disease area and write it down (ADR-0001). Proposed: breast cancer, then widen to oncology if storage allows.
+  - *[ADR-0001](adr/0001-disease-area-and-scope.md) accepted 18 Dec 2026. Breast cancer is the first data set only; the code stays disease-agnostic. Measured 17 Dec 2026: 2,454 recruiting breast cancer trials, about 46,700 rules, an estimated 200-300 MB on Neon (1 GB limit). See [DATA.md, Section 3](DATA.md#3-scope-and-storage-test).*
+- [x] Check current free-tier limits on each provider's own dashboard: Groq, Gemini, Neon, Kaggle GPU hours, Hugging Face Spaces, Vercel Hobby, Langfuse Hobby. Record the figures and the date checked in `docs/DATA.md`. The source report notes that several of these were unconfirmed.
+  - *Public pages checked 17 Dec 2026; see [DATA.md](DATA.md). Groq, Gemini and Kaggle limits recorded from the owner's accounts on 18 Dec 2026. Small follow-ups (Kaggle reset period and AI Models credits; Gemma terms) are listed in DATA.md "Still open".*
+- [x] **Choose the API host (ADR-0011).** Free Hugging Face accounts can no longer create Docker Spaces. Options are in [DATA.md, Section 7](DATA.md#7-hugging-face-spaces-blocker).
+  - *[ADR-0011](adr/0011-api-host.md) accepted 18 Dec 2026: a free Gradio Space on ZeroGPU with FastAPI routes; 5 of 5 checks passed on the Space ([RESULTS.md](../spikes/zerogpu-hosting/RESULTS.md)). HF PRO is the fallback.*
+- [x] **Choose the LLM fallback policy (ADR-0012).** Gemini's free tier can't serve users in the EEA, Switzerland or UK, and Google may use inputs to improve its products.
+  - *[ADR-0012](adr/0012-llm-fallback-policy.md) accepted 18 Dec 2026: Groq first, then Gemini Flash Lite except for EEA, Swiss, UK or unknown-country visitors; Gemma 4 for offline evaluation.*
+- [x] Check access and terms for the TREC Clinical Trials track data (2021/2022) and record what is allowed (ADR-0002). If access fails, pick an alternative public set and record why.
   - *Checked on 17 Dec 2026; see the [benchmark facts in Stage 3](#benchmark-facts-checked-17-dec-2026). Access is public with no sign-up. Before you rely on these facts, re-open the NIST licence and the ClinicalTrials.gov terms pages, copy their exact wording into ADR-0002, and record the date you did it.*
-- [ ] Write `docs/SAFETY.md`: fictional patients only, the disclaimer wording, and that free LLM tiers may use inputs.
-- [ ] Start `docs/DEVLOG.md`.
+  - *[ADR-0002](adr/0002-public-benchmark-and-terms.md) accepted 18 Dec 2026. Full NIST wording copied 18 Dec 2026; ready to accept.*
+- [x] Write [`docs/SAFETY.md`](SAFETY.md): fictional patients only, the disclaimer wording, and that free LLM tiers may use inputs.
+- [x] Start [`docs/DEVLOG.md`](DEVLOG.md).
 
 **Checkpoint 0** (tag `v0.0-groundwork`)
 
 - [ ] Repository public, CI green.
-- [ ] Disease area, benchmark access and provider limits recorded with dates.
-- [ ] Safety rules written.
+- [x] Disease area, benchmark access and provider limits recorded with dates.
+- [x] Safety rules written.
 
 **Evidence:** `docs/DATA.md`, `docs/SAFETY.md`, ADR-0001, ADR-0002, `docs/checkpoints/stage-0.md`.
 
@@ -212,17 +216,17 @@ The order follows the source report's build plan, with a set-up stage before it 
 
 **Tasks**
 
-- [ ] Download recruiting trials for the area from the ClinicalTrials.gov API.
+- [ ] Download recruiting trials for the area from the ClinicalTrials.gov API. The condition query is configuration, not code, and every stored trial records the area it was fetched for (ADR-0001 design rules).
 - [ ] Store per trial: NCT ID, title, conditions, phase, status, age limits, sex, locations with coordinates where available, last-update date, and the full eligibility criteria text. **Drop contact names, emails and phone numbers.** ClinicalTrials.gov's terms forbid using extracted emails for marketing, and TrialCite doesn't need them.
 - [ ] Use API pages of up to 1,000 trials, pause about 2 s between requests, and retry with backoff on HTTP 429. There is no official rate limit (see DATA.md, Section 2).
 - [ ] Split eligibility text into inclusion and exclusion rules, each with a stable ID and character offsets into the original text (needed for citations later).
-- [ ] Load into Postgres with pgvector on Neon. Measure storage used.
+- [ ] Load into Postgres with pgvector on Neon, through one database module that takes the area as input. Measure storage used, and **record bytes per trial** for text, keyword index and vectors separately, so wider scopes can be costed.
 - [ ] Write `docs/DATA.md`: source, query used, snapshot date, row counts, storage used.
-- [ ] Unit tests for parsing, including messy criteria text (nested bullets, no headings, mixed languages).
+- [ ] Unit tests for parsing, including messy criteria text (nested bullets, no headings, mixed languages) and **criteria from outside oncology** (for example diabetes and cardiology), so the splitter isn't tuned to cancer trials.
 
 **Checkpoint 1** (tag `v0.1-data`)
 
-- [ ] Trial count and storage size recorded.
+- [ ] Trial count, storage size and bytes per trial recorded, with the projected size of ADR-0001's levels 2-4.
 - [ ] A random sample of 20 trials checked by hand: rules split correctly and offsets point at the right text.
 - [ ] Re-running ingestion is idempotent.
 
@@ -241,7 +245,7 @@ The order follows the source report's build plan, with a set-up stage before it 
 - [ ] Hybrid search: keyword (Postgres full-text) plus embeddings (pgvector) with a simple score fusion. Use a small CPU embedding model so live queries match the index.
 - [ ] Per-criterion matcher: for each rule of the top trials, the LLM returns *met*, *not met* or *unknown* with a quote.
 - [ ] Citation checker: verify the quote exists in the trial text (exact or near-exact match against stored offsets). If it fails, force the verdict to *unknown*.
-- [ ] Groq as main LLM, Gemini as fallback; log which one answered.
+- [ ] LLM order per ADR-0012: Groq models (gpt-oss-120b → gpt-oss-20b → qwen3.8-27b), then Gemini Flash Lite, moving on at limits or errors; log which model answered. One call per trial checks all of its rules. Keep the provider behind one interface so the order is configuration.
 - [ ] Simple command-line demo.
 
 **Checkpoint 2** (tag `v0.2-rag`)
@@ -380,17 +384,17 @@ The order follows the source report's build plan, with a set-up stage before it 
 
 **Tasks**
 
-- [ ] FastAPI deployed on the host chosen in ADR-0011. Docker on Hugging Face Spaces now needs PRO ($9/month); if you pay for it, update "everything runs free" in the README and pitch.
+- [ ] FastAPI deployed as a Gradio Space on ZeroGPU (ADR-0011): listen on `GRADIO_SERVER_PORT` or 7860, not `PORT`; keep the unused `@spaces.GPU` stub. Before going live, read Hugging Face's terms for CPU-only apps on ZeroGPU and load-test with several users; if either fails, move to HF PRO and update "everything runs free" in the README and pitch.
 - [ ] Next.js site on Vercel: patient input, trial list, per-rule verdicts with highlighted quotes and links to the trial page on ClinicalTrials.gov.
 - [ ] "Not medical advice" notice on every result; a banner saying to use fictional patients only.
 - [ ] Credit "ClinicalTrials.gov" as the data source and show each trial's last-processed date, as ClinicalTrials.gov's terms require.
 - [ ] Add a "How this data was processed" page that **states the modifications** (rules split out, fields extracted, AI verdicts added), as the terms require. Each trial links to its unmodified record.
-- [ ] Apply the Gemini fallback policy from ADR-0012 (for example, no Gemini calls for visitors from the EEA, Switzerland or UK).
-- [ ] Response cache, per-user rate limits, step cap, and the Groq-to-Gemini fallback.
+- [ ] Apply ADR-0012's region rule: never call Gemini for visitors from the EEA, Switzerland or UK, or whose country is unknown; test it.
+- [ ] Response cache, per-user rate limits, step cap, and switching between models (Groq, then Gemini Flash Lite where allowed).
 - [ ] If both LLMs fail, show a clear message and cached sample results.
 - [ ] Sample queries on the home page.
 - [ ] Secrets only in GitHub, Vercel and Hugging Face secret settings; run a secret scan.
-- [ ] Handle the Space sleeping when idle (show a "waking up" state).
+- [ ] Handle the Space sleeping when idle (show a "waking up" state; a restart took 22 s in the hosting test). Measure how long an idle ZeroGPU Space waits before it sleeps.
 
 **Checkpoint 6** (tag `v0.6-deploy`)
 
@@ -445,6 +449,28 @@ The order follows the source report's build plan, with a set-up stage before it 
 - [ ] A person outside the project can follow the README and reproduce one evaluation run.
 
 **Evidence:** release page, video link, write-up link, final evaluation report.
+
+---
+
+### Stage 9 (stretch): Widen the scope
+
+**Goal:** Move from breast cancer to all cancer (ADR-0001, level 2) without losing quality, then decide on further areas. Start only after `v1.0`.
+
+**Tasks**
+
+- [ ] Using Stage 1's bytes per trial, choose the storage layout that fits all cancer (about 18,900 trials) in Neon's free 1 GB: one vector per trial chunk, `halfvec`, or both. Record it as a new ADR.
+- [ ] Re-run ingestion and Kaggle extraction for all cancer; check GPU hours against Kaggle's quota before starting.
+- [ ] Add fictional cases for other cancers to the own set (new version; keep the old version frozen).
+- [ ] Re-run the evaluation on the own set and the TREC benchmark; compare with v1.
+- [ ] Decide on level 3 (several areas, one Neon project each, routed by condition) in a new ADR, with costs from the measurements.
+
+**Checkpoint 9** (tag `v1.1-oncology`)
+
+- [ ] All recruiting cancer trials searchable on the live site.
+- [ ] Storage on Neon recorded and under the free limit.
+- [ ] Evaluation shows no drop in criterion accuracy or citation faithfulness versus v1, or the drop is reported and explained.
+
+**Evidence:** storage figure, results files for v1 and v1.1 side by side, the new ADRs.
 
 ---
 
@@ -505,6 +531,7 @@ An estimate for part-time work (about 10-15 hours a week). Adjust after Stage 0.
 | 10 | 6 Deployment | `v0.6-deploy` |
 | 11 | 7 Operations | `v0.7-ops` |
 | 12 | 8 Publish and showcase | `v1.0` |
+| 13-14 | 9 Widen to all cancer (stretch) | `v1.1-oncology` |
 
 Stage 3 usually takes longer than planned. If time runs short, cut the agent (Stage 5) before cutting evaluation (Stage 3).
 
@@ -517,7 +544,7 @@ Stage 3 usually takes longer than planned. If time runs short, cut the agent (St
 | Free-tier limits change or are lower than expected | Medium | High | Check dashboards in Stage 0; caching; fallback; smaller scope |
 | TREC data access or terms block use | Low (public download, NIST licence) | Medium | Confirm the terms in Stage 0; don't redistribute the corpus; fall back to another public set and say so |
 | No free container host for the API (HF Docker needs PRO) | Confirmed | High | ADR-0011 in Stage 0; Gradio-on-ZeroGPU spike, or pay $9/month and say so |
-| Gemini free tier not allowed for EEA, Swiss or UK users | Confirmed | Medium | Geo-limit the fallback, or use a second Groq model |
+| Gemini free tier not allowed for EEA, Swiss or UK users | Confirmed | Medium | ADR-0012: Gemini skipped for those regions and unknown countries; tested; VPN risk accepted |
 | Langfuse quota used up by benchmark runs | High | Low | Sample benchmark traces, or self-host Langfuse locally for evaluation |
 | Benchmark index too large for free hosting | High | Low | Index it offline (local Docker or Kaggle), never on Neon; fall back to the judged-only subset and label it as such |
 | Benchmark scores mixed up with live-index scores | Medium | High | Separate `bench_2021` schema; every results file names its index |
@@ -562,7 +589,7 @@ Planned decisions:
 | 0009 | Caching and rate-limit policy | 6 |
 | 0010 | Benchmark index design (full snapshot or judged-only) and dev/test split | 3 |
 | 0011 | API host (HF PRO, Gradio on ZeroGPU, another host, or split design) | 0 |
-| 0012 | LLM fallback policy (Gemini geo-limit or a second Groq model) | 0 |
+| 0012 | LLM fallback policy: accepted, Groq then geo-limited Gemini Flash Lite live, Gemma 4 offline | 0 |
 
 ---
 
@@ -611,7 +638,7 @@ Planned decisions:
 
 | Stage | Status | Tag | Date | Key result |
 |---|---|---|---|---|
-| 0 Groundwork | Not started | | | |
+| 0 Groundwork | In progress | | | |
 | 1 Data ingestion | Not started | | | |
 | 2 Fixed RAG | Not started | | | |
 | 3 Evaluation | Not started | | | |
@@ -620,3 +647,4 @@ Planned decisions:
 | 6 Deployment | Not started | | | |
 | 7 Operations | Not started | | | |
 | 8 Publish | Not started | | | |
+| 9 Widen scope (stretch) | Not started | | | |
