@@ -6,13 +6,13 @@ readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "Dhatri Neerja" }]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = ["psycopg[binary]>=3.2"]
 
 [project.optional-dependencies]
 dev = ["ruff>=0.8", "mypy>=1.13", "pytest>=8"]
 
 [tool.setuptools]
-packages = ["ingest", "extract", "retrieval", "matcher", "agent", "api"]
+packages = ["ingest", "db", "extract", "retrieval", "matcher", "agent", "api"]
 
 [tool.ruff]
 line-length = 100
@@ -25,7 +25,7 @@ select = ["E", "F", "W", "I", "B", "UP"]
 [tool.mypy]
 python_version = "3.12"
 strict = true
-files = ["ingest", "extract", "retrieval", "matcher", "agent", "api", "tests"]
+files = ["ingest", "db", "extract", "retrieval", "matcher", "agent", "api", "tests"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

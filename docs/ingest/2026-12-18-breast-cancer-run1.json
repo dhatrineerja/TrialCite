@@ -1,0 +1,108 @@
+{
+  "area": "breast cancer",
+  "status_filter": "RECRUITING",
+  "query": {
+    "query.cond": "breast cancer",
+    "filter.overallStatus": "RECRUITING"
+  },
+  "started_at": "2026-12-18T10:05:26+00:00",
+  "duration_s": 67.3,
+  "git_sha": "379e8e1",
+  "ctgov_data_timestamp": "2026-12-17T10:00:07",
+  "api_total_count": 2453,
+  "counts": {
+    "fetched": 2453,
+    "new": 2216,
+    "changed": 0,
+    "unchanged": 237,
+    "rules": 48083
+  },
+  "rule_sections": {
+    "inclusion": 24962,
+    "exclusion": 22544,
+    "unspecified": 577
+  },
+  "trials_without_rules": [],
+  "not_seen_this_run": 0,
+  "storage": {
+    "counts": {
+      "trials": 2453,
+      "rules": 48083,
+      "locations": 30054
+    },
+    "tables": {
+      "trials": {
+        "total_bytes": 7847936,
+        "heap_bytes": 3031040,
+        "index_bytes": 1228800,
+        "toast_bytes": 3588096
+      },
+      "trial_areas": {
+        "total_bytes": 417792,
+        "heap_bytes": 172032,
+        "index_bytes": 204800,
+        "toast_bytes": 40960
+      },
+      "locations": {
+        "total_bytes": 5931008,
+        "heap_bytes": 4472832,
+        "index_bytes": 1417216,
+        "toast_bytes": 40960
+      },
+      "rules": {
+        "total_bytes": 33857536,
+        "heap_bytes": 21078016,
+        "index_bytes": 12492800,
+        "toast_bytes": 286720
+      },
+      "ingest_runs": {
+        "total_bytes": 32768,
+        "heap_bytes": 8192,
+        "index_bytes": 16384,
+        "toast_bytes": 8192
+      }
+    },
+    "tables_total_bytes": 48087040,
+    "database_bytes": 56434688,
+    "parts": {
+      "raw_text_bytes": 12726617,
+      "keyword_gin_index_bytes": 7241728,
+      "keyword_tsvector_column_bytes": 9121882
+    }
+  },
+  "projections": {
+    "measured_bytes_per_trial": 19603,
+    "rules_per_trial": 19.6,
+    "estimated_vector_bytes_per_trial_one_per_rule": 30265,
+    "note": "Text and keyword index are measured. Vectors are estimates (Stage 2 measures them): one 384-dim float32 vector per rule, and an HNSW index taken as 1-2x the vectors.",
+    "scopes": {
+      "this area": {
+        "trials": 2453,
+        "text_and_keyword_mb": 48.1,
+        "with_rule_vectors_mb": [
+          197,
+          271
+        ],
+        "fits_neon_free_1gb_without_vectors": true
+      },
+      "all cancer (level 2)": {
+        "trials": 18927,
+        "text_and_keyword_mb": 371.0,
+        "with_rule_vectors_mb": [
+          1517,
+          2090
+        ],
+        "fits_neon_free_1gb_without_vectors": true
+      },
+      "everything recruiting (level 4)": {
+        "trials": 65331,
+        "text_and_keyword_mb": 1280.7,
+        "with_rule_vectors_mb": [
+          5235,
+          7212
+        ],
+        "fits_neon_free_1gb_without_vectors": false
+      }
+    }
+  }
+}

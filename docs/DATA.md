@@ -304,6 +304,48 @@ The MedCPT model cards add: outputs are "not intended for direct diagnostic use 
 
 ---
 
+## 13. Live index: Stage 1 snapshot ✅
+
+**Source:** ClinicalTrials.gov API v2, `query.cond=breast cancer`, `filter.overallStatus=RECRUITING`. Loaded 18 Dec 2026; ClinicalTrials.gov data timestamp `2026-12-17T10:00:07`. Database: Neon free plan, Postgres 17.12, AWS US East 1. Reports: [run 1](ingest/2026-12-18-breast-cancer-run1.json), [run 2](ingest/2026-12-18-breast-cancer-run2.json).
+
+| Measure | Value |
+|---|---|
+| Trials | 2,453 |
+| Rules | 48,083 (19.6 per trial): 24,962 inclusion, 22,544 exclusion, 577 unspecified (1.2%) |
+| Trial sites | 30,054 (contact details dropped) |
+| Trials with no rules | 0 |
+| Rules whose offsets don't match the stored text | 0 |
+| Load time | 67 s for a first load from India to US East (batches of 200 trials) |
+| Re-run | 40 s; all 2,453 unchanged, nothing rewritten, none missing (idempotent) |
+
+**Storage (measured after run 1):**
+
+| Part | Size | Per trial |
+|---|---|---|
+| `rules` table (text, `tsvector` column, GIN and other indexes) | 33.9 MB | 13.8 KB |
+| `trials` table (incl. full criteria text) | 7.9 MB | 3.2 KB |
+| `locations` table | 5.9 MB | 2.4 KB |
+| `trial_areas`, `ingest_runs` | 0.4 MB | 0.2 KB |
+| **All tables** | **48.1 MB** | **19.6 KB** |
+| Whole database (incl. system catalogs) | 56.4 MB | |
+| *of which:* raw text | 12.7 MB | 5.2 KB |
+| *of which:* keyword search (`tsvector` columns 9.1 MB + GIN indexes 7.2 MB) | 16.4 MB | 6.7 KB |
+| Vectors | **not yet stored** (Stage 2). Estimate: one 384-dim float32 per rule ≈ 30 KB per trial, plus an HNSW index | ≈ 60-90 KB |
+
+The tables grow by a few MB on each re-run (51.0 MB after run 2), because Postgres keeps old row versions until autovacuum reclaims them.
+
+**Projected sizes for ADR-0001's widening levels** (text and keyword index measured per trial; vectors estimated):
+
+| Scope | Trials | Text + keyword | With one vector per rule | Fits Neon's free 1 GB? |
+|---|---|---|---|---|
+| Breast cancer (level 1) | 2,453 | 48 MB | ~200-270 MB | Yes |
+| All cancer (level 2) | 18,927 | ~370 MB | ~1.5-2.1 GB | Only **without** per-rule vectors: per-trial vectors or `halfvec` needed, as ADR-0001 expected |
+| Everything recruiting (level 4) | 65,331 | ~1.3 GB | ~5-7 GB | No, even without vectors: split across projects or a paid database |
+
+**Not stored, by design:** contact names, emails and phone numbers (`centralContacts`, `overallOfficials`, each site's `contacts`). Checked after loading: no eligibility text contains an email address; 13 site names contain "@", all meaning "at" (for example "DFCI @ Foxborough").
+
+**Text kept exactly as published.** Eligibility text includes markdown escapes (`\>`, `\<`) and repeatedly encoded HTML entities (`&amp;amp;gt;`). Rules keep the exact text so quotes can be checked against offsets; Stage 2 adds a cleaned form for display and matching.
+
 ## Still open (needs you)
 
 Groq, Gemini and Kaggle limits were all recorded on 18 Dec 2026 (Sections 6 and 10).

@@ -1,0 +1,94 @@
+"""Database schema. Applying it is idempotent (CREATE ... IF NOT EXISTS).
+
+Vectors are added in Stage 2; the pgvector extension is enabled now so the
+database is ready for them.
+"""
+
+SCHEMA_VERSION = 1
+
+SCHEMA = """
+CREATE EXTENSION IF NOT EXISTS vector;
+
+CREATE TABLE IF NOT EXISTS schema_info (
+    version integer NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS trials (
+    nct_id             text PRIMARY KEY,
+    title              text NOT NULL,
+    conditions         text[] NOT NULL,
+    conditions_text    text NOT NULL,
+    phases             text[] NOT NULL,
+    overall_status     text NOT NULL,
+    study_type         text,
+    min_age_years      real,
+    max_age_years      real,
+    sex                text,
+    healthy_volunteers boolean,
+    std_ages           text[] NOT NULL,
+    last_update_date   date,
+    criteria_text      text NOT NULL,
+    content_hash       text NOT NULL,
+    first_seen_at      timestamptz NOT NULL DEFAULT now(),
+    synced_at          timestamptz NOT NULL DEFAULT now(),
+    search_tsv         tsvector GENERATED ALWAYS AS (
+        to_tsvector('english', title || ' ' || conditions_text)
+    ) STORED
+);
+CREATE INDEX IF NOT EXISTS trials_search_tsv ON trials USING gin (search_tsv);
+
+-- A trial can belong to several areas (for example "breast cancer" and "cancer").
+CREATE TABLE IF NOT EXISTS trial_areas (
+    nct_id       text NOT NULL REFERENCES trials (nct_id) ON DELETE CASCADE,
+    area         text NOT NULL,
+    last_seen_at timestamptz NOT NULL DEFAULT now(),
+    PRIMARY KEY (nct_id, area)
+);
+CREATE INDEX IF NOT EXISTS trial_areas_area ON trial_areas (area);
+
+-- No contact details: ClinicalTrials.gov terms, and TrialCite doesn't need them.
+CREATE TABLE IF NOT EXISTS locations (
+    nct_id   text NOT NULL REFERENCES trials (nct_id) ON DELETE CASCADE,
+    idx      integer NOT NULL,
+    facility text,
+    city     text,
+    state    text,
+    zip      text,
+    country  text,
+    status   text,
+    lat      double precision,
+    lon      double precision,
+    PRIMARY KEY (nct_id, idx)
+);
+
+CREATE TABLE IF NOT EXISTS rules (
+    rule_id        text PRIMARY KEY,
+    nct_id         text NOT NULL REFERENCES trials (nct_id) ON DELETE CASCADE,
+    section        text NOT NULL CHECK (section IN ('inclusion', 'exclusion', 'unspecified')),
+    group_label    text,
+    ordinal        integer NOT NULL,
+    depth          integer NOT NULL,
+    parent_rule_id text,
+    start_offset   integer NOT NULL,
+    end_offset     integer NOT NULL,
+    text           text NOT NULL,
+    tsv            tsvector GENERATED ALWAYS AS (to_tsvector('english', text)) STORED,
+    UNIQUE (nct_id, ordinal),
+    CHECK (end_offset > start_offset)
+);
+CREATE INDEX IF NOT EXISTS rules_nct_id ON rules (nct_id);
+CREATE INDEX IF NOT EXISTS rules_tsv ON rules USING gin (tsv);
+
+CREATE TABLE IF NOT EXISTS ingest_runs (
+    run_id         bigserial PRIMARY KEY,
+    area           text NOT NULL,
+    started_at     timestamptz NOT NULL,
+    finished_at    timestamptz,
+    data_timestamp text,
+    n_fetched      integer,
+    n_new          integer,
+    n_changed      integer,
+    n_unchanged    integer,
+    n_not_seen     integer
+);
+"""

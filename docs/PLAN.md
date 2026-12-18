@@ -9,7 +9,7 @@
 | **Owner** | Dhatri Neerja |
 | **Plan version** | 1.2, 18 Dec 2026 (Stage 0 decisions: ADR-0001, 0002, 0012; widening path and stretch Stage 9) |
 | **Companion document** | [PITCH.md](PITCH.md) |
-| **Status** | Stage 0 complete (18 Dec 2026); Stage 1 next |
+| **Status** | Stage 1 complete (18 Dec 2026); Stage 2 next |
 
 **Not medical advice.** TrialCite is a research project. It uses fictional patients only. It helps a doctor check trials faster and does not make decisions.
 
@@ -141,6 +141,7 @@ trialcite/
 │   ├── refresh.yml            # Daily index refresh
 │   └── eval.yml               # Manual or weekly evaluation run
 ├── ingest/                    # ClinicalTrials.gov download and parsing
+├── db/                        # The only module that talks to Postgres (schema, writes, storage report)
 ├── extract/                   # Eligibility-text-to-fields logic (shared with Kaggle)
 ├── retrieval/                 # Filters, hybrid search, reranker
 ├── matcher/                   # Per-criterion verdicts, citation checker
@@ -216,19 +217,22 @@ The order follows the source report's build plan, with a set-up stage before it 
 
 **Tasks**
 
-- [ ] Download recruiting trials for the area from the ClinicalTrials.gov API. The condition query is configuration, not code, and every stored trial records the area it was fetched for (ADR-0001 design rules).
-- [ ] Store per trial: NCT ID, title, conditions, phase, status, age limits, sex, locations with coordinates where available, last-update date, and the full eligibility criteria text. **Drop contact names, emails and phone numbers.** ClinicalTrials.gov's terms forbid using extracted emails for marketing, and TrialCite doesn't need them.
-- [ ] Use API pages of up to 1,000 trials, pause about 2 s between requests, and retry with backoff on HTTP 429. There is no official rate limit (see DATA.md, Section 2).
-- [ ] Split eligibility text into inclusion and exclusion rules, each with a stable ID and character offsets into the original text (needed for citations later).
-- [ ] Load into Postgres with pgvector on Neon, through one database module that takes the area as input. Measure storage used, and **record bytes per trial** for text, keyword index and vectors separately, so wider scopes can be costed.
-- [ ] Write `docs/DATA.md`: source, query used, snapshot date, row counts, storage used.
-- [ ] Unit tests for parsing, including messy criteria text (nested bullets, no headings, mixed languages) and **criteria from outside oncology** (for example diabetes and cardiology), so the splitter isn't tuned to cancer trials.
+- [x] Download recruiting trials for the area from the ClinicalTrials.gov API. The condition query is configuration, not code, and every stored trial records the area it was fetched for (ADR-0001 design rules).
+- [x] Store per trial: NCT ID, title, conditions, phase, status, age limits, sex, locations with coordinates where available, last-update date, and the full eligibility criteria text. **Drop contact names, emails and phone numbers.** ClinicalTrials.gov's terms forbid using extracted emails for marketing, and TrialCite doesn't need them.
+- [x] Use API pages of up to 1,000 trials, pause about 2 s between requests, and retry with backoff on HTTP 429. There is no official rate limit (see DATA.md, Section 2).
+- [x] Split eligibility text into inclusion and exclusion rules, each with a stable ID and character offsets into the original text (needed for citations later).
+- [x] Load into Postgres with pgvector on Neon, through one database module that takes the area as input. Measure storage used, and **record bytes per trial** for text, keyword index and vectors separately, so wider scopes can be costed.
+  - *18 Dec 2026: 48.1 MB, 19.6 KB per trial (text 5.2 KB, keyword search 6.7 KB). Vectors aren't stored until Stage 2, so their size is an estimate (~30 KB per trial per-rule, plus index); Stage 2 must measure it. See [DATA.md, Section 13](DATA.md#13-live-index-stage-1-snapshot-).*
+- [x] Write `docs/DATA.md`: source, query used, snapshot date, row counts, storage used.
+- [x] Unit tests for parsing, including messy criteria text (nested bullets, no headings, mixed languages) and **criteria from outside oncology** (for example diabetes and cardiology), so the splitter isn't tuned to cancer trials.
 
 **Checkpoint 1** (tag `v0.1-data`)
 
-- [ ] Trial count, storage size and bytes per trial recorded, with the projected size of ADR-0001's levels 2-4.
-- [ ] A random sample of 20 trials checked by hand: rules split correctly and offsets point at the right text.
-- [ ] Re-running ingestion is idempotent.
+- [x] Trial count, storage size and bytes per trial recorded, with the projected size of ADR-0001's levels 2-4.
+- [x] A random sample of 20 trials checked by hand: rules split correctly and offsets point at the right text.
+  - *18 Dec 2026 ([spot check](checkpoints/stage-1-spot-check.md)): offsets right in 20 of 20, two splitter fixes made; confirmed by the owner.*
+- [x] Re-running ingestion is idempotent.
+  - *Run 2: all 2,453 unchanged, nothing rewritten ([report](ingest/2026-12-18-breast-cancer-run2.json)); also covered by database tests.*
 
 **Evidence:** row counts, storage figure, the 20-trial spot check table, parser tests.
 
@@ -639,7 +643,7 @@ Planned decisions:
 | Stage | Status | Tag | Date | Key result |
 |---|---|---|---|---|
 | 0 Groundwork | Done | `v0.0-groundwork` | 18 Dec 2026 | Hosting works free on ZeroGPU (5/5 checks); 4 ADRs accepted; CI green |
-| 1 Data ingestion | Not started | | | |
+| 1 Data ingestion | Done | `v0.1-data` | 18 Dec 2026 | 2,453 trials, 48,083 rules, 48 MB; offsets exact; idempotent |
 | 2 Fixed RAG | Not started | | | |
 | 3 Evaluation | Not started | | | |
 | 4 Kaggle job | Not started | | | |

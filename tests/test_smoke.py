@@ -4,7 +4,7 @@ import importlib
 
 import pytest
 
-PACKAGES = ["ingest", "extract", "retrieval", "matcher", "agent", "api"]
+PACKAGES = ["ingest", "db", "extract", "retrieval", "matcher", "agent", "api"]
 
 
 @pytest.mark.parametrize("name", PACKAGES)

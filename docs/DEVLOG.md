@@ -2,6 +2,23 @@
 
 One entry per working session, newest first.
 
+## 2026-12-18 (Stage 1)
+
+- Did:
+  - Built ingestion: API client (`ingest/ctgov.py`), trial parser that drops contacts (`ingest/parse.py`), rule splitter with exact offsets (`ingest/criteria.py`), the database module (`db/`), and the `python -m ingest` command with a storage report.
+  - Tests: 46 (9 need a database; they run in CI against Postgres 17 + pgvector, and passed once against a temporary database on Neon).
+  - Set up Neon (Postgres 17, AWS US East 1) and loaded 2,453 breast cancer trials, 48,083 rules, 30,054 sites; 48 MB. A second run changed nothing.
+  - Spot-checked 20 random trials; fixed two splitter problems it found.
+- Learned:
+  - Writing one trial per transaction from India to US East took over 2 s per trial (about 8 round trips each). Batching 200 trials per transaction in pipeline mode brought the full load to 67 s.
+  - Neon's pooled connection holds sessions open, so dropping a database needs `WITH (FORCE)`.
+  - Postgres's English stemmer gives "pregnancy" and "pregnant" different stems; keyword search alone won't connect them, which is a reason for the embeddings in Stage 2.
+  - All cancer (level 2) is ~370 MB without vectors but ~1.5-2.1 GB with one vector per rule, so widening needs per-trial vectors or `halfvec`, as ADR-0001 expected.
+  - Eligibility text contains markdown escapes and repeatedly encoded HTML entities; kept as is for exact quotes.
+  - The owner confirmed the spot check (NCT07258563, NCT05490433); wrote the Stage 1 checkpoint and tagged `v0.1-data`.
+- Blocked on: nothing.
+- Next: Stage 2, the fixed RAG pipeline.
+
 ## 2026-12-18
 
 - Did:
