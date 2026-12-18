@@ -1,0 +1,23 @@
+# Private: original planning report stays on this machine only
+docs/*.pdf
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets
+.env
+.env.*
+*.token
+
+# Local data and logs (data is downloaded by scripts, never committed)
+data/
+*.log
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

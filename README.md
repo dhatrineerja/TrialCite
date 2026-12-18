@@ -1,0 +1,26 @@
+# TrialCite
+
+**Clinical trial matching where every eligibility call quotes its source.**
+
+Describe a fictional patient and get a shortlist of recruiting clinical trials. Each eligibility rule is marked *met*, *not met* or *unknown*. Every *met* or *not met* verdict comes with a quote from the trial's own text and a link to the record on ClinicalTrials.gov. If the system cannot cite the text, it says *unknown* rather than guessing.
+
+> **Not medical advice.** TrialCite is a research project by Dhatri Neerja. Use fictional patients only. It is meant to help a doctor check trials faster, not to make decisions.
+
+## Status
+
+🚧 **Stage 0: groundwork.** Nothing is built yet. See the [build plan](docs/PLAN.md) for stages, checkpoints and how each result will be backed by evidence.
+
+| Document | What it covers |
+|---|---|
+| [docs/PLAN.md](docs/PLAN.md) | Stages, checkpoints, evaluation protocol, risks |
+| [docs/PITCH.md](docs/PITCH.md) | The project in two minutes |
+| [docs/DATA.md](docs/DATA.md) | Data sources, terms, provider limits and model licences, each with the date it was checked |
+| [spikes/zerogpu-hosting/](spikes/zerogpu-hosting/) | Hosting test for the API |
+
+## Data
+
+Trial data comes from [ClinicalTrials.gov](https://clinicaltrials.gov), a U.S. Government database. TrialCite splits the eligibility text into rules, extracts structured fields and adds AI-generated verdicts; these modifications will be described in full on the live site. Benchmark data from the TREC Clinical Trials track is provided by NIST.
+
+## Licence
+
+Code: [MIT](LICENSE). Trial data keeps its own terms (see [docs/DATA.md](docs/DATA.md)).

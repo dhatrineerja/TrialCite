@@ -1,0 +1,6 @@
+gradio==6.0.1
+fastembed>=0.4
+numpy
+psutil
+pydantic
+uvicorn

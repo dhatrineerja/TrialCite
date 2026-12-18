@@ -1,0 +1,7 @@
+fastembed>=0.4
+numpy
+psutil
+pydantic
+uvicorn
+spaces
+torch==2.8.0
