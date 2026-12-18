@@ -9,7 +9,7 @@
 | **Owner** | Dhatri Neerja |
 | **Plan version** | 1.2, 18 Dec 2026 (Stage 0 decisions: ADR-0001, 0002, 0012; widening path and stretch Stage 9) |
 | **Companion document** | [PITCH.md](PITCH.md) |
-| **Status** | Stage 0: in progress |
+| **Status** | Stage 0 complete (18 Dec 2026); Stage 1 next |
 
 **Not medical advice.** TrialCite is a research project. It uses fictional patients only. It helps a doctor check trials faster and does not make decisions.
 
@@ -184,8 +184,8 @@ The order follows the source report's build plan, with a set-up stage before it 
 
 **Tasks**
 
-- [ ] Create the public repository with the layout above, a licence and CI running lint and an empty test.
-  - *18 Dec 2026: repository public; layout, `pyproject.toml` and `.github/workflows/ci.yml` (ruff, mypy, pytest) added and passing locally. Tick once CI is green on GitHub.*
+- [x] Create the public repository with the layout above, a licence and CI running lint and an empty test.
+  - *18 Dec 2026: repository public; layout, `pyproject.toml` and `.github/workflows/ci.yml` (ruff, mypy, pytest) added and passing locally. CI green on GitHub on `ebaa113`.*
 - [x] Choose the disease area and write it down (ADR-0001). Proposed: breast cancer, then widen to oncology if storage allows.
   - *[ADR-0001](adr/0001-disease-area-and-scope.md) accepted 18 Dec 2026. Breast cancer is the first data set only; the code stays disease-agnostic. Measured 17 Dec 2026: 2,454 recruiting breast cancer trials, about 46,700 rules, an estimated 200-300 MB on Neon (1 GB limit). See [DATA.md, Section 3](DATA.md#3-scope-and-storage-test).*
 - [x] Check current free-tier limits on each provider's own dashboard: Groq, Gemini, Neon, Kaggle GPU hours, Hugging Face Spaces, Vercel Hobby, Langfuse Hobby. Record the figures and the date checked in `docs/DATA.md`. The source report notes that several of these were unconfirmed.
@@ -202,7 +202,7 @@ The order follows the source report's build plan, with a set-up stage before it 
 
 **Checkpoint 0** (tag `v0.0-groundwork`)
 
-- [ ] Repository public, CI green.
+- [x] Repository public, CI green.
 - [x] Disease area, benchmark access and provider limits recorded with dates.
 - [x] Safety rules written.
 
@@ -638,7 +638,7 @@ Planned decisions:
 
 | Stage | Status | Tag | Date | Key result |
 |---|---|---|---|---|
-| 0 Groundwork | In progress | | | |
+| 0 Groundwork | Done | `v0.0-groundwork` | 18 Dec 2026 | Hosting works free on ZeroGPU (5/5 checks); 4 ADRs accepted; CI green |
 | 1 Data ingestion | Not started | | | |
 | 2 Fixed RAG | Not started | | | |
 | 3 Evaluation | Not started | | | |

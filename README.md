@@ -10,7 +10,7 @@ Describe a fictional patient and get a shortlist of recruiting clinical trials. 
 
 ## Status
 
-🚧 **Stage 0: groundwork.** Nothing is built yet. See the [build plan](docs/PLAN.md) for stages, checkpoints and how each result will be backed by evidence.
+🚧 **Stage 0 (groundwork) complete, 18 Dec 2026** ([checkpoint](docs/checkpoints/stage-0.md)). Next: Stage 1, data ingestion. No app is built yet. See the [build plan](docs/PLAN.md) for stages, checkpoints and how each result will be backed by evidence.
 
 | Document | What it covers |
 |---|---|

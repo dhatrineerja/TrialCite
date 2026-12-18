@@ -1,6 +1,9 @@
 # Changelog
 
-## Unreleased
+## v0.0-groundwork (18 Dec 2026)
+
+Stage 0 complete; see [docs/checkpoints/stage-0.md](docs/checkpoints/stage-0.md).
+
 
 - Project set up: build plan, pitch, data and provider checks, and a local hosting test.
 - Repository layout, CI (ruff, mypy, pytest) and a placeholder test.

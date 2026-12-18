@@ -13,6 +13,7 @@ One entry per working session, newest first.
   - Counted recruiting trials for wider scopes (65,331 in total; 18,927 cancer) and wrote the widening path into ADR-0001: four levels, design rules for Stage 1, and a new stretch Stage 9 (all cancer, `v1.1-oncology`) in PLAN.md.
   - Wrote `docs/SAFETY.md`.
   - Added the repository layout, `pyproject.toml` (ruff, mypy, pytest), a placeholder test and the CI workflow.
+  - Pushed; CI green on its first run. Wrote the Stage 0 checkpoint and tagged `v0.0-groundwork`.
 - Learned:
   - Groq's free plan allows only 100 requests and 200K tokens per day per model. One LLM call per rule is not possible; the matcher must check all of a trial's rules in one call, and the benchmark can't run on the free plan in one go. Groq's Llama chat models are enterprise-only, so the free models are gpt-oss-120b, gpt-oss-20b and qwen3.8-27b.
   - Gemini's Flash models allow only 20 requests a day, but Gemma 4 through the Gemini API allows 14.4K, which makes it the practical choice for offline benchmark runs (ADR-0012).
@@ -20,7 +21,7 @@ One entry per working session, newest first.
   - The NIST licence page could only be read in fragments by the fetch tool; the owner copied the full wording into ADR-0002 by hand. It asks that anyone distributing NIST data include a set statement, so NIST files stay out of the repo and are downloaded by scripts.
   - On ZeroGPU, `PORT` is 7861 and already taken by the platform; the app must listen on `GRADIO_SERVER_PORT` or 7860. `gradio_client` 2.0 renamed `hf_token` to `token`.
 - Blocked on: nothing.
-- Next: push so CI runs on GitHub; checkpoint note; tag `v0.0-groundwork`.
+- Next: Stage 1, data ingestion, following ADR-0001's design rules.
 
 ## 2026-12-17
 
