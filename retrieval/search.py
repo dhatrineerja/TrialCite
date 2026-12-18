@@ -42,6 +42,8 @@ class Filters:
     region: str | None = None
     country: str | None = None
     max_km: float | None = None
+    # None allows every overall status; the live app only shows recruiting trials.
+    statuses: tuple[str, ...] | None = ("RECRUITING",)
 
 
 @dataclass(frozen=True)
@@ -85,7 +87,9 @@ def search(
         if place is None:
             notes.append(f"Could not place '{filters.city}'; distance is not used.")
     near = (place.lat, place.lon) if place else None
-    allowed = dbr.filtered_trials(conn, filters.area, filters.age, filters.sex, near)
+    allowed = dbr.filtered_trials(
+        conn, filters.area, filters.age, filters.sex, near, filters.statuses
+    )
     if place and filters.max_km is not None:
         allowed = {n: km for n, km in allowed.items() if km is not None and km <= filters.max_km}
     ids = sorted(allowed)

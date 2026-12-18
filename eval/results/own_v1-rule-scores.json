@@ -1,0 +1,90 @@
+{
+  "trials_labelled": 62,
+  "checked": {
+    "n": 2183,
+    "accuracy": 0.8351,
+    "abstention": 0.8933,
+    "answered": 233,
+    "error_when_answering": 0.2876,
+    "confusion": {
+      "met->met": 105,
+      "met->not_met": 2,
+      "met->unknown": 25,
+      "not_met->met": 7,
+      "not_met->not_met": 61,
+      "not_met->unknown": 33,
+      "unknown->met": 65,
+      "unknown->not_met": 228,
+      "unknown->unknown": 1657
+    }
+  },
+  "claimed_before_citation_check": {
+    "n": 2183,
+    "accuracy": 0.8305,
+    "abstention": 0.8452,
+    "answered": 338,
+    "error_when_answering": 0.3757,
+    "confusion": {
+      "met->met": 108,
+      "met->not_met": 3,
+      "met->unknown": 27,
+      "not_met->met": 11,
+      "not_met->not_met": 103,
+      "not_met->unknown": 86,
+      "unknown->met": 58,
+      "unknown->not_met": 185,
+      "unknown->unknown": 1602
+    }
+  },
+  "by_section": {
+    "exclusion": {
+      "n": 725,
+      "accuracy": 0.931,
+      "abstention": 0.96,
+      "answered": 29,
+      "error_when_answering": 0.4828,
+      "confusion": {
+        "met->met": 9,
+        "met->unknown": 4,
+        "not_met->met": 1,
+        "not_met->not_met": 6,
+        "not_met->unknown": 9,
+        "unknown->met": 3,
+        "unknown->not_met": 33,
+        "unknown->unknown": 660
+      }
+    },
+    "inclusion": {
+      "n": 1458,
+      "accuracy": 0.7874,
+      "abstention": 0.8601,
+      "answered": 204,
+      "error_when_answering": 0.2598,
+      "confusion": {
+        "met->met": 96,
+        "met->not_met": 2,
+        "met->unknown": 21,
+        "not_met->met": 6,
+        "not_met->not_met": 55,
+        "not_met->unknown": 24,
+        "unknown->met": 62,
+        "unknown->not_met": 195,
+        "unknown->unknown": 997
+      }
+    }
+  },
+  "citation_faithfulness": {
+    "checked": 233,
+    "supports": 0.7897
+  },
+  "trial_status_by_grade": {
+    "grade 0: conflict": 25,
+    "grade 0: possible match": 23,
+    "grade 1: conflict": 13,
+    "grade 1: possible match": 14,
+    "grade 2: conflict": 7,
+    "grade 2: possible match": 41
+  },
+  "excluded_trials_flagged_conflict": 0.4815,
+  "verdict_trials": 123
+}

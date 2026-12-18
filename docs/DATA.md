@@ -369,6 +369,39 @@ This replaces Section 13's estimate (~30 KB per trial for one vector per rule, p
 
 **Rule structure that matters for matching:** 14,013 of 48,083 rules (29%), in 922 trials, are nested under another rule or belong to a cohort (a label heading, or an inline "label:" prefix repeated across rules). Such rules are often alternatives, so the matcher never marks a trial as a conflict from them alone ([ADR-0005](adr/0005-citation-check.md)).
 
+## 15. Benchmark index (TREC 2021 snapshot) ✅ loaded, embedding
+
+**Built 18 Dec 2026** ([report](ingest/bench-2021-build.json)) per [ADR-0010](adr/0010-benchmark-index.md) option A. Local Docker Postgres 17.12 with pgvector 1.0.0 (`pgvector/pgvector:pg17`, database `bench_2021`), never the live Neon database. Same parser (`eval/benchmark/snapshot.py` maps the 2021 XML onto the Stage 1 trial record), the same rule splitter and the same embedding model as the live index. Offline evaluation only; the snapshot is never shown in the app.
+
+| Measure | Value |
+|---|---|
+| Snapshot | ClinicalTrials.gov, 27 April 2021, `public.xsd` XML, from trec-cds.org |
+| Trials loaded | **375,580** (expected 375,580 per ir_datasets, 375,581 per the 2022 overview): matches |
+| Parse failures | 0; 932 trials have no eligibility text |
+| Rules | 4,960,463 |
+| Judged trials missing from the index | 0 of 26,162 (2021) and 0 of 26,585 (2022) |
+| Database size before embedding | 3.29 GB |
+| Load time | 1,555 s from the owner's machine |
+| Not stored | site contacts (names, emails, phones); sites themselves are not read, as topics have no location |
+
+**Files and checksums** (downloaded 18 Dec 2026, `data/bench/manifest.json`; not committed):
+
+| File | Bytes | SHA-256 |
+|---|---|---|
+| `ClinicalTrials.2021-04-27.part1.zip` | 382,792,518 | `4caa9579290adaa974efae6f5be170c8964c0fb5d110c1bdb935b331d0bf3ec2` |
+| `ClinicalTrials.2021-04-27.part2.zip` | 378,478,271 | `6f4800b0c9e57af5bcef039c2d0661b2c5e844bb5025f959d7a940c03c2d902d` |
+| `ClinicalTrials.2021-04-27.part3.zip` | 375,998,752 | `1190a5bd629d011dc7011b42b92f94cb7ec0ec21522bafb7701aaee826a42fce` |
+| `ClinicalTrials.2021-04-27.part4.zip` | 360,825,058 | `d10ecad6993dea01e9f581e0104cdff6cd8120d0bc851de87d088cf799a7dd98` |
+| `ClinicalTrials.2021-04-27.part5.zip` | 296,625,845 | `17c773184de8fea9cfcac5cd0cca45c816f4c4ac7568d35d7b0873f63bfc1602` |
+| `topics2021.xml` | 64,618 | `94bda921ce7c40a0353f251abb2ea938c77331759a9f83a36abd145ab5840aca` |
+| `topics2022.xml` | 32,423 | `c5d37709ba14f6cb341b0bea35a7f43bd1cf93647f939659667975229a7abe91` |
+| `qrels2021.txt` | 676,496 | `ba7a2cddc90285e75cd76adcd483394a6c9bacf7017113222058ba6537e6d8ac` |
+| `qrels2022.txt` | 666,030 | `e569a531489e03f7b1fab03fe169c8ea66f4a59e8180fa9858b1a6e4bdcb0c5c` |
+
+**Licences:** topics and judgements are NIST works (nist.gov/open/license): name NIST as the source and note changes. Trial text is ClinicalTrials.gov data (Section 1); the snapshot is not redistributed because it can't be kept current. Cite the TREC 2021 and 2022 Clinical Trials overviews (Roberts et al.).
+
+**Search cost at this size:** with no recruiting filter, every query considers all 375,580 trials. Keyword search with a short parsed query takes ~12 s; with a whole topic as the query (~77 OR terms) it takes ~265 s, almost all of it ranking ~5M rules. Fine for an overnight benchmark run, but too slow for a live index of this size.
+
 ## Still open (needs you)
 
 Groq, Gemini and Kaggle limits were all recorded on 18 Dec 2026 (Sections 6 and 10).

@@ -10,6 +10,7 @@ dependencies = ["psycopg[binary]>=3.2", "fastembed>=0.5"]
 
 [project.optional-dependencies]
 dev = ["ruff>=0.8", "mypy>=1.13", "pytest>=8"]
+eval = ["ir-measures>=0.4.3"]
 
 [tool.setuptools]
 packages = ["ingest", "db", "extract", "retrieval", "matcher", "agent", "api"]
@@ -25,7 +26,7 @@ select = ["E", "F", "W", "I", "B", "UP"]
 [tool.mypy]
 python_version = "3.12"
 strict = true
-files = ["ingest", "db", "extract", "retrieval", "matcher", "agent", "api", "tests"]
+files = ["ingest", "db", "extract", "retrieval", "matcher", "agent", "api", "eval", "tests"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

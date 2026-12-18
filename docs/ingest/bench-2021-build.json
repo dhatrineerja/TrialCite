@@ -1,0 +1,36 @@
+{
+  "load": {
+    "date": "2026-12-18T18:27:14+00:00",
+    "files": 375580,
+    "parsed": 375580,
+    "failed": 0,
+    "no_criteria": 932,
+    "rules": 4960463,
+    "new": 375580,
+    "changed": 0,
+    "unchanged": 0,
+    "seconds": 1555,
+    "failures": []
+  },
+  "check": {
+    "trials": 375580,
+    "expected": [
+      375580,
+      375581
+    ],
+    "matches_expected": true,
+    "rules": 4960463,
+    "trials_embedded": 0,
+    "database_bytes": 3289126579,
+    "judged_missing": {
+      "2021": {
+        "count": 0,
+        "ids": []
+      },
+      "2022": {
+        "count": 0,
+        "ids": []
+      }
+    }
+  }
+}

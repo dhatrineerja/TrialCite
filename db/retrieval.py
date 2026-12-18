@@ -60,8 +60,11 @@ def filtered_trials(
     age: float | None,
     sex: str | None,
     near: tuple[float, float] | None,
+    statuses: tuple[str, ...] | None = ("RECRUITING",),
 ) -> dict[str, float | None]:
-    """Recruiting trials in the area that pass the age and sex limits.
+    """Trials in the area with an allowed overall status that pass the age and sex limits.
+
+    statuses=None allows every status (the 2021 benchmark judges closed trials too).
 
     Returns each trial's distance in km to its nearest open site (None when
     no location was given, or the trial has no site coordinates).
@@ -79,7 +82,7 @@ def filtered_trials(
              AND (l.status IS NULL OR l.status = ANY(%(open)s))) AS nearest_km
         FROM trials t
         JOIN trial_areas a ON a.nct_id = t.nct_id AND a.area = %(area)s
-        WHERE t.overall_status = 'RECRUITING'
+        WHERE (%(statuses)s::text[] IS NULL OR t.overall_status = ANY(%(statuses)s::text[]))
           AND (%(age)s::float8 IS NULL OR t.min_age_years IS NULL
                OR t.min_age_years <= %(age)s::float8)
           AND (%(age)s::float8 IS NULL OR t.max_age_years IS NULL
@@ -93,6 +96,7 @@ def filtered_trials(
             "lat": lat,
             "lon": lon,
             "open": list(OPEN_SITE_STATUSES),
+            "statuses": list(statuses) if statuses is not None else None,
         },
     ).fetchall()
     return {r[0]: (float(r[1]) if r[1] is not None else None) for r in rows}
@@ -168,9 +172,9 @@ class TrialForChunking:
 
 
 def trials_needing_chunks(
-    conn: psycopg.Connection[Any], area: str, model: str
+    conn: psycopg.Connection[Any], area: str, model: str, limit: int | None = None
 ) -> list[TrialForChunking]:
-    """Trials in the area with no chunks for this model and content."""
+    """Trials in the area with no chunks for this model and content (the first `limit`)."""
     rows = conn.execute(
         """
         SELECT t.nct_id, t.title, t.conditions, t.content_hash, t.criteria_text,
@@ -187,8 +191,9 @@ def trials_needing_chunks(
                           AND c.model = %(model)s AND c.source_hash = t.content_hash)
         GROUP BY t.nct_id
         ORDER BY t.nct_id
+        LIMIT %(limit)s
         """,
-        {"area": area, "model": model},
+        {"area": area, "model": model, "limit": limit},
     ).fetchall()
     return [
         TrialForChunking(
@@ -281,3 +286,11 @@ def trial_details(conn: psycopg.Connection[Any], ids: list[str]) -> dict[str, Tr
         )
         for t in trials
     }
+
+
+def content_hashes(conn: psycopg.Connection[Any], ids: list[str]) -> dict[str, str]:
+    """Each trial's current content hash, so labels can be tied to a trial version."""
+    rows = conn.execute(
+        "SELECT nct_id, content_hash FROM trials WHERE nct_id = ANY(%s)", (ids,)
+    ).fetchall()
+    return {r[0]: r[1] for r in rows}

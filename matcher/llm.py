@@ -316,6 +316,22 @@ def chain_from_env(country: str | None, cache_path: Path | None = None) -> Fallb
     return FallbackChain(providers, allow_gemini=gemini_allowed(country), cache=cache)
 
 
+OFFLINE_MODELS = ("gemma-4-31b-it", "gemini-3.5-flash-lite")
+
+
+def offline_chain(cache_path: Path) -> FallbackChain:
+    """ADR-0012's offline evaluation chain: Gemma 4 31B, then Flash Lite, via the Gemini API.
+
+    Use a cache file of its own: the cache is keyed by prompt, so sharing it with
+    live runs could hand back another model's answer.
+    """
+    key = os.environ.get("GEMINI_API_KEY")
+    if not key:
+        raise LLMError("GEMINI_API_KEY is not set")
+    providers: list[Provider] = [GeminiProvider(m, key) for m in OFFLINE_MODELS]
+    return FallbackChain(providers, allow_gemini=True, cache=Cache(cache_path))
+
+
 def parse_json(text: str) -> Any:
     """Parse a JSON answer, tolerating a ```json fence around it."""
     t = text.strip()

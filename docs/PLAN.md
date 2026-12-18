@@ -278,13 +278,13 @@ The order follows the source report's build plan, with a set-up stage before it 
 
 **Tasks**
 
-- [ ] Own set: write 30-50 fictional patient cases covering easy, borderline and tricky cases (missing details, synonyms such as "heart attack" vs "myocardial infarction", exclusion traps).
-- [ ] Label relevant trials per case, and label a sample of per-criterion verdicts by hand. Write the labelling guide in `eval/labels/GUIDE.md`.
+- [x] Own set: write 30-50 fictional patient cases covering easy, borderline and tricky cases (missing details, synonyms such as "heart attack" vs "myocardial infarction", exclusion traps).
+- [x] Label relevant trials per case, and label a sample of per-criterion verdicts by hand. Write the labelling guide in `eval/labels/GUIDE.md`.
 - [ ] Public benchmark: build a separate **benchmark index** (see Stage 3b below) and load the TREC topics and judgements into it.
-- [ ] Filter-only baseline: structured filters plus keyword search, no LLM.
+- [x] Filter-only baseline: structured filters plus keyword search, no LLM.
 - [ ] Run filter-only and fixed RAG on both sets and save results files.
-- [ ] Measure cost per query and latency.
-- [ ] First draft of `docs/EVAL_REPORT.md`.
+- [x] Measure cost per query and latency.
+- [x] First draft of `docs/EVAL_REPORT.md`.
 
 #### Stage 3b: Benchmark index
 
@@ -317,27 +317,27 @@ The order follows the source report's build plan, with a set-up stage before it 
 
 **Tasks**
 
-- [ ] Write ADR-0010 to choose the benchmark index design:
+- [x] Write ADR-0010 to choose the benchmark index design:
   - **Option A (preferred): the full snapshot, indexed offline.** Index all ~375k trials in a local Postgres with pgvector (in Docker), or in a Kaggle notebook, but not on the free Neon tier. Treat trials nobody judged as not relevant, which is standard TREC practice. This is the only setup that allows a fair comparison with published TREC and TrialGPT numbers.
   - **Option B (fallback): only the judged trials,** about 48.7k across both years. This is cheaper, but recall comes out higher than it really is, because every candidate was already picked by the participants' systems. If you use it, label every result "judged-only subset" and do not compare it with published numbers.
-- [ ] `eval/benchmark/download.py`: download the 5 corpus zips, the topics and the judgements; check them against the stored checksums; and record the download date.
-- [ ] `eval/benchmark/build_index.py`: parse the snapshot XML with the **same** Stage 1 parser and criteria splitter, and embed with the **same** model as the live index. Write to a separate database or schema called `bench_2021`, so it can never mix with the live index.
+- [x] `eval/benchmark/download.py`: download the 5 corpus zips, the topics and the judgements; check them against the stored checksums; and record the download date.
+- [x] `eval/benchmark/build_index.py`: parse the snapshot XML with the **same** Stage 1 parser and criteria splitter, and embed with the **same** model as the live index. Write to a separate database or schema called `bench_2021`, so it can never mix with the live index.
 - [ ] Turn TREC topics into the patient-input format the pipeline expects. Keep the original text, and log any parsing failures.
 - [ ] Map TREC grades onto the evaluation:
   - Retrieval: count grade 2 (eligible) as relevant. Report a second figure that also counts grade 1 (excluded) as relevant.
   - Exclusion checking: for trials graded 1, check whether the matcher marks at least one exclusion rule *not met*. This tests the "reads the eligibility text" claim directly.
-- [ ] Turn off the filters that don't apply to the benchmark: location, and "recruiting only". TREC topics have no location, and the snapshot holds every status. Record which filters were off in each results file.
-- [ ] Use the official TREC measures from the overview paper, such as NDCG@10 and P@10, alongside recall@k. Score with `trec_eval` or `ir_measures`, so the numbers are comparable.
-- [ ] Split the topics: use the 2021 topics (75) as the dev set for tuning, and keep the 2022 topics (50) held out for final results only. Record the split in ADR-0010.
+- [x] Turn off the filters that don't apply to the benchmark: location, and "recruiting only". TREC topics have no location, and the snapshot holds every status. Record which filters were off in each results file.
+- [x] Use the official TREC measures from the overview paper, such as NDCG@10 and P@10, alongside recall@k. Score with `trec_eval` or `ir_measures`, so the numbers are comparable.
+- [x] Split the topics: use the 2021 topics (75) as the dev set for tuning, and keep the 2022 topics (50) held out for final results only. Record the split in ADR-0010.
 - [ ] Budget LLM calls. Per-criterion checks on 50+ topics × top-k trials use a lot of free quota. Cache every LLM call by (trial, rule, patient) and cap k (for example, k = 10 for the criterion stage). Put the call count and estimated cost in the results file.
 - [ ] Add `make bench`, which runs download → build → run → score, so anyone can reproduce the benchmark from a clean machine.
-- [ ] Add a "Benchmark index" section to `docs/DATA.md`: snapshot date, counts, checksums, licence wording, and the date you checked it.
+- [x] Add a "Benchmark index" section to `docs/DATA.md`: snapshot date, counts, checksums, licence wording, and the date you checked it.
 
 **Checkpoint 3** (tag `v0.3-eval`)
 
 - [ ] One command reproduces each baseline run on the own set and on the benchmark.
-- [ ] The benchmark index is built from the April 27, 2021 snapshot. Its trial count matches the expected corpus size (375,580 or 375,581), or the difference is explained.
-- [ ] Every judged trial ID in both judgement files is found in the benchmark index, or the missing ones are listed.
+- [x] The benchmark index is built from the April 27, 2021 snapshot. Its trial count matches the expected corpus size (375,580 or 375,581), or the difference is explained.
+- [x] Every judged trial ID in both judgement files is found in the benchmark index, or the missing ones are listed.
 - [ ] Results files exist for filter-only and fixed RAG on both sets. Each file records `index: bench_2021`, the design option (A or B), the filters that were off, and the dev or test split.
 - [ ] ADR-0002 (terms) and ADR-0010 (benchmark index design) are accepted.
 - [ ] Labelling guide and agreement check written (if a second person labels a subset, report agreement; if not, say so).

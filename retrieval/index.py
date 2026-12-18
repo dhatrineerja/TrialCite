@@ -27,12 +27,15 @@ def build_index(
     batch_trials: int = 100,
     log: Any = None,
 ) -> dict[str, int]:
-    todo = dbr.trials_needing_chunks(conn, area, embedder.model)
-    n_chunks = 0
-    for i in range(0, len(todo), batch_trials):
-        part = todo[i : i + batch_trials]
+    """Embed every trial in the area that lacks chunks for its current content.
+
+    Works a page at a time, so memory stays flat for large indexes, and each
+    batch commits on its own, so an interrupted run resumes where it stopped.
+    """
+    n_trials = n_chunks = 0
+    while todo := dbr.trials_needing_chunks(conn, area, embedder.model, limit=batch_trials):
         texts: list[tuple[str, int, str, str]] = []
-        for t in part:
+        for t in todo:
             for idx, text in enumerate(build_chunks(t.title, t.conditions, t.rules)):
                 texts.append((t.nct_id, idx, text, t.content_hash))
         vecs = embedder.embed_passages([x[2] for x in texts])
@@ -43,10 +46,11 @@ def build_index(
                 for (n, idx, text, h), v in zip(texts, vecs, strict=True)
             ],
         )
+        n_trials += len(todo)
         n_chunks += len(texts)
         if log:
-            log(f"{min(i + batch_trials, len(todo))}/{len(todo)} trials, {n_chunks} chunks")
-    return {"trials_embedded": len(todo), "chunks_written": n_chunks}
+            log(f"{n_trials} trials, {n_chunks} chunks")
+    return {"trials_embedded": n_trials, "chunks_written": n_chunks}
 
 
 def chunk_storage(conn: psycopg.Connection[Any]) -> dict[str, Any]:

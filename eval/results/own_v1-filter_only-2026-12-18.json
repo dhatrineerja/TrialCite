@@ -1,0 +1,2565 @@
+{
+ "set": "own_v1",
+ "system": "filter_only",
+ "index": "live",
+ "area": "breast cancer",
+ "k": 10,
+ "date": "2026-12-18T17:48:55+00:00",
+ "git_sha": "0de674a",
+ "filters_off": [
+  "distance"
+ ],
+ "llm_calls": 0,
+ "llm_calls_cached": 0,
+ "llm_models": [],
+ "input_tokens": 0,
+ "output_tokens": 0,
+ "latency_s": {
+  "p50": 8.84,
+  "p95": 12.91
+ },
+ "cases": [
+  {
+   "case": "E01",
+   "category": "easy",
+   "fields": {
+    "age": 62.0,
+    "sex": "FEMALE"
+   },
+   "n_after_filters": 2359,
+   "hits": [
+    {
+     "nct_id": "NCT05269381",
+     "score": 22.900000393390656,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT05092373",
+     "score": 17.10000115633011,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT06805812",
+     "score": 16.200000002980232,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 14.300000011920929,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 12.400000214576721,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT02918474",
+     "score": 11.400000393390656,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 10.100000381469727,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 10.000000193715096,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT07137416",
+     "score": 7.100000202655792,
+     "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f"
+    },
+    {
+     "nct_id": "NCT05969860",
+     "score": 6.799999907612801,
+     "content_hash": "9be5cd47322daeca4220de258a218cdcd2e8af557223bcafe17caa58ea70ad4e"
+    }
+   ],
+   "seconds": 3.5
+  },
+  {
+   "case": "E02",
+   "category": "easy",
+   "fields": {
+    "age": 45.0,
+    "sex": "FEMALE"
+   },
+   "n_after_filters": 2363,
+   "hits": [
+    {
+     "nct_id": "NCT05092373",
+     "score": 23.900000393390656,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 21.900000751018524,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 21.200001150369644,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 15.699999809265137,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 15.300000190734863,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 14.499999821186066,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT02918474",
+     "score": 13.90000057220459,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT06805812",
+     "score": 12.000000193715096,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 7.900000192224979,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT04771520",
+     "score": 7.700000286102295,
+     "content_hash": "1e0ca31247f0bf7aed6033d3fc0952ba4841613252feb0236ac77796d0b93c27"
+    }
+   ],
+   "seconds": 1.5
+  },
+  {
+   "case": "E03",
+   "category": "easy",
+   "fields": {
+    "age": 55.0,
+    "sex": "FEMALE"
+   },
+   "n_after_filters": 2370,
+   "hits": [
+    {
+     "nct_id": "NCT05092373",
+     "score": 12.300000011920929,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT06805812",
+     "score": 12.200000002980232,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 11.899999797344208,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 11.700000382959843,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 10.799999833106995,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 10.399999812245369,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 9.399999812245369,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT02918474",
+     "score": 9.300000011920929,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 8.100000001490116,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 7.400000095367432,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    }
+   ],
+   "seconds": 1.17
+  },
+  {
+   "case": "E04",
+   "category": "easy",
+   "fields": {
+    "age": 68.0,
+    "sex": "FEMALE"
+   },
+   "n_after_filters": 2321,
+   "hits": [
+    {
+     "nct_id": "NCT06805812",
+     "score": 12.399999812245369,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT05092373",
+     "score": 12.000000387430191,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 10.599999815225601,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 10.200000002980232,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 10.000000596046448,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 9.399999812245369,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT02918474",
+     "score": 9.300000011920929,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 8.700000382959843,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 7.900000192224979,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 5.900000192224979,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    }
+   ],
+   "seconds": 0.92
+  },
+  {
+   "case": "E05",
+   "category": "easy",
+   "fields": {
+    "age": 50.0,
+    "sex": "FEMALE"
+   },
+   "n_after_filters": 2375,
+   "hits": [
+    {
+     "nct_id": "NCT05092373",
+     "score": 12.300000190734863,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT06805812",
+     "score": 12.000000193715096,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 10.800000578165054,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 10.300000369548798,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 10.200000002980232,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 9.399999812245369,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT02918474",
+     "score": 9.300000011920929,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 8.900000393390656,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 7.900000192224979,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 5.800000190734863,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    }
+   ],
+   "seconds": 0.95
+  },
+  {
+   "case": "E06",
+   "category": "easy",
+   "fields": {
+    "age": 39.0,
+    "sex": "FEMALE"
+   },
+   "n_after_filters": 2309,
+   "hits": [
+    {
+     "nct_id": "NCT05092373",
+     "score": 22.30000001192093,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 19.699999630451202,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 16.200000196695328,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 14.800000578165054,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 14.100000202655792,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT02918474",
+     "score": 13.400000005960464,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT06805812",
+     "score": 12.200000002980232,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT04090567",
+     "score": 7.999999910593033,
+     "content_hash": "29c948bd186bd6d557cc37c51af0eb3f3c1d3ce6d8609937f6086ef7b6fd72cd"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 7.900000192224979,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT04771520",
+     "score": 7.900000095367432,
+     "content_hash": "1e0ca31247f0bf7aed6033d3fc0952ba4841613252feb0236ac77796d0b93c27"
+    }
+   ],
+   "seconds": 1.67
+  },
+  {
+   "case": "E07",
+   "category": "easy",
+   "fields": {
+    "age": 71.0,
+    "sex": "FEMALE"
+   },
+   "n_after_filters": 2159,
+   "hits": [
+    {
+     "nct_id": "NCT06805812",
+     "score": 13.900000393390656,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT05092373",
+     "score": 11.900000393390656,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 11.799999833106995,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 10.200000002980232,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 10.000000596046448,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 9.600000575184822,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 9.399999812245369,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT02918474",
+     "score": 9.300000011920929,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 7.900000192224979,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT05868226",
+     "score": 6.300000287592411,
+     "content_hash": "23ae9de2e7d5d77e83ee906c36a5966b133b483a9a863796cf79275ed42225f0"
+    }
+   ],
+   "seconds": 0.97
+  },
+  {
+   "case": "E08",
+   "category": "easy",
+   "fields": {
+    "age": 47.0,
+    "sex": "FEMALE"
+   },
+   "n_after_filters": 2356,
+   "hits": [
+    {
+     "nct_id": "NCT05092373",
+     "score": 12.100000202655792,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT06805812",
+     "score": 11.800000384449959,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 10.699999809265137,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 10.200000002980232,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 10.000000596046448,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 9.399999812245369,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT02918474",
+     "score": 9.300000011920929,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 8.800000384449959,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 8.100000001490116,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 6.200000002980232,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    }
+   ],
+   "seconds": 0.89
+  },
+  {
+   "case": "E09",
+   "category": "easy",
+   "fields": {
+    "age": 58.0,
+    "sex": "FEMALE"
+   },
+   "n_after_filters": 2363,
+   "hits": [
+    {
+     "nct_id": "NCT05092373",
+     "score": 22.30000001192093,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 19.400001168251038,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 18.900000393390656,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 15.200000196695328,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 14.800000578165054,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 14.100000202655792,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT02918474",
+     "score": 13.400000005960464,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT06805812",
+     "score": 12.000000193715096,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 7.900000192224979,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT04771520",
+     "score": 7.700000286102295,
+     "content_hash": "1e0ca31247f0bf7aed6033d3fc0952ba4841613252feb0236ac77796d0b93c27"
+    }
+   ],
+   "seconds": 0.88
+  },
+  {
+   "case": "E10",
+   "category": "easy",
+   "fields": {
+    "age": 52.0,
+    "sex": "FEMALE"
+   },
+   "n_after_filters": 2368,
+   "hits": [
+    {
+     "nct_id": "NCT05092373",
+     "score": 26.200000405311584,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 24.200001150369644,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 21.600000023841858,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT06805812",
+     "score": 21.200000002980232,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 16.500000596046448,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 15.300000190734863,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 15.200000196695328,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT02918474",
+     "score": 13.400000005960464,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT04771520",
+     "score": 10.799999833106995,
+     "content_hash": "1e0ca31247f0bf7aed6033d3fc0952ba4841613252feb0236ac77796d0b93c27"
+    },
+    {
+     "nct_id": "NCT05098210",
+     "score": 9.400000214576721,
+     "content_hash": "82287f66c1017aaac0b89dff5491fac0337cc4c5a828643f9eb7e789cfb146d3"
+    }
+   ],
+   "seconds": 1.03
+  },
+  {
+   "case": "S01",
+   "category": "synonym",
+   "fields": {
+    "age": 60.0,
+    "sex": "FEMALE"
+   },
+   "n_after_filters": 2373,
+   "hits": [
+    {
+     "nct_id": "NCT05269381",
+     "score": 13.699999809265137,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT05092373",
+     "score": 13.399999812245369,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 11.699999809265137,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 10.600000575184822,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 9.399999812245369,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT02918474",
+     "score": 9.100000202655792,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 8.700000584125519,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT06805812",
+     "score": 7.6999999061226845,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT01793168",
+     "score": 5.300000011920929,
+     "content_hash": "5912ae8fafbedd868d1c048e5d81857cca370d0ea80e9302d6abf15e35272a56"
+    },
+    {
+     "nct_id": "NCT04771520",
+     "score": 5.100000202655792,
+     "content_hash": "1e0ca31247f0bf7aed6033d3fc0952ba4841613252feb0236ac77796d0b93c27"
+    }
+   ],
+   "seconds": 9.38
+  },
+  {
+   "case": "S02",
+   "category": "synonym",
+   "fields": {
+    "age": 44.0,
+    "sex": "FEMALE"
+   },
+   "n_after_filters": 2342,
+   "hits": [
+    {
+     "nct_id": "NCT06805812",
+     "score": 2.8000001460313797,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 2.5000000968575478,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT06253871",
+     "score": 2.400000050663948,
+     "content_hash": "f10e150d37b6471323d033710fd56a863167e1e94608f01c56431e8163778259"
+    },
+    {
+     "nct_id": "NCT05092373",
+     "score": 2.200000047683716,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT05868226",
+     "score": 1.700000025331974,
+     "content_hash": "23ae9de2e7d5d77e83ee906c36a5966b133b483a9a863796cf79275ed42225f0"
+    },
+    {
+     "nct_id": "NCT07977736",
+     "score": 1.6000000536441803,
+     "content_hash": "57b08063fd303d0b9051c8c37cb94ca644adfa135c7ee811be198d059812aa3b"
+    },
+    {
+     "nct_id": "NCT06876714",
+     "score": 1.600000023841858,
+     "content_hash": "7acddd52fd03797449b48071420258bfb327162b9e2544bbea05777c39fc2ddd"
+    },
+    {
+     "nct_id": "NCT06586957",
+     "score": 1.5999999791383743,
+     "content_hash": "b0a9686de30bd4056b493e4d476e18e28fdf3913607b5c0406830f62d8023ff6"
+    },
+    {
+     "nct_id": "NCT06590857",
+     "score": 1.400000050663948,
+     "content_hash": "a539cf76b074f370c5422a6f0e4630958fce504a9f76140ac2593d76a9b86073"
+    },
+    {
+     "nct_id": "NCT06016387",
+     "score": 1.4000000357627869,
+     "content_hash": "c980ec99ca5e22febaa8ef59d6840621c857fbe89b204cda3f8a2e194f681bf9"
+    }
+   ],
+   "seconds": 3.11
+  },
+  {
+   "case": "S03",
+   "category": "synonym",
+   "fields": {
+    "age": 66.0,
+    "sex": "FEMALE"
+   },
+   "n_after_filters": 2322,
+   "hits": [
+    {
+     "nct_id": "NCT06805812",
+     "score": 15.600000575184822,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 12.700000584125519,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT07137416",
+     "score": 7.200000196695328,
+     "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f"
+    },
+    {
+     "nct_id": "NCT05092373",
+     "score": 6.999999910593033,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 6.999999910593033,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT05969860",
+     "score": 6.6999999061226845,
+     "content_hash": "9be5cd47322daeca4220de258a218cdcd2e8af557223bcafe17caa58ea70ad4e"
+    },
+    {
+     "nct_id": "NCT02918474",
+     "score": 5.700000107288361,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT05868226",
+     "score": 5.100000001490116,
+     "content_hash": "23ae9de2e7d5d77e83ee906c36a5966b133b483a9a863796cf79275ed42225f0"
+    },
+    {
+     "nct_id": "NCT07042581",
+     "score": 4.700000107288361,
+     "content_hash": "bd7102d8b251a41d1224ce06d7f387acaa587b09637e5540e1ce04866dcf1c3f"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 4.6999999061226845,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    }
+   ],
+   "seconds": 9.08
+  },
+  {
+   "case": "S04",
+   "category": "synonym",
+   "fields": {
+    "age": 57.0,
+    "sex": "FEMALE"
+   },
+   "n_after_filters": 2363,
+   "hits": [
+    {
+     "nct_id": "NCT05092373",
+     "score": 11.900000393390656,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT06805812",
+     "score": 11.800000384449959,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 10.800000578165054,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 10.200000002980232,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 10.000000596046448,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 9.600000575184822,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT02918474",
+     "score": 9.599999815225601,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 9.000000193715096,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 7.900000192224979,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 5.900000192224979,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    }
+   ],
+   "seconds": 12.41
+  },
+  {
+   "case": "S05",
+   "category": "synonym",
+   "fields": {
+    "age": 49.0,
+    "sex": "FEMALE"
+   },
+   "n_after_filters": 2357,
+   "hits": [
+    {
+     "nct_id": "NCT05269381",
+     "score": 12.299999810755253,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT06805812",
+     "score": 7.600000098347664,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 6.799999907612801,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT05092373",
+     "score": 6.700000107288361,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT05969860",
+     "score": 6.500000096857548,
+     "content_hash": "9be5cd47322daeca4220de258a218cdcd2e8af557223bcafe17caa58ea70ad4e"
+    },
+    {
+     "nct_id": "NCT02918474",
+     "score": 6.400000214576721,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT07137416",
+     "score": 5.700000107288361,
+     "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 4.6999999061226845,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 4.500000096857548,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT06349642",
+     "score": 4.400000289082527,
+     "content_hash": "aae508fa5c1c0f3b688f6329e47f26eda3e973bda94254889b2ab9ebeea7c0e6"
+    }
+   ],
+   "seconds": 8.98
+  },
+  {
+   "case": "S06",
+   "category": "synonym",
+   "fields": {
+    "age": 63.0,
+    "sex": "FEMALE"
+   },
+   "n_after_filters": 2359,
+   "hits": [
+    {
+     "nct_id": "NCT05092373",
+     "score": 11.900000393390656,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT06805812",
+     "score": 11.800000384449959,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 10.699999809265137,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 10.200000002980232,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 10.000000596046448,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT02918474",
+     "score": 9.499999821186066,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 9.399999812245369,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 8.700000382959843,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 7.900000192224979,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 6.200000002980232,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    }
+   ],
+   "seconds": 12.88
+  },
+  {
+   "case": "S07",
+   "category": "synonym",
+   "fields": {
+    "age": 54.0,
+    "sex": "FEMALE"
+   },
+   "n_after_filters": 2369,
+   "hits": [
+    {
+     "nct_id": "NCT06805812",
+     "score": 14.100000202655792,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT05092373",
+     "score": 12.100000202655792,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 10.699999809265137,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 10.200000002980232,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 10.000000596046448,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 9.399999812245369,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT02918474",
+     "score": 9.300000011920929,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 8.800000384449959,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 7.900000192224979,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 7.0000001937150955,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    }
+   ],
+   "seconds": 12.59
+  },
+  {
+   "case": "S08",
+   "category": "synonym",
+   "fields": {
+    "age": 61.0,
+    "sex": "FEMALE"
+   },
+   "n_after_filters": 2359,
+   "hits": [
+    {
+     "nct_id": "NCT06805812",
+     "score": 15.700000584125519,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT05092373",
+     "score": 13.900000393390656,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 11.600000575184822,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 11.400000393390656,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 10.200000002980232,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 10.000000596046448,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 9.399999812245369,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT02918474",
+     "score": 9.300000011920929,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 7.900000192224979,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 6.600000098347664,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    }
+   ],
+   "seconds": 9.99
+  },
+  {
+   "case": "X01",
+   "category": "trap",
+   "fields": {
+    "age": 34.0,
+    "sex": "FEMALE"
+   },
+   "n_after_filters": 2290,
+   "hits": [
+    {
+     "nct_id": "NCT05092373",
+     "score": 22.30000001192093,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 19.699999630451202,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 16.80000078678131,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 15.300000190734863,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 14.499999821186066,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT02918474",
+     "score": 14.400000214576721,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT06805812",
+     "score": 12.000000193715096,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 7.900000192224979,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT04771520",
+     "score": 7.700000286102295,
+     "content_hash": "1e0ca31247f0bf7aed6033d3fc0952ba4841613252feb0236ac77796d0b93c27"
+    },
+    {
+     "nct_id": "NCT07741968",
+     "score": 7.400000333786011,
+     "content_hash": "23a43e4da621ef88cdc3989b45ead78095e4dc45b581621d3b5b2d23d9544211"
+    }
+   ],
+   "seconds": 12.56
+  },
+  {
+   "case": "X02",
+   "category": "trap",
+   "fields": {
+    "age": 59.0,
+    "sex": "FEMALE"
+   },
+   "n_after_filters": 2363,
+   "hits": [
+    {
+     "nct_id": "NCT05092373",
+     "score": 13.900000393390656,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT06805812",
+     "score": 13.000000193715096,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 11.500000573694706,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 11.200000584125519,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 10.200000002980232,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 10.000000596046448,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 9.399999812245369,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT02918474",
+     "score": 9.300000011920929,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 7.900000192224979,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 6.500000096857548,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    }
+   ],
+   "seconds": 11.25
+  },
+  {
+   "case": "X03",
+   "category": "trap",
+   "fields": {
+    "age": 65.0,
+    "sex": "FEMALE"
+   },
+   "n_after_filters": 2372,
+   "hits": [
+    {
+     "nct_id": "NCT05092373",
+     "score": 14.100000202655792,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT06805812",
+     "score": 13.000000193715096,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 11.600000575184822,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 11.300000607967377,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 10.200000002980232,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 10.000000596046448,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 9.399999812245369,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT02918474",
+     "score": 9.300000011920929,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 7.900000192224979,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 6.300000287592411,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    }
+   ],
+   "seconds": 12.91
+  },
+  {
+   "case": "X04",
+   "category": "trap",
+   "fields": {
+    "age": 48.0,
+    "sex": "FEMALE"
+   },
+   "n_after_filters": 2356,
+   "hits": [
+    {
+     "nct_id": "NCT05092373",
+     "score": 24.10000115633011,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 22.600000023841858,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 21.200001150369644,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 15.699999809265137,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 15.300000190734863,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 14.499999821186066,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT02918474",
+     "score": 13.90000057220459,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT06805812",
+     "score": 13.700000584125519,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 7.900000192224979,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT04090567",
+     "score": 7.800000309944153,
+     "content_hash": "29c948bd186bd6d557cc37c51af0eb3f3c1d3ce6d8609937f6086ef7b6fd72cd"
+    }
+   ],
+   "seconds": 13.69
+  },
+  {
+   "case": "X05",
+   "category": "trap",
+   "fields": {
+    "age": 70.0,
+    "sex": "FEMALE"
+   },
+   "n_after_filters": 2321,
+   "hits": [
+    {
+     "nct_id": "NCT05092373",
+     "score": 13.900000393390656,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT06805812",
+     "score": 13.000000193715096,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 12.299999810755253,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 12.200000584125519,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 10.200000002980232,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 10.000000596046448,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 9.399999812245369,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT02918474",
+     "score": 9.300000011920929,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 7.900000192224979,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 6.500000096857548,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    }
+   ],
+   "seconds": 11.17
+  },
+  {
+   "case": "X06",
+   "category": "trap",
+   "fields": {
+    "age": 56.0,
+    "sex": "FEMALE"
+   },
+   "n_after_filters": 2363,
+   "hits": [
+    {
+     "nct_id": "NCT06805812",
+     "score": 14.700000584125519,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT05092373",
+     "score": 13.900000393390656,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 11.700000584125519,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 11.200000584125519,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 10.200000002980232,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 10.000000596046448,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 9.399999812245369,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT02918474",
+     "score": 9.300000011920929,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 8.200000002980232,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT05868226",
+     "score": 6.400000289082527,
+     "content_hash": "23ae9de2e7d5d77e83ee906c36a5966b133b483a9a863796cf79275ed42225f0"
+    }
+   ],
+   "seconds": 15.11
+  },
+  {
+   "case": "X07",
+   "category": "trap",
+   "fields": {
+    "age": 62.0,
+    "sex": "FEMALE"
+   },
+   "n_after_filters": 2359,
+   "hits": [
+    {
+     "nct_id": "NCT05092373",
+     "score": 22.500000774860382,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 21.80000078678131,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 18.900000393390656,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 15.699999809265137,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 15.300000190734863,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 14.499999821186066,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT02918474",
+     "score": 13.800000578165054,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT06805812",
+     "score": 12.000000193715096,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 7.900000192224979,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT04771520",
+     "score": 7.700000286102295,
+     "content_hash": "1e0ca31247f0bf7aed6033d3fc0952ba4841613252feb0236ac77796d0b93c27"
+    }
+   ],
+   "seconds": 10.73
+  },
+  {
+   "case": "X08",
+   "category": "trap",
+   "fields": {
+    "age": 53.0,
+    "sex": "FEMALE"
+   },
+   "n_after_filters": 2369,
+   "hits": [
+    {
+     "nct_id": "NCT05092373",
+     "score": 13.900000393390656,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT06805812",
+     "score": 13.000000193715096,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 11.500000573694706,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 11.200000584125519,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 10.200000002980232,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 10.100000560283661,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 9.399999812245369,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT02918474",
+     "score": 9.300000011920929,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 7.900000192224979,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 6.300000287592411,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    }
+   ],
+   "seconds": 9.58
+  },
+  {
+   "case": "B01",
+   "category": "borderline",
+   "fields": {
+    "age": 17.0,
+    "sex": "FEMALE"
+   },
+   "n_after_filters": 111,
+   "hits": [
+    {
+     "nct_id": "NCT05269381",
+     "score": 2.5000000968575478,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT07030569",
+     "score": 2.5000000968575478,
+     "content_hash": "a04ed0e0ad4f9df70dd26e971f53159c9dd90ad6771d5b4452df1879b265f92e"
+    },
+    {
+     "nct_id": "NCT06590857",
+     "score": 2.300000049173832,
+     "content_hash": "a539cf76b074f370c5422a6f0e4630958fce504a9f76140ac2593d76a9b86073"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 1.600000023841858,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    },
+    {
+     "nct_id": "NCT07443943",
+     "score": 1.2000000029802322,
+     "content_hash": "d19fe36cf4c88073a9bdd83f3b2ad9d11232e17d80b67b24b16f2b91aced543b"
+    },
+    {
+     "nct_id": "NCT06113016",
+     "score": 1.1000000014901161,
+     "content_hash": "979dbbf62901c0f66b09a6586745a000b02c88afbcf212c2ff58a3d64ce5334b"
+    },
+    {
+     "nct_id": "NCT06532812",
+     "score": 1.1000000014901161,
+     "content_hash": "8264a72e9a5418bbca3a755336116adda25b8ea7f16f0352bde1e5d3e5a99a36"
+    },
+    {
+     "nct_id": "NCT06286267",
+     "score": 1.0000000149011612,
+     "content_hash": "dd62c7e7211262a82c6533bffb401265026f2eb971a53f73d9c837575ef6ef02"
+    },
+    {
+     "nct_id": "NCT05372640",
+     "score": 1.0,
+     "content_hash": "8360da2d0a3b4744d09e84ccb13f31fed18d340f870c1e573d5bd7487b832381"
+    },
+    {
+     "nct_id": "NCT07059104",
+     "score": 1.0,
+     "content_hash": "bdaaa82301b839571759230e0bd51d425eafa1d1c6e957de27384d8c2874b0da"
+    }
+   ],
+   "seconds": 0.92
+  },
+  {
+   "case": "B02",
+   "category": "borderline",
+   "fields": {
+    "age": 76.0,
+    "sex": "FEMALE"
+   },
+   "n_after_filters": 1884,
+   "hits": [
+    {
+     "nct_id": "NCT05092373",
+     "score": 22.30000001192093,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 18.900000393390656,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 15.200000196695328,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 14.800000578165054,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 14.100000202655792,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT02918474",
+     "score": 13.400000005960464,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT06805812",
+     "score": 12.000000193715096,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 7.900000192224979,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT04771520",
+     "score": 7.700000286102295,
+     "content_hash": "1e0ca31247f0bf7aed6033d3fc0952ba4841613252feb0236ac77796d0b93c27"
+    },
+    {
+     "nct_id": "NCT04090567",
+     "score": 7.200000196695328,
+     "content_hash": "29c948bd186bd6d557cc37c51af0eb3f3c1d3ce6d8609937f6086ef7b6fd72cd"
+    }
+   ],
+   "seconds": 6.28
+  },
+  {
+   "case": "B03",
+   "category": "borderline",
+   "fields": {
+    "age": 67.0,
+    "sex": "MALE"
+   },
+   "n_after_filters": 1244,
+   "hits": [
+    {
+     "nct_id": "NCT05092373",
+     "score": 22.30000001192093,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 21.80000078678131,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 18.900000393390656,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 15.599999815225601,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 15.300000190734863,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT06805812",
+     "score": 12.000000193715096,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 7.900000192224979,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT04771520",
+     "score": 7.700000286102295,
+     "content_hash": "1e0ca31247f0bf7aed6033d3fc0952ba4841613252feb0236ac77796d0b93c27"
+    },
+    {
+     "nct_id": "NCT04589468",
+     "score": 6.0000001937150955,
+     "content_hash": "a176c9d4b696b94e5bcf1d2e10ff95f54fa1fbbc94d1d30d147e889bbb03a4dc"
+    },
+    {
+     "nct_id": "NCT05898789",
+     "score": 5.999999910593033,
+     "content_hash": "05db2790086d769bb65aaf5850152ebacc57cece462cb83b3a14f236e4841225"
+    }
+   ],
+   "seconds": 5.06
+  },
+  {
+   "case": "B04",
+   "category": "borderline",
+   "fields": {
+    "age": 41.0,
+    "sex": "FEMALE"
+   },
+   "n_after_filters": 2344,
+   "hits": [
+    {
+     "nct_id": "NCT05092373",
+     "score": 23.900000393390656,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 21.80000078678131,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 21.200001150369644,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 15.599999815225601,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 15.300000190734863,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 14.499999821186066,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT02918474",
+     "score": 13.90000057220459,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT06805812",
+     "score": 12.000000193715096,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 7.900000192224979,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT04771520",
+     "score": 7.700000286102295,
+     "content_hash": "1e0ca31247f0bf7aed6033d3fc0952ba4841613252feb0236ac77796d0b93c27"
+    }
+   ],
+   "seconds": 8.84
+  },
+  {
+   "case": "B05",
+   "category": "borderline",
+   "fields": {
+    "age": 52.0,
+    "sex": null
+   },
+   "n_after_filters": 2374,
+   "hits": [
+    {
+     "nct_id": "NCT05092373",
+     "score": 22.699999630451202,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 19.400001168251038,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 18.900000393390656,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 15.200000196695328,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 14.800000578165054,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 14.100000202655792,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT02918474",
+     "score": 13.400000005960464,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT06805812",
+     "score": 12.000000193715096,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 7.900000192224979,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT04771520",
+     "score": 7.700000286102295,
+     "content_hash": "1e0ca31247f0bf7aed6033d3fc0952ba4841613252feb0236ac77796d0b93c27"
+    }
+   ],
+   "seconds": 12.89
+  },
+  {
+   "case": "B06",
+   "category": "borderline",
+   "fields": {
+    "age": 45.0,
+    "sex": "FEMALE"
+   },
+   "n_after_filters": 2363,
+   "hits": [
+    {
+     "nct_id": "NCT05092373",
+     "score": 9.90000057220459,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 9.300000369548798,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 8.000000193715096,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 6.400000289082527,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 6.300000287592411,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT03452774",
+     "score": 5.100000202655792,
+     "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437"
+    },
+    {
+     "nct_id": "NCT06805812",
+     "score": 5.100000001490116,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 4.799999907612801,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT06242470",
+     "score": 4.700000166893005,
+     "content_hash": "330d541ac09863f0e972300cb614516cd00e83b438b450451890eb437f8d1491"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 4.6999999061226845,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    }
+   ],
+   "seconds": 15.55
+  },
+  {
+   "case": "B07",
+   "category": "borderline",
+   "fields": {
+    "age": 58.0,
+    "sex": "FEMALE"
+   },
+   "n_after_filters": 2363,
+   "hits": [
+    {
+     "nct_id": "NCT05092373",
+     "score": 22.30000001192093,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 19.400001168251038,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 18.900000393390656,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 15.200000196695328,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 14.800000578165054,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 14.100000202655792,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT02918474",
+     "score": 13.400000005960464,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT06805812",
+     "score": 12.000000193715096,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 7.900000192224979,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT04771520",
+     "score": 7.700000286102295,
+     "content_hash": "1e0ca31247f0bf7aed6033d3fc0952ba4841613252feb0236ac77796d0b93c27"
+    }
+   ],
+   "seconds": 7.61
+  },
+  {
+   "case": "M01",
+   "category": "missing",
+   "fields": {
+    "age": null,
+    "sex": null
+   },
+   "n_after_filters": 2453,
+   "hits": [
+    {
+     "nct_id": "NCT05092373",
+     "score": 12.100000202655792,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT06805812",
+     "score": 12.000000193715096,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 10.799999833106995,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 10.200000405311584,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 10.200000002980232,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 9.600000575184822,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT02918474",
+     "score": 9.499999821186066,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 8.900000393390656,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 7.900000192224979,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 6.0,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    }
+   ],
+   "seconds": 7.34
+  },
+  {
+   "case": "M02",
+   "category": "missing",
+   "fields": {
+    "age": null,
+    "sex": "FEMALE"
+   },
+   "n_after_filters": 2446,
+   "hits": [
+    {
+     "nct_id": "NCT05092373",
+     "score": 11.900000393390656,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT06805812",
+     "score": 11.800000384449959,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 10.599999815225601,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 10.200000002980232,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 10.000000596046448,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 9.399999812245369,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT02918474",
+     "score": 9.300000011920929,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 8.700000382959843,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 7.900000192224979,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 5.800000190734863,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    }
+   ],
+   "seconds": 4.25
+  },
+  {
+   "case": "M03",
+   "category": "missing",
+   "fields": {
+    "age": 62.0,
+    "sex": null
+   },
+   "n_after_filters": 2365,
+   "hits": [
+    {
+     "nct_id": "NCT06805812",
+     "score": 6.400000289082527,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT06253871",
+     "score": 3.400000050663948,
+     "content_hash": "f10e150d37b6471323d033710fd56a863167e1e94608f01c56431e8163778259"
+    },
+    {
+     "nct_id": "NCT05868226",
+     "score": 2.8999999538064003,
+     "content_hash": "23ae9de2e7d5d77e83ee906c36a5966b133b483a9a863796cf79275ed42225f0"
+    },
+    {
+     "nct_id": "NCT07137416",
+     "score": 2.4000000059604645,
+     "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f"
+    },
+    {
+     "nct_id": "NCT05883852",
+     "score": 1.800000011920929,
+     "content_hash": "8e4cbe00950c620e1caa3f2856de2b0b7d4d2644d9147a1afa03cfecfec87db9"
+    },
+    {
+     "nct_id": "NCT07358182",
+     "score": 1.7000000476837158,
+     "content_hash": "3910d7aad9ff127ff4d2b4cf9875325bba12e98db5ff5ba9f3c06b5993685050"
+    },
+    {
+     "nct_id": "NCT06016387",
+     "score": 1.600000023841858,
+     "content_hash": "c980ec99ca5e22febaa8ef59d6840621c857fbe89b204cda3f8a2e194f681bf9"
+    },
+    {
+     "nct_id": "NCT07030569",
+     "score": 1.600000023841858,
+     "content_hash": "a04ed0e0ad4f9df70dd26e971f53159c9dd90ad6771d5b4452df1879b265f92e"
+    },
+    {
+     "nct_id": "NCT07977736",
+     "score": 1.600000023841858,
+     "content_hash": "57b08063fd303d0b9051c8c37cb94ca644adfa135c7ee811be198d059812aa3b"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 1.5999999791383743,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    }
+   ],
+   "seconds": 3.55
+  },
+  {
+   "case": "M04",
+   "category": "missing",
+   "fields": {
+    "age": null,
+    "sex": "FEMALE"
+   },
+   "n_after_filters": 2446,
+   "hits": [
+    {
+     "nct_id": "NCT05092373",
+     "score": 11.900000393390656,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT06805812",
+     "score": 11.800000384449959,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 10.599999815225601,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 10.200000002980232,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 10.000000596046448,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 9.399999812245369,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT02918474",
+     "score": 9.300000011920929,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 8.700000382959843,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 7.900000192224979,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 5.800000190734863,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    }
+   ],
+   "seconds": 4.36
+  },
+  {
+   "case": "L01",
+   "category": "location",
+   "fields": {
+    "age": 50.0,
+    "sex": "FEMALE"
+   },
+   "n_after_filters": 2375,
+   "hits": [
+    {
+     "nct_id": "NCT05092373",
+     "score": 13.900000393390656,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT06805812",
+     "score": 13.000000193715096,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 11.500000573694706,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 11.200000584125519,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 10.200000002980232,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 10.000000596046448,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 9.399999812245369,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT02918474",
+     "score": 9.300000011920929,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 7.900000192224979,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT07137416",
+     "score": 6.500000178813934,
+     "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f"
+    }
+   ],
+   "seconds": 10.19
+  },
+  {
+   "case": "L02",
+   "category": "location",
+   "fields": {
+    "age": 46.0,
+    "sex": "FEMALE"
+   },
+   "n_after_filters": 2356,
+   "hits": [
+    {
+     "nct_id": "NCT05092373",
+     "score": 22.30000001192093,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 21.80000078678131,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 19.699999630451202,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 16.600000768899918,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 15.300000190734863,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 14.499999821186066,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT02918474",
+     "score": 13.800000578165054,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT06805812",
+     "score": 12.000000193715096,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 7.900000192224979,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT04771520",
+     "score": 7.700000286102295,
+     "content_hash": "1e0ca31247f0bf7aed6033d3fc0952ba4841613252feb0236ac77796d0b93c27"
+    }
+   ],
+   "seconds": 9.53
+  },
+  {
+   "case": "L03",
+   "category": "location",
+   "fields": {
+    "age": 60.0,
+    "sex": "FEMALE"
+   },
+   "n_after_filters": 2373,
+   "hits": [
+    {
+     "nct_id": "NCT05092373",
+     "score": 14.000000387430191,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT06805812",
+     "score": 13.600000575184822,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 11.500000573694706,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 11.400000393390656,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 10.200000002980232,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 10.000000596046448,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 9.399999812245369,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT02918474",
+     "score": 9.300000011920929,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 7.900000192224979,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 6.300000287592411,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    }
+   ],
+   "seconds": 10.7
+  },
+  {
+   "case": "L04",
+   "category": "location",
+   "fields": {
+    "age": 55.0,
+    "sex": "FEMALE"
+   },
+   "n_after_filters": 2370,
+   "hits": [
+    {
+     "nct_id": "NCT05092373",
+     "score": 11.900000393390656,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT06805812",
+     "score": 11.800000384449959,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 10.800000578165054,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 10.200000405311584,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 10.200000002980232,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 9.399999812245369,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT02918474",
+     "score": 9.300000011920929,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 8.700000382959843,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 7.900000192224979,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 6.0,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    }
+   ],
+   "seconds": 8.27
+  }
+ ]
+}

@@ -1,9 +1,15 @@
 # Changelog
 
+## Unreleased (Stage 3, in progress)
+
+- Own evaluation set: 41 fictional cases, labelling guide, 702 trial labels and 2,183 per-rule labels (a seeded half of the verdict sample).
+- Own-set results for the filter-only baseline and fixed RAG, per-rule verdict scores, and a first draft of `docs/EVAL_REPORT.md`.
+- Benchmark index from the 27 April 2021 snapshot in local Docker Postgres (ADR-0010 option A): 375,580 trials, every judged ID present. Embedding and the benchmark runs are still going.
+- Search can turn off the recruiting-only filter (for the benchmark); offline LLM chain for benchmark runs; `ir-measures` scoring.
+
 ## v0.2-rag (18 Dec 2026)
 
 Stage 2 complete; see [docs/checkpoints/stage-2.md](docs/checkpoints/stage-2.md).
-
 
 - Fixed RAG pipeline and `python -m matcher` demo: patient parser, SQL filters, hybrid keyword + vector search with RRF, one LLM call per trial, and a citation check on every met or not met verdict.
 - LLM chain per ADR-0012 with fallback, region rule and prompt cache.

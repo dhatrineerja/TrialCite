@@ -1,0 +1,4838 @@
+{
+ "set": "own_v1",
+ "system": "rag",
+ "index": "live",
+ "area": "breast cancer",
+ "k": 10,
+ "date": "2026-12-18T17:53:01+00:00",
+ "git_sha": "0de674a",
+ "filters_off": [],
+ "llm_calls": 41,
+ "llm_calls_cached": 0,
+ "llm_models": [
+  "groq/openai/gpt-oss-120b",
+  "groq/openai/gpt-oss-20b"
+ ],
+ "input_tokens": 15755,
+ "output_tokens": 7291,
+ "latency_s": {
+  "p50": 5.94,
+  "p95": 7.62
+ },
+ "cases": [
+  {
+   "case": "E01",
+   "category": "easy",
+   "fields": {
+    "age": 62.0,
+    "sex": "female",
+    "city": "Houston",
+    "region": "Texas",
+    "country": "USA",
+    "condition": "invasive ductal carcinoma of the left breast",
+    "stage": "stage II",
+    "missing": [],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 2359,
+   "notes": [],
+   "query": "invasive ductal carcinoma of the left breast stage II hormone receptor-positive HER2-negative",
+   "hits": [
+    {
+     "nct_id": "NCT05464810",
+     "score": 0.03959765724471607,
+     "keyword_rank": 17,
+     "vector_rank": 8,
+     "distance_rank": 24,
+     "nearest_km": 1127.5584814336487,
+     "content_hash": "f58f60d4ea2fa3008f71855aa9c38c6aa3fd2238a3fb80c8057cd212ce4f56a2"
+    },
+    {
+     "nct_id": "NCT07137416",
+     "score": 0.039361459214785566,
+     "keyword_rank": 9,
+     "vector_rank": 18,
+     "distance_rank": 23,
+     "nearest_km": 1093.6351457719177,
+     "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f"
+    },
+    {
+     "nct_id": "NCT06805812",
+     "score": 0.037470812016266564,
+     "keyword_rank": 3,
+     "vector_rank": 15,
+     "distance_rank": 61,
+     "nearest_km": 8681.924715295954,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT04553770",
+     "score": 0.03666044470642171,
+     "keyword_rank": 21,
+     "vector_rank": 27,
+     "distance_rank": 18,
+     "nearest_km": 900.2966919029207,
+     "content_hash": "ad3bf591031ec60c4ad68858f028beb825b7a2b3c760e2af4f48546f5c2b5a29"
+    },
+    {
+     "nct_id": "NCT07407920",
+     "score": 0.033761783761783765,
+     "keyword_rank": 48,
+     "vector_rank": 31,
+     "distance_rank": 14,
+     "nearest_km": 5.6474681962488485e-11,
+     "content_hash": "71f30899934be4efb69cad379d14d656b3dbc60a4083770bf073363c0ce3d7c7"
+    },
+    {
+     "nct_id": "NCT02918474",
+     "score": 0.031544957774465976,
+     "keyword_rank": 6,
+     "vector_rank": null,
+     "distance_rank": 1,
+     "nearest_km": 5.6474681962488485e-11,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT05092373",
+     "score": 0.03128054740957967,
+     "keyword_rank": 2,
+     "vector_rank": null,
+     "distance_rank": 6,
+     "nearest_km": 5.6474681962488485e-11,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 0.03055037313432836,
+     "keyword_rank": 4,
+     "vector_rank": null,
+     "distance_rank": 7,
+     "nearest_km": 5.6474681962488485e-11,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT02945579",
+     "score": 0.02928692699490662,
+     "keyword_rank": 16,
+     "vector_rank": null,
+     "distance_rank": 2,
+     "nearest_km": 5.6474681962488485e-11,
+     "content_hash": "6def7c515d0d35c0b61f786cf7091403da7ff35f849ba2609647fcc8f610fb07"
+    },
+    {
+     "nct_id": "NCT04090567",
+     "score": 0.029206349206349208,
+     "keyword_rank": 15,
+     "vector_rank": null,
+     "distance_rank": 3,
+     "nearest_km": 5.6474681962488485e-11,
+     "content_hash": "29c948bd186bd6d557cc37c51af0eb3f3c1d3ce6d8609937f6086ef7b6fd72cd"
+    }
+   ],
+   "seconds": 4.38
+  },
+  {
+   "case": "E02",
+   "category": "easy",
+   "fields": {
+    "age": 45.0,
+    "sex": "female",
+    "city": "Boston",
+    "region": null,
+    "country": null,
+    "condition": "breast cancer",
+    "stage": "stage III",
+    "missing": [],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 2363,
+   "notes": [],
+   "query": "breast cancer stage III HER2-positive chemotherapy trastuzumab",
+   "hits": [
+    {
+     "nct_id": "NCT07137416",
+     "score": 0.04344022624868181,
+     "keyword_rank": 16,
+     "vector_rank": 1,
+     "distance_rank": 12,
+     "nearest_km": 2.2373800926007964e-11,
+     "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f"
+    },
+    {
+     "nct_id": "NCT04553770",
+     "score": 0.0392513318601504,
+     "keyword_rank": 28,
+     "vector_rank": 27,
+     "distance_rank": 1,
+     "nearest_km": 2.2373800926007964e-11,
+     "content_hash": "ad3bf591031ec60c4ad68858f028beb825b7a2b3c760e2af4f48546f5c2b5a29"
+    },
+    {
+     "nct_id": "NCT06058377",
+     "score": 0.029850746268656716,
+     "keyword_rank": null,
+     "vector_rank": 7,
+     "distance_rank": 7,
+     "nearest_km": 2.2373800926007964e-11,
+     "content_hash": "c1d0736627c256a80ede907ca88246bc88f4601843227e2f7b139554dc3d78fd"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 0.02946236559139785,
+     "keyword_rank": 15,
+     "vector_rank": null,
+     "distance_rank": 2,
+     "nearest_km": 2.2373800926007964e-11,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 0.02946236559139785,
+     "keyword_rank": 2,
+     "vector_rank": null,
+     "distance_rank": 15,
+     "nearest_km": 77.86608730038489,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 0.027479766610201392,
+     "keyword_rank": 9,
+     "vector_rank": null,
+     "distance_rank": 17,
+     "nearest_km": 129.1843193691504,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT05579366",
+     "score": 0.026263297872340427,
+     "keyword_rank": 34,
+     "vector_rank": null,
+     "distance_rank": 4,
+     "nearest_km": 2.2373800926007964e-11,
+     "content_hash": "bd63528f5c7b19528cbcfbcc343f1dd98b8a126a22fda1c1b5335537ce7be48e"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 0.026262626262626265,
+     "keyword_rank": 6,
+     "vector_rank": null,
+     "distance_rank": 30,
+     "nearest_km": 1033.43263204938,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 0.026182294223531334,
+     "keyword_rank": 3,
+     "vector_rank": null,
+     "distance_rank": 37,
+     "nearest_km": 1636.8427642292709,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 0.026041666666666664,
+     "keyword_rank": 4,
+     "vector_rank": null,
+     "distance_rank": 36,
+     "nearest_km": 1506.231502172243,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    }
+   ],
+   "seconds": 3.48
+  },
+  {
+   "case": "E03",
+   "category": "easy",
+   "fields": {
+    "age": 55.0,
+    "sex": "female",
+    "city": "Los Angeles",
+    "region": "California",
+    "country": "USA",
+    "condition": "triple-negative breast cancer",
+    "stage": "metastatic",
+    "missing": [],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 2370,
+   "notes": [],
+   "query": "triple-negative breast cancer metastatic triple-negative paclitaxel pembrolizumab",
+   "hits": [
+    {
+     "nct_id": "NCT05422794",
+     "score": 0.03450804979068317,
+     "keyword_rank": 49,
+     "vector_rank": 4,
+     "distance_rank": 43,
+     "nearest_km": 2858.8106243212383,
+     "content_hash": "f815c8ca2d90cb65a7172183e7a01fab1a21480720b0cdbb69a119315e3d9761"
+    },
+    {
+     "nct_id": "NCT06246968",
+     "score": 0.033699559034359984,
+     "keyword_rank": 21,
+     "vector_rank": 19,
+     "distance_rank": 55,
+     "nearest_km": 3890.079733150347,
+     "content_hash": "e944203d83fa892dbf2706547376fafdebc3dea1c20bdd57feafcd3ccffb6802"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 0.0304147465437788,
+     "keyword_rank": 10,
+     "vector_rank": null,
+     "distance_rank": 2,
+     "nearest_km": 2.7504935672938145e-11,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    },
+    {
+     "nct_id": "NCT06841354",
+     "score": 0.029236022193768675,
+     "keyword_rank": null,
+     "vector_rank": 6,
+     "distance_rank": 11,
+     "nearest_km": 2.7504935672938145e-11,
+     "content_hash": "c3b33e182e673a65629ac44fddaa9938325e1dc8bee023634710cf287bc40cad"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 0.028484848484848488,
+     "keyword_rank": 6,
+     "vector_rank": null,
+     "distance_rank": 15,
+     "nearest_km": 15.512512949065487,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT05812807",
+     "score": 0.028309409888357256,
+     "keyword_rank": null,
+     "vector_rank": 16,
+     "distance_rank": 6,
+     "nearest_km": 2.7504935672938145e-11,
+     "content_hash": "de079e3a63eec63bf708c59057db228d7a96b1902fd1c662f2410bf35ddb82f9"
+    },
+    {
+     "nct_id": "NCT06242470",
+     "score": 0.027745885954841176,
+     "keyword_rank": 18,
+     "vector_rank": null,
+     "distance_rank": 7,
+     "nearest_km": 2.7504935672938145e-11,
+     "content_hash": "330d541ac09863f0e972300cb614516cd00e83b438b450451890eb437f8d1491"
+    },
+    {
+     "nct_id": "NCT05579366",
+     "score": 0.027252906976744186,
+     "keyword_rank": 26,
+     "vector_rank": null,
+     "distance_rank": 4,
+     "nearest_km": 2.7504935672938145e-11,
+     "content_hash": "bd63528f5c7b19528cbcfbcc343f1dd98b8a126a22fda1c1b5335537ce7be48e"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 0.027149321266968326,
+     "keyword_rank": 5,
+     "vector_rank": null,
+     "distance_rank": 25,
+     "nearest_km": 581.683743224302,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT05092373",
+     "score": 0.026919758412424506,
+     "keyword_rank": 1,
+     "vector_rank": null,
+     "distance_rank": 35,
+     "nearest_km": 2206.759553086682,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    }
+   ],
+   "seconds": 3.42
+  },
+  {
+   "case": "E04",
+   "category": "easy",
+   "fields": {
+    "age": 68.0,
+    "sex": "female",
+    "city": "New York",
+    "region": "New York",
+    "country": "USA",
+    "condition": "breast cancer",
+    "stage": "metastatic",
+    "missing": [],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 2321,
+   "notes": [],
+   "query": "breast cancer metastatic ER-positive letrozole palbociclib",
+   "hits": [
+    {
+     "nct_id": "NCT06678269",
+     "score": 0.03932033983008496,
+     "keyword_rank": 27,
+     "vector_rank": 9,
+     "distance_rank": 15,
+     "nearest_km": 4.916106375649934e-11,
+     "content_hash": "b83f5ced2f8d1c92a33bd9c1650ab6d4992572caff3fc0a5cc2b20fe8c259647"
+    },
+    {
+     "nct_id": "NCT06805812",
+     "score": 0.03311552834903822,
+     "keyword_rank": 2,
+     "vector_rank": 45,
+     "distance_rank": 74,
+     "nearest_km": 6425.681268399661,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT05696626",
+     "score": 0.031054405392392875,
+     "keyword_rank": null,
+     "vector_rank": 2,
+     "distance_rank": 7,
+     "nearest_km": 4.916106375649934e-11,
+     "content_hash": "e01311b799b7d19b6c0643b6af053b54f8cd2702b3af68915c5e5dd16a07e70a"
+    },
+    {
+     "nct_id": "NCT06120283",
+     "score": 0.030541871921182268,
+     "keyword_rank": 45,
+     "vector_rank": 27,
+     "distance_rank": 45,
+     "nearest_km": 766.4514309877526,
+     "content_hash": "89714842129ee50733c1c3831153c9abc08e75872dbb1490c2c4cd47ace32a80"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 0.030536130536130537,
+     "keyword_rank": 6,
+     "vector_rank": null,
+     "distance_rank": 5,
+     "nearest_km": 4.916106375649934e-11,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 0.030158730158730156,
+     "keyword_rank": 10,
+     "vector_rank": null,
+     "distance_rank": 3,
+     "nearest_km": 4.916106375649934e-11,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    },
+    {
+     "nct_id": "NCT05095207",
+     "score": 0.029910714285714284,
+     "keyword_rank": null,
+     "vector_rank": 10,
+     "distance_rank": 4,
+     "nearest_km": 4.916106375649934e-11,
+     "content_hash": "c0b68d8ae097411f130adcd76db35d19a21df9a60ba0b18d641c0f33b1bbdd22"
+    },
+    {
+     "nct_id": "NCT03452774",
+     "score": 0.029726775956284153,
+     "keyword_rank": 15,
+     "vector_rank": null,
+     "distance_rank": 1,
+     "nearest_km": 4.916106375649934e-11,
+     "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437"
+    },
+    {
+     "nct_id": "NCT04150042",
+     "score": 0.028949545078577336,
+     "keyword_rank": 18,
+     "vector_rank": null,
+     "distance_rank": 2,
+     "nearest_km": 4.916106375649934e-11,
+     "content_hash": "bc561bb1cde31a3401669c854e2f2a5eacc9cf1a74d7761a0eee972792182422"
+    },
+    {
+     "nct_id": "NCT06790693",
+     "score": 0.027692895339954164,
+     "keyword_rank": null,
+     "vector_rank": 8,
+     "distance_rank": 17,
+     "nearest_km": 4.916106375649934e-11,
+     "content_hash": "60ad0d4c58d699574a0217172d78e798e4bdbd5444282ecb4d7f94c9243f24bf"
+    }
+   ],
+   "seconds": 3.31
+  },
+  {
+   "case": "E05",
+   "category": "easy",
+   "fields": {
+    "age": 50.0,
+    "sex": "female",
+    "city": "Seattle",
+    "region": "Washington",
+    "country": "USA",
+    "condition": "early ER-positive breast cancer",
+    "stage": null,
+    "missing": [],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 2375,
+   "notes": [],
+   "query": "early ER-positive breast cancer ER-positive surgery radiation anastrozole",
+   "hits": [
+    {
+     "nct_id": "NCT06678269",
+     "score": 0.03478496141539619,
+     "keyword_rank": 28,
+     "vector_rank": 9,
+     "distance_rank": 52,
+     "nearest_km": 3825.409034803203,
+     "content_hash": "b83f5ced2f8d1c92a33bd9c1650ab6d4992572caff3fc0a5cc2b20fe8c259647"
+    },
+    {
+     "nct_id": "NCT07379918",
+     "score": 0.033369245133951016,
+     "keyword_rank": 42,
+     "vector_rank": 3,
+     "distance_rank": 70,
+     "nearest_km": 8041.585022503125,
+     "content_hash": "b67ebc57244894091359e48ef09fd3760d7e0f2358f344508079195054d6f132"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 0.03149801587301587,
+     "keyword_rank": 4,
+     "vector_rank": null,
+     "distance_rank": 3,
+     "nearest_km": 2.0191801094243284e-11,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT05563220",
+     "score": 0.030776515151515152,
+     "keyword_rank": null,
+     "vector_rank": 6,
+     "distance_rank": 4,
+     "nearest_km": 2.0191801094243284e-11,
+     "content_hash": "7f2230d2800e4793e18c3471f716275d6aa95fcf4fc928d45add783395dc645b"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 0.0304147465437788,
+     "keyword_rank": 10,
+     "vector_rank": null,
+     "distance_rank": 2,
+     "nearest_km": 2.0191801094243284e-11,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    },
+    {
+     "nct_id": "NCT03452774",
+     "score": 0.03028233151183971,
+     "keyword_rank": 12,
+     "vector_rank": null,
+     "distance_rank": 1,
+     "nearest_km": 2.0191801094243284e-11,
+     "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437"
+    },
+    {
+     "nct_id": "NCT07827573",
+     "score": 0.029726775956284153,
+     "keyword_rank": null,
+     "vector_rank": 1,
+     "distance_rank": 15,
+     "nearest_km": 301.03181995134247,
+     "content_hash": "bf867c5042e60bc7f357de8371f9ff293111732b3108435d1266963609ca26fc"
+    },
+    {
+     "nct_id": "NCT07541079",
+     "score": 0.028949545078577336,
+     "keyword_rank": null,
+     "vector_rank": 2,
+     "distance_rank": 18,
+     "nearest_km": 920.5682130822802,
+     "content_hash": "84f915af7b399ca7599fd8ee35e60a5c4c103fc3b8ce3a1d7357b95b7b757ee5"
+    },
+    {
+     "nct_id": "NCT06590857",
+     "score": 0.02813852813852814,
+     "keyword_rank": 17,
+     "vector_rank": null,
+     "distance_rank": 6,
+     "nearest_km": 2.0191801094243284e-11,
+     "content_hash": "a539cf76b074f370c5422a6f0e4630958fce504a9f76140ac2593d76a9b86073"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 0.027884615384615386,
+     "keyword_rank": 5,
+     "vector_rank": null,
+     "distance_rank": 20,
+     "nearest_km": 1005.779388976611,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    }
+   ],
+   "seconds": 2.61
+  },
+  {
+   "case": "E06",
+   "category": "easy",
+   "fields": {
+    "age": 39.0,
+    "sex": "female",
+    "city": "Philadelphia",
+    "region": "Pennsylvania",
+    "country": "USA",
+    "condition": "triple-negative breast cancer",
+    "stage": "stage I",
+    "missing": [],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 2309,
+   "notes": [],
+   "query": "triple-negative breast cancer stage I BRCA1 mutation triple-negative lumpectomy",
+   "hits": [
+    {
+     "nct_id": "NCT04150042",
+     "score": 0.04145833333333333,
+     "keyword_rank": 20,
+     "vector_rank": 4,
+     "distance_rank": 15,
+     "nearest_km": 129.63523988229937,
+     "content_hash": "bc561bb1cde31a3401669c854e2f2a5eacc9cf1a74d7761a0eee972792182422"
+    },
+    {
+     "nct_id": "NCT02945579",
+     "score": 0.03749542158083657,
+     "keyword_rank": 13,
+     "vector_rank": 50,
+     "distance_rank": 8,
+     "nearest_km": 81.85909065264215,
+     "content_hash": "6def7c515d0d35c0b61f786cf7091403da7ff35f849ba2609647fcc8f610fb07"
+    },
+    {
+     "nct_id": "NCT05485766",
+     "score": 0.03400493166301129,
+     "keyword_rank": 38,
+     "vector_rank": 1,
+     "distance_rank": 75,
+     "nearest_km": 10878.523026992323,
+     "content_hash": "48e6c5ae1fe9a929af925b763fc86d15fb256547791b305555874668882ca808"
+    },
+    {
+     "nct_id": "NCT07188246",
+     "score": 0.029946782776971458,
+     "keyword_rank": 46,
+     "vector_rank": 45,
+     "distance_rank": 31,
+     "nearest_km": 607.4799073924219,
+     "content_hash": "a921e56cf7bf05d57f2488cc1dd562e9702a3fa88079b842f8efba6a6dc74a99"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 0.02976190476190476,
+     "keyword_rank": 12,
+     "vector_rank": null,
+     "distance_rank": 3,
+     "nearest_km": 9.631957505894183e-12,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    },
+    {
+     "nct_id": "NCT03452774",
+     "score": 0.02946236559139785,
+     "keyword_rank": 15,
+     "vector_rank": null,
+     "distance_rank": 2,
+     "nearest_km": 9.631957505894183e-12,
+     "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437"
+    },
+    {
+     "nct_id": "NCT07383506",
+     "score": 0.028577260665441927,
+     "keyword_rank": null,
+     "vector_rank": 11,
+     "distance_rank": 9,
+     "nearest_km": 82.63505113803834,
+     "content_hash": "242f9c023b93b9b111c83991410c69795f83fb405e4a362deceab36228d94ef0"
+    },
+    {
+     "nct_id": "NCT01042379",
+     "score": 0.026919758412424506,
+     "keyword_rank": 35,
+     "vector_rank": null,
+     "distance_rank": 1,
+     "nearest_km": 9.631957505894183e-12,
+     "content_hash": "006f2d431d696c49015896a210696c3db51457e9110df197f7f18511a291ab75"
+    },
+    {
+     "nct_id": "NCT06590857",
+     "score": 0.026916221033868093,
+     "keyword_rank": 25,
+     "vector_rank": null,
+     "distance_rank": 6,
+     "nearest_km": 9.631957505894183e-12,
+     "content_hash": "a539cf76b074f370c5422a6f0e4630958fce504a9f76140ac2593d76a9b86073"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 0.026838432635534086,
+     "keyword_rank": 9,
+     "vector_rank": null,
+     "distance_rank": 21,
+     "nearest_km": 154.07615860937523,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    }
+   ],
+   "seconds": 8.61
+  },
+  {
+   "case": "E07",
+   "category": "easy",
+   "fields": {
+    "age": 71.0,
+    "sex": "female",
+    "city": "Minneapolis",
+    "region": "Minnesota",
+    "country": "USA",
+    "condition": "breast cancer",
+    "stage": null,
+    "missing": [],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 2159,
+   "notes": [],
+   "query": "breast cancer ER-positive PR-positive HER2-negative lumpectomy",
+   "hits": [
+    {
+     "nct_id": "NCT05334069",
+     "score": 0.0315136476426799,
+     "keyword_rank": 5,
+     "vector_rank": null,
+     "distance_rank": 2,
+     "nearest_km": 2.3709988569416093e-12,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT05868226",
+     "score": 0.029957522915269395,
+     "keyword_rank": 11,
+     "vector_rank": null,
+     "distance_rank": 3,
+     "nearest_km": 2.3709988569416093e-12,
+     "content_hash": "23ae9de2e7d5d77e83ee906c36a5966b133b483a9a863796cf79275ed42225f0"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 0.028985507246376812,
+     "keyword_rank": 9,
+     "vector_rank": null,
+     "distance_rank": 9,
+     "nearest_km": 169.64630082269267,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT06590857",
+     "score": 0.028814262023217248,
+     "keyword_rank": 12,
+     "vector_rank": null,
+     "distance_rank": 7,
+     "nearest_km": 21.34444885601316,
+     "content_hash": "a539cf76b074f370c5422a6f0e4630958fce504a9f76140ac2593d76a9b86073"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 0.028370221327967807,
+     "keyword_rank": 10,
+     "vector_rank": null,
+     "distance_rank": 11,
+     "nearest_km": 374.53960299460334,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    },
+    {
+     "nct_id": "NCT03452774",
+     "score": 0.027984344422700584,
+     "keyword_rank": 13,
+     "vector_rank": null,
+     "distance_rank": 10,
+     "nearest_km": 219.61142485630702,
+     "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437"
+    },
+    {
+     "nct_id": "NCT05579366",
+     "score": 0.027651515151515153,
+     "keyword_rank": 20,
+     "vector_rank": null,
+     "distance_rank": 6,
+     "nearest_km": 21.34444885601316,
+     "content_hash": "bd63528f5c7b19528cbcfbcc343f1dd98b8a126a22fda1c1b5335537ce7be48e"
+    },
+    {
+     "nct_id": "NCT04893109",
+     "score": 0.02758751902587519,
+     "keyword_rank": null,
+     "vector_rank": 12,
+     "distance_rank": 13,
+     "nearest_km": 571.3696315195856,
+     "content_hash": "d9ae8caeefc0cccc0f34dd838a40929bea0402deb27f0b9bb375bc0cfc009efc"
+    },
+    {
+     "nct_id": "NCT01042379",
+     "score": 0.027031740495291244,
+     "keyword_rank": 34,
+     "vector_rank": null,
+     "distance_rank": 1,
+     "nearest_km": 2.3709988569416093e-12,
+     "content_hash": "006f2d431d696c49015896a210696c3db51457e9110df197f7f18511a291ab75"
+    },
+    {
+     "nct_id": "NCT06242470",
+     "score": 0.02684684684684685,
+     "keyword_rank": 15,
+     "vector_rank": null,
+     "distance_rank": 14,
+     "nearest_km": 647.5794454300462,
+     "content_hash": "330d541ac09863f0e972300cb614516cd00e83b438b450451890eb437f8d1491"
+    }
+   ],
+   "seconds": 6.89
+  },
+  {
+   "case": "E08",
+   "category": "easy",
+   "fields": {
+    "age": 47.0,
+    "sex": "female",
+    "city": "Atlanta",
+    "region": "Georgia",
+    "country": "USA",
+    "condition": "breast cancer",
+    "stage": "metastatic",
+    "missing": [],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 2356,
+   "notes": [],
+   "query": "breast cancer metastatic HER2-positive trastuzumab pertuzumab T-DM1",
+   "hits": [
+    {
+     "nct_id": "NCT07137416",
+     "score": 0.037286375224247,
+     "keyword_rank": 10,
+     "vector_rank": 25,
+     "distance_rank": 29,
+     "nearest_km": 752.0572981387771,
+     "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 0.03125,
+     "keyword_rank": 4,
+     "vector_rank": null,
+     "distance_rank": 4,
+     "nearest_km": 1.2246276881172459e-11,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 0.029437229437229435,
+     "keyword_rank": 6,
+     "vector_rank": null,
+     "distance_rank": 10,
+     "nearest_km": 8.947694100633175,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT03452774",
+     "score": 0.029030910609857977,
+     "keyword_rank": 16,
+     "vector_rank": null,
+     "distance_rank": 3,
+     "nearest_km": 1.2246276881172459e-11,
+     "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437"
+    },
+    {
+     "nct_id": "NCT07413939",
+     "score": 0.02819138376017471,
+     "keyword_rank": null,
+     "vector_rank": 13,
+     "distance_rank": 9,
+     "nearest_km": 1.2246276881172459e-11,
+     "content_hash": "d894db9d671525a5f995bc857703dbe2a02bb9cbda1f84f1c0c520749f40fd84"
+    },
+    {
+     "nct_id": "NCT06590857",
+     "score": 0.02803921568627451,
+     "keyword_rank": 15,
+     "vector_rank": null,
+     "distance_rank": 8,
+     "nearest_km": 1.2246276881172459e-11,
+     "content_hash": "a539cf76b074f370c5422a6f0e4630958fce504a9f76140ac2593d76a9b86073"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 0.027777777777777776,
+     "keyword_rank": 3,
+     "vector_rank": null,
+     "distance_rank": 24,
+     "nearest_km": 458.9445857416404,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT05868226",
+     "score": 0.027777777777777776,
+     "keyword_rank": 12,
+     "vector_rank": null,
+     "distance_rank": 12,
+     "nearest_km": 224.96536763225313,
+     "content_hash": "23ae9de2e7d5d77e83ee906c36a5966b133b483a9a863796cf79275ed42225f0"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 0.027242401779095628,
+     "keyword_rank": 11,
+     "vector_rank": null,
+     "distance_rank": 16,
+     "nearest_km": 346.2680987636776,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    },
+    {
+     "nct_id": "NCT05092373",
+     "score": 0.026702720973466286,
+     "keyword_rank": 1,
+     "vector_rank": null,
+     "distance_rank": 37,
+     "nearest_km": 1127.5584814335919,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    }
+   ],
+   "seconds": 7.62
+  },
+  {
+   "case": "E09",
+   "category": "easy",
+   "fields": {
+    "age": 58.0,
+    "sex": "female",
+    "city": "Chicago",
+    "region": null,
+    "country": null,
+    "condition": "breast cancer",
+    "stage": "stage 3",
+    "missing": [],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 2363,
+   "notes": [],
+   "query": "breast cancer stage 3 chemo",
+   "hits": [
+    {
+     "nct_id": "NCT07137416",
+     "score": 0.039741088111038506,
+     "keyword_rank": 23,
+     "vector_rank": 8,
+     "distance_rank": 17,
+     "nearest_km": 418.5052119424044,
+     "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f"
+    },
+    {
+     "nct_id": "NCT06727773",
+     "score": 0.03531982036654934,
+     "keyword_rank": 47,
+     "vector_rank": 3,
+     "distance_rank": 39,
+     "nearest_km": 993.6388801410137,
+     "content_hash": "951fc4e70f5f24b81bec22ecfcfcaf38a96197a62c5956574ae9e497a8462543"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 0.03468475968475969,
+     "keyword_rank": 5,
+     "vector_rank": 28,
+     "distance_rank": 66,
+     "nearest_km": 2877.8024368176075,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT07188246",
+     "score": 0.03361344537815126,
+     "keyword_rank": 42,
+     "vector_rank": 24,
+     "distance_rank": 24,
+     "nearest_km": 541.4901241010373,
+     "content_hash": "a921e56cf7bf05d57f2488cc1dd562e9702a3fa88079b842f8efba6a6dc74a99"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 0.03200204813108039,
+     "keyword_rank": 2,
+     "vector_rank": null,
+     "distance_rank": 3,
+     "nearest_km": 2.004399416793557e-11,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 0.028985507246376812,
+     "keyword_rank": 9,
+     "vector_rank": null,
+     "distance_rank": 9,
+     "nearest_km": 56.41897943246604,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT03452774",
+     "score": 0.02878726010616578,
+     "keyword_rank": 19,
+     "vector_rank": null,
+     "distance_rank": 2,
+     "nearest_km": 2.004399416793557e-11,
+     "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 0.027972027972027972,
+     "keyword_rank": 6,
+     "vector_rank": null,
+     "distance_rank": 18,
+     "nearest_km": 443.6531469793217,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT05868226",
+     "score": 0.02797067901234568,
+     "keyword_rank": 21,
+     "vector_rank": null,
+     "distance_rank": 4,
+     "nearest_km": 2.004399416793557e-11,
+     "content_hash": "23ae9de2e7d5d77e83ee906c36a5966b133b483a9a863796cf79275ed42225f0"
+    },
+    {
+     "nct_id": "NCT07174336",
+     "score": 0.027692895339954164,
+     "keyword_rank": null,
+     "vector_rank": 17,
+     "distance_rank": 8,
+     "nearest_km": 2.004399416793557e-11,
+     "content_hash": "a49b8dfce63b187f3cc6f9c6f35ff5d1df6c526c11286f71d0c0d855970b7523"
+    }
+   ],
+   "seconds": 6.72
+  },
+  {
+   "case": "E10",
+   "category": "easy",
+   "fields": {
+    "age": 52.0,
+    "sex": "female",
+    "city": "Denver",
+    "region": "Colorado",
+    "country": "USA",
+    "condition": "breast cancer",
+    "stage": "stage IV",
+    "missing": [],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 2368,
+   "notes": [],
+   "query": "breast cancer stage IV hormone receptor-positive HER2-low two lines of hormone therapy",
+   "hits": [
+    {
+     "nct_id": "NCT06805812",
+     "score": 0.03989245837098232,
+     "keyword_rank": 4,
+     "vector_rank": 1,
+     "distance_rank": 67,
+     "nearest_km": 8464.856563977126,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT07137416",
+     "score": 0.03628623698283141,
+     "keyword_rank": 16,
+     "vector_rank": 28,
+     "distance_rank": 25,
+     "nearest_km": 1278.9950609300183,
+     "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 0.031754032258064516,
+     "keyword_rank": 2,
+     "vector_rank": null,
+     "distance_rank": 4,
+     "nearest_km": 6.277611439221676e-12,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT06439693",
+     "score": 0.03142135642135642,
+     "keyword_rank": 39,
+     "vector_rank": 17,
+     "distance_rank": 60,
+     "nearest_km": 2840.7718484984007,
+     "content_hash": "42844a94edb8a5babab1dfa2289f631a40ada4078752f2112a23f29a13bdfb1a"
+    },
+    {
+     "nct_id": "NCT06678269",
+     "score": 0.03135089758491541,
+     "keyword_rank": 27,
+     "vector_rank": 29,
+     "distance_rank": 56,
+     "nearest_km": 2573.3095352937307,
+     "content_hash": "b83f5ced2f8d1c92a33bd9c1650ab6d4992572caff3fc0a5cc2b20fe8c259647"
+    },
+    {
+     "nct_id": "NCT05464810",
+     "score": 0.03062748582550563,
+     "keyword_rank": 41,
+     "vector_rank": 30,
+     "distance_rank": 44,
+     "nearest_km": 1946.89126781939,
+     "content_hash": "f58f60d4ea2fa3008f71855aa9c38c6aa3fd2238a3fb80c8057cd212ce4f56a2"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 0.02886002886002886,
+     "keyword_rank": 17,
+     "vector_rank": null,
+     "distance_rank": 3,
+     "nearest_km": 6.277611439221676e-12,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    },
+    {
+     "nct_id": "NCT06603597",
+     "score": 0.028371628371628373,
+     "keyword_rank": null,
+     "vector_rank": 5,
+     "distance_rank": 17,
+     "nearest_km": 893.847621142514,
+     "content_hash": "f09e80e2a0c10e3b7b177553be982a88364123987b2146e23e1e2f291bf20d14"
+    },
+    {
+     "nct_id": "NCT03452774",
+     "score": 0.028298204527712725,
+     "keyword_rank": 24,
+     "vector_rank": null,
+     "distance_rank": 1,
+     "nearest_km": 6.277611439221676e-12,
+     "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 0.028169014084507043,
+     "keyword_rank": 11,
+     "vector_rank": null,
+     "distance_rank": 11,
+     "nearest_km": 13.86583158509822,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    }
+   ],
+   "seconds": 11.39
+  },
+  {
+   "case": "S01",
+   "category": "synonym",
+   "fields": {
+    "age": 60.0,
+    "sex": "female",
+    "city": "Miami",
+    "region": "FL",
+    "country": null,
+    "condition": "breast cancer",
+    "stage": "stage 2B",
+    "missing": [],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 2373,
+   "notes": [],
+   "query": "breast cancer stage 2B Triple neg AC-T",
+   "hits": [
+    {
+     "nct_id": "NCT02945579",
+     "score": 0.042837143650499815,
+     "keyword_rank": 14,
+     "vector_rank": 4,
+     "distance_rank": 13,
+     "nearest_km": 526.7116132016896,
+     "content_hash": "6def7c515d0d35c0b61f786cf7091403da7ff35f849ba2609647fcc8f610fb07"
+    },
+    {
+     "nct_id": "NCT05929768",
+     "score": 0.03647869827305311,
+     "keyword_rank": 33,
+     "vector_rank": 39,
+     "distance_rank": 4,
+     "nearest_km": 7.936319337027703e-12,
+     "content_hash": "1793c2cac42d07a2a871fca20b86b84fc4a048c68eb958395133c1fb29ab0897"
+    },
+    {
+     "nct_id": "NCT07188246",
+     "score": 0.0357211737153878,
+     "keyword_rank": 45,
+     "vector_rank": 1,
+     "distance_rank": 42,
+     "nearest_km": 1915.899550007677,
+     "content_hash": "a921e56cf7bf05d57f2488cc1dd562e9702a3fa88079b842f8efba6a6dc74a99"
+    },
+    {
+     "nct_id": "NCT07137416",
+     "score": 0.033288661468486025,
+     "keyword_rank": 21,
+     "vector_rank": 35,
+     "distance_rank": 36,
+     "nearest_km": 1708.7565441463605,
+     "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f"
+    },
+    {
+     "nct_id": "NCT05582499",
+     "score": 0.03155193236714975,
+     "keyword_rank": 36,
+     "vector_rank": 12,
+     "distance_rank": 78,
+     "nearest_km": 13272.669568450592,
+     "content_hash": "94558d81b61a167785e60b0e24b98137a6b07c49dabe8903b5cac32feec29278"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 0.031024531024531024,
+     "keyword_rank": 3,
+     "vector_rank": null,
+     "distance_rank": 6,
+     "nearest_km": 6.624311089128504,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 0.029827662395050816,
+     "keyword_rank": 13,
+     "vector_rank": null,
+     "distance_rank": 2,
+     "nearest_km": 7.936319337027703e-12,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 0.02964254577157803,
+     "keyword_rank": 2,
+     "vector_rank": null,
+     "distance_rank": 14,
+     "nearest_km": 526.7116132016896,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT03452774",
+     "score": 0.02889344262295082,
+     "keyword_rank": 20,
+     "vector_rank": null,
+     "distance_rank": 1,
+     "nearest_km": 7.936319337027703e-12,
+     "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 0.028381642512077296,
+     "keyword_rank": 9,
+     "vector_rank": null,
+     "distance_rank": 12,
+     "nearest_km": 369.47542303633264,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    }
+   ],
+   "seconds": 6.92
+  },
+  {
+   "case": "S02",
+   "category": "synonym",
+   "fields": {
+    "age": 44.0,
+    "sex": "female",
+    "city": "San Diego",
+    "region": "California",
+    "country": "USA",
+    "condition": "invasive ductal carcinoma",
+    "stage": "T2N1M0",
+    "missing": [],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 2342,
+   "notes": [],
+   "query": "invasive ductal carcinoma T2N1M0 ER/PR+ Her2 neg tamoxifen ovarian suppression",
+   "hits": [
+    {
+     "nct_id": "NCT06586957",
+     "score": 0.037941054379410546,
+     "keyword_rank": 6,
+     "vector_rank": 50,
+     "distance_rank": 13,
+     "nearest_km": 179.22314733605958,
+     "content_hash": "b0a9686de30bd4056b493e4d476e18e28fdf3913607b5c0406830f62d8023ff6"
+    },
+    {
+     "nct_id": "NCT07977736",
+     "score": 0.03546132805550614,
+     "keyword_rank": 17,
+     "vector_rank": 4,
+     "distance_rank": 86,
+     "nearest_km": 10610.282719646402,
+     "content_hash": "57b08063fd303d0b9051c8c37cb94ca644adfa135c7ee811be198d059812aa3b"
+    },
+    {
+     "nct_id": "NCT07137416",
+     "score": 0.035101010101010105,
+     "keyword_rank": 5,
+     "vector_rank": 44,
+     "distance_rank": 39,
+     "nearest_km": 2512.9401246259617,
+     "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f"
+    },
+    {
+     "nct_id": "NCT07613151",
+     "score": 0.030674124760146266,
+     "keyword_rank": 33,
+     "vector_rank": 21,
+     "distance_rank": 72,
+     "nearest_km": 9780.950781707916,
+     "content_hash": "e66206786ac2e5e14cc27e43f91462394ffd326613c34d5bb9c7c2a77230d40b"
+    },
+    {
+     "nct_id": "NCT05059444",
+     "score": 0.02964426877470356,
+     "keyword_rank": 9,
+     "vector_rank": null,
+     "distance_rank": 6,
+     "nearest_km": 17.853692873747384,
+     "content_hash": "42d08198da919124c37c1c97222281e6f13149bc256fc7c54b690eabc24d6c5e"
+    },
+    {
+     "nct_id": "NCT05564377",
+     "score": 0.02921395544346364,
+     "keyword_rank": 18,
+     "vector_rank": null,
+     "distance_rank": 1,
+     "nearest_km": 7.732736946571073e-12,
+     "content_hash": "69e8063ae6b2bf04ca3ef1f8deacf123649f4e8b2d239933ac58ff8fe440a06d"
+    },
+    {
+     "nct_id": "NCT06253871",
+     "score": 0.02900988017658188,
+     "keyword_rank": 11,
+     "vector_rank": null,
+     "distance_rank": 7,
+     "nearest_km": 17.853692873747384,
+     "content_hash": "f10e150d37b6471323d033710fd56a863167e1e94608f01c56431e8163778259"
+    },
+    {
+     "nct_id": "NCT06349642",
+     "score": 0.028083267871170464,
+     "keyword_rank": 7,
+     "vector_rank": null,
+     "distance_rank": 16,
+     "nearest_km": 481.18707009278796,
+     "content_hash": "aae508fa5c1c0f3b688f6329e47f26eda3e973bda94254889b2ab9ebeea7c0e6"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 0.027443609022556388,
+     "keyword_rank": 16,
+     "vector_rank": null,
+     "distance_rank": 10,
+     "nearest_km": 133.63015006960197,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT05579366",
+     "score": 0.02724014336917563,
+     "keyword_rank": 30,
+     "vector_rank": null,
+     "distance_rank": 2,
+     "nearest_km": 7.732736946571073e-12,
+     "content_hash": "bd63528f5c7b19528cbcfbcc343f1dd98b8a126a22fda1c1b5335537ce7be48e"
+    }
+   ],
+   "seconds": 5.44
+  },
+  {
+   "case": "S03",
+   "category": "synonym",
+   "fields": {
+    "age": 66.0,
+    "sex": "female",
+    "city": "Phoenix",
+    "region": null,
+    "country": null,
+    "condition": "lobular carcinoma of the breast",
+    "stage": null,
+    "missing": [],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 2322,
+   "notes": [],
+   "query": "lobular carcinoma of the breast Hormone positive",
+   "hits": [
+    {
+     "nct_id": "NCT06805812",
+     "score": 0.03702645544346364,
+     "keyword_rank": 1,
+     "vector_rank": 18,
+     "distance_rank": 68,
+     "nearest_km": 9405.968533578907,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT06179303",
+     "score": 0.03502169401999623,
+     "keyword_rank": 16,
+     "vector_rank": 30,
+     "distance_rank": 33,
+     "nearest_km": 1793.5805421125203,
+     "content_hash": "a9bb287c9e2cd2490e5400bcab2efe958ffe6f3b4d0a89cb7c997cb21b08dfd8"
+    },
+    {
+     "nct_id": "NCT05941520",
+     "score": 0.032031454783748366,
+     "keyword_rank": 49,
+     "vector_rank": 45,
+     "distance_rank": 15,
+     "nearest_km": 550.8105977296239,
+     "content_hash": "3adfaad1f4cbaccc5e78e447bbc81c0f30126df9b0c7118d6479a359731d3bee"
+    },
+    {
+     "nct_id": "NCT05868226",
+     "score": 0.031099324975891997,
+     "keyword_rank": 8,
+     "vector_rank": null,
+     "distance_rank": 1,
+     "nearest_km": 4.611228586531673e-12,
+     "content_hash": "23ae9de2e7d5d77e83ee906c36a5966b133b483a9a863796cf79275ed42225f0"
+    },
+    {
+     "nct_id": "NCT05964504",
+     "score": 0.030090497737556562,
+     "keyword_rank": null,
+     "vector_rank": 5,
+     "distance_rank": 8,
+     "nearest_km": 481.1870700927771,
+     "content_hash": "768354c654f49b7daef758c422ad1922358a7f5d091eed09a72a90a8c8eec932"
+    },
+    {
+     "nct_id": "NCT06349642",
+     "score": 0.029827662395050816,
+     "keyword_rank": 13,
+     "vector_rank": null,
+     "distance_rank": 2,
+     "nearest_km": 4.611228586531673e-12,
+     "content_hash": "aae508fa5c1c0f3b688f6329e47f26eda3e973bda94254889b2ab9ebeea7c0e6"
+    },
+    {
+     "nct_id": "NCT07905001",
+     "score": 0.029246784491533263,
+     "keyword_rank": 40,
+     "vector_rank": 47,
+     "distance_rank": 41,
+     "nearest_km": 2649.7982561684394,
+     "content_hash": "b14d6d3fcda06178bfcb92f1491561f495691241c9ace6f0dcddddf040a0bac1"
+    },
+    {
+     "nct_id": "NCT05919108",
+     "score": 0.028068137824235385,
+     "keyword_rank": null,
+     "vector_rank": 3,
+     "distance_rank": 22,
+     "nearest_km": 1422.5474036613416,
+     "content_hash": "c3b29303e3c8f19c2a611928e5bc7774df237282cecf4f8b252c345331e42d5f"
+    },
+    {
+     "nct_id": "NCT06590857",
+     "score": 0.028068137824235385,
+     "keyword_rank": 22,
+     "vector_rank": null,
+     "distance_rank": 3,
+     "nearest_km": 4.611228586531673e-12,
+     "content_hash": "a539cf76b074f370c5422a6f0e4630958fce504a9f76140ac2593d76a9b86073"
+    },
+    {
+     "nct_id": "NCT06380751",
+     "score": 0.027056277056277056,
+     "keyword_rank": null,
+     "vector_rank": 24,
+     "distance_rank": 6,
+     "nearest_km": 28.511122313809665,
+     "content_hash": "3388540ac519a8f1ba63b10a55357dcbdcd94642848f8d320cbd41bde4390a94"
+    }
+   ],
+   "seconds": 5.78
+  },
+  {
+   "case": "S04",
+   "category": "synonym",
+   "fields": {
+    "age": 57.0,
+    "sex": "female",
+    "city": "Cleveland",
+    "region": "Ohio",
+    "country": null,
+    "condition": "inflammatory breast cancer",
+    "stage": null,
+    "missing": [],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 2363,
+   "notes": [],
+   "query": "inflammatory breast cancer",
+   "hits": [
+    {
+     "nct_id": "NCT02945579",
+     "score": 0.03722804190169218,
+     "keyword_rank": 25,
+     "vector_rank": 25,
+     "distance_rank": 13,
+     "nearest_km": 184.9881347343516,
+     "content_hash": "6def7c515d0d35c0b61f786cf7091403da7ff35f849ba2609647fcc8f610fb07"
+    },
+    {
+     "nct_id": "NCT01042379",
+     "score": 0.03649445272396092,
+     "keyword_rank": 39,
+     "vector_rank": 40,
+     "distance_rank": 1,
+     "nearest_km": 6.430543904230982e-12,
+     "content_hash": "006f2d431d696c49015896a210696c3db51457e9110df197f7f18511a291ab75"
+    },
+    {
+     "nct_id": "NCT07137416",
+     "score": 0.035201287625203595,
+     "keyword_rank": 19,
+     "vector_rank": 24,
+     "distance_rank": 34,
+     "nearest_km": 649.915361902889,
+     "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f"
+    },
+    {
+     "nct_id": "NCT06678269",
+     "score": 0.03207154919616892,
+     "keyword_rank": 35,
+     "vector_rank": 37,
+     "distance_rank": 29,
+     "nearest_km": 605.0432490874199,
+     "content_hash": "b83f5ced2f8d1c92a33bd9c1650ab6d4992572caff3fc0a5cc2b20fe8c259647"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 0.03076923076923077,
+     "keyword_rank": 5,
+     "vector_rank": null,
+     "distance_rank": 5,
+     "nearest_km": 42.54351381048265,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 0.0304147465437788,
+     "keyword_rank": 10,
+     "vector_rank": null,
+     "distance_rank": 2,
+     "nearest_km": 6.430543904230982e-12,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    },
+    {
+     "nct_id": "NCT03452774",
+     "score": 0.029709507042253523,
+     "keyword_rank": 11,
+     "vector_rank": null,
+     "distance_rank": 4,
+     "nearest_km": 19.898174860768556,
+     "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 0.02964426877470356,
+     "keyword_rank": 9,
+     "vector_rank": null,
+     "distance_rank": 6,
+     "nearest_km": 81.55326753174889,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT06590857",
+     "score": 0.02886002886002886,
+     "keyword_rank": 17,
+     "vector_rank": null,
+     "distance_rank": 3,
+     "nearest_km": 6.430543904230982e-12,
+     "content_hash": "a539cf76b074f370c5422a6f0e4630958fce504a9f76140ac2593d76a9b86073"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 0.028309409888357256,
+     "keyword_rank": 6,
+     "vector_rank": null,
+     "distance_rank": 16,
+     "nearest_km": 203.26928401583262,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    }
+   ],
+   "seconds": 5.11
+  },
+  {
+   "case": "S05",
+   "category": "synonym",
+   "fields": {
+    "age": 49.0,
+    "sex": "female",
+    "city": "Baltimore",
+    "region": "Maryland",
+    "country": "USA",
+    "condition": "ductal carcinoma in situ of the right breast",
+    "stage": null,
+    "missing": [],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 2357,
+   "notes": [],
+   "query": "ductal carcinoma in situ of the right breast lumpectomy",
+   "hits": [
+    {
+     "nct_id": "NCT05059444",
+     "score": 0.03714932126696833,
+     "keyword_rank": 25,
+     "vector_rank": 40,
+     "distance_rank": 5,
+     "nearest_km": 75.3996904225191,
+     "content_hash": "42d08198da919124c37c1c97222281e6f13149bc256fc7c54b690eabc24d6c5e"
+    },
+    {
+     "nct_id": "NCT06195306",
+     "score": 0.03581349206349206,
+     "keyword_rank": 30,
+     "vector_rank": 10,
+     "distance_rank": 36,
+     "nearest_km": 551.9206730816124,
+     "content_hash": "cc5cf5f216f6b9568144192227a32f1afa341ff91d83143245970b172aa4e5cb"
+    },
+    {
+     "nct_id": "NCT04169542",
+     "score": 0.03388264368821625,
+     "keyword_rank": 32,
+     "vector_rank": 11,
+     "distance_rank": 52,
+     "nearest_km": 1983.2932748694172,
+     "content_hash": "a0b41dae7f4b3c32c03fad644c3ce07b06bee5f43b0b7faea0ef7c63eba96ded"
+    },
+    {
+     "nct_id": "NCT04084730",
+     "score": 0.03298840607637216,
+     "keyword_rank": 37,
+     "vector_rank": 47,
+     "distance_rank": 15,
+     "nearest_km": 235.9162971352416,
+     "content_hash": "3e7ae609ac71ef860b4d914b0315e75ad168300e20f61a731f1edbcdff8378a9"
+    },
+    {
+     "nct_id": "NCT05941520",
+     "score": 0.03277298490082926,
+     "keyword_rank": 21,
+     "vector_rank": 41,
+     "distance_rank": 35,
+     "nearest_km": 551.9206730816124,
+     "content_hash": "3adfaad1f4cbaccc5e78e447bbc81c0f30126df9b0c7118d6479a359731d3bee"
+    },
+    {
+     "nct_id": "NCT03448926",
+     "score": 0.031544957774465976,
+     "keyword_rank": null,
+     "vector_rank": 6,
+     "distance_rank": 1,
+     "nearest_km": 1.1647890480290317e-11,
+     "content_hash": "55448f493740749932ce6a992c4c2714b8108e5db2fac8d078a03598af479aa4"
+    },
+    {
+     "nct_id": "NCT06961955",
+     "score": 0.0304875560995512,
+     "keyword_rank": 35,
+     "vector_rank": 26,
+     "distance_rank": 60,
+     "nearest_km": 2988.1235083769993,
+     "content_hash": "96858fc2182ad194c30ed76edbe32a506d6de0e33a96dec8b0f16c5c624f484c"
+    },
+    {
+     "nct_id": "NCT07478016",
+     "score": 0.029211087420042643,
+     "keyword_rank": null,
+     "vector_rank": 7,
+     "distance_rank": 10,
+     "nearest_km": 144.261406737834,
+     "content_hash": "3604ed0a5a4376c6d8904db18ad3c5975d450c7cd5b03edad1f4abfd7de74ae0"
+    },
+    {
+     "nct_id": "NCT06586957",
+     "score": 0.02904040404040404,
+     "keyword_rank": 12,
+     "vector_rank": null,
+     "distance_rank": 6,
+     "nearest_km": 77.65738783139685,
+     "content_hash": "b0a9686de30bd4056b493e4d476e18e28fdf3913607b5c0406830f62d8023ff6"
+    },
+    {
+     "nct_id": "NCT04074720",
+     "score": 0.027912386121341344,
+     "keyword_rank": null,
+     "vector_rank": 17,
+     "distance_rank": 7,
+     "nearest_km": 144.261406737834,
+     "content_hash": "9de828e584f2ca8eb442597c023a6a2b83e809f0b9173686eca97c05c707b2c1"
+    }
+   ],
+   "seconds": 5.22
+  },
+  {
+   "case": "S06",
+   "category": "synonym",
+   "fields": {
+    "age": 63.0,
+    "sex": "female",
+    "city": "Nashville",
+    "region": "Tennessee",
+    "country": "USA",
+    "condition": "breast cancer",
+    "stage": null,
+    "missing": [],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 2359,
+   "notes": [],
+   "query": "breast cancer ER-negative HER2-positive mastectomy",
+   "hits": [
+    {
+     "nct_id": "NCT06805812",
+     "score": 0.03378292308268705,
+     "keyword_rank": 2,
+     "vector_rank": 45,
+     "distance_rank": 63,
+     "nearest_km": 7612.293449622279,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 0.0304147465437788,
+     "keyword_rank": 10,
+     "vector_rank": null,
+     "distance_rank": 2,
+     "nearest_km": 2.0308489960730266e-11,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    },
+    {
+     "nct_id": "NCT03452774",
+     "score": 0.03028233151183971,
+     "keyword_rank": 12,
+     "vector_rank": null,
+     "distance_rank": 1,
+     "nearest_km": 2.0308489960730266e-11,
+     "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 0.02967032967032967,
+     "keyword_rank": 5,
+     "vector_rank": null,
+     "distance_rank": 10,
+     "nearest_km": 216.98409076564047,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 0.029386529386529386,
+     "keyword_rank": 3,
+     "vector_rank": null,
+     "distance_rank": 14,
+     "nearest_km": 346.26809876367616,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT05868226",
+     "score": 0.02797339593114241,
+     "keyword_rank": 11,
+     "vector_rank": null,
+     "distance_rank": 12,
+     "nearest_km": 294.1407662336551,
+     "content_hash": "23ae9de2e7d5d77e83ee906c36a5966b133b483a9a863796cf79275ed42225f0"
+    },
+    {
+     "nct_id": "NCT04606446",
+     "score": 0.027777777777777776,
+     "keyword_rank": null,
+     "vector_rank": 24,
+     "distance_rank": 3,
+     "nearest_km": 2.0308489960730266e-11,
+     "content_hash": "47ef9b58bf115414eb2d06e7931ae42e2657e84bc885dc0a160fc768b2f9d649"
+    },
+    {
+     "nct_id": "NCT05579366",
+     "score": 0.027529761904761904,
+     "keyword_rank": 24,
+     "vector_rank": null,
+     "distance_rank": 4,
+     "nearest_km": 2.0308489960730266e-11,
+     "content_hash": "bd63528f5c7b19528cbcfbcc343f1dd98b8a126a22fda1c1b5335537ce7be48e"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 0.027425373134328357,
+     "keyword_rank": 7,
+     "vector_rank": null,
+     "distance_rank": 20,
+     "nearest_km": 536.4786924206823,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT07647328",
+     "score": 0.026687875574407917,
+     "keyword_rank": null,
+     "vector_rank": 22,
+     "distance_rank": 9,
+     "nearest_km": 2.0308489960730266e-11,
+     "content_hash": "2ea1ac2293f54492c811386de8a251f8480aed8a39f9d95e1af9e8d403a30a8e"
+    }
+   ],
+   "seconds": 6.81
+  },
+  {
+   "case": "S07",
+   "category": "synonym",
+   "fields": {
+    "age": 54.0,
+    "sex": "female",
+    "city": "Pittsburgh",
+    "region": "Pennsylvania",
+    "country": "USA",
+    "condition": "breast cancer",
+    "stage": "metastatic",
+    "missing": [],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 2369,
+   "notes": [],
+   "query": "breast cancer metastatic HER2+ whole brain radiotherapy",
+   "hits": [
+    {
+     "nct_id": "NCT06176261",
+     "score": 0.03626233829151823,
+     "keyword_rank": 39,
+     "vector_rank": 7,
+     "distance_rank": 29,
+     "nearest_km": 503.63187630357,
+     "content_hash": "e1bcc539a753d46078e8e347edc58aed9486de62cac67b0bed1b47ea397f1735"
+    },
+    {
+     "nct_id": "NCT07137416",
+     "score": 0.03527987493327232,
+     "keyword_rank": 12,
+     "vector_rank": 34,
+     "distance_rank": 33,
+     "nearest_km": 506.69767873452605,
+     "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f"
+    },
+    {
+     "nct_id": "NCT04899908",
+     "score": 0.03318387961245104,
+     "keyword_rank": 50,
+     "vector_rank": 12,
+     "distance_rank": 38,
+     "nearest_km": 774.8309332668473,
+     "content_hash": "59fcd82638e7796800b73a61cca31f7ee648c5695bd961e624a1f9b2c7e6fba8"
+    },
+    {
+     "nct_id": "NCT06439693",
+     "score": 0.0328400281888654,
+     "keyword_rank": 30,
+     "vector_rank": 26,
+     "distance_rank": 39,
+     "nearest_km": 774.8309332668473,
+     "content_hash": "42844a94edb8a5babab1dfa2289f631a40ada4078752f2112a23f29a13bdfb1a"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 0.0304147465437788,
+     "keyword_rank": 10,
+     "vector_rank": null,
+     "distance_rank": 2,
+     "nearest_km": 1.0527190652445306e-11,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    },
+    {
+     "nct_id": "NCT07030569",
+     "score": 0.03034853034853035,
+     "keyword_rank": 14,
+     "vector_rank": 48,
+     "distance_rank": 72,
+     "nearest_km": 6890.546310402979,
+     "content_hash": "a04ed0e0ad4f9df70dd26e971f53159c9dd90ad6771d5b4452df1879b265f92e"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 0.03007688828584351,
+     "keyword_rank": 6,
+     "vector_rank": null,
+     "distance_rank": 7,
+     "nearest_km": 85.84511161530942,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT06590857",
+     "score": 0.0293236301369863,
+     "keyword_rank": 13,
+     "vector_rank": null,
+     "distance_rank": 4,
+     "nearest_km": 1.0527190652445306e-11,
+     "content_hash": "a539cf76b074f370c5422a6f0e4630958fce504a9f76140ac2593d76a9b86073"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 0.028985507246376812,
+     "keyword_rank": 9,
+     "vector_rank": null,
+     "distance_rank": 9,
+     "nearest_km": 107.46442389327193,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT04348747",
+     "score": 0.028484848484848488,
+     "keyword_rank": null,
+     "vector_rank": 6,
+     "distance_rank": 15,
+     "nearest_km": 287.3631032548151,
+     "content_hash": "910511ba7d6f3d87bf4936a41bbcd265c1b174ed3a4ca7ddfd6c41dea0ce1e9f"
+    }
+   ],
+   "seconds": 6.92
+  },
+  {
+   "case": "S08",
+   "category": "synonym",
+   "fields": {
+    "age": 61.0,
+    "sex": "female",
+    "city": "Dallas",
+    "region": "Texas",
+    "country": "USA",
+    "condition": "breast cancer",
+    "stage": "metastatic",
+    "missing": [],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 2359,
+   "notes": [],
+   "query": "breast cancer metastatic HR+ PIK3CA mutation CDK4/6 inhibitor",
+   "hits": [
+    {
+     "nct_id": "NCT05216432",
+     "score": 0.04257573684648216,
+     "keyword_rank": 37,
+     "vector_rank": 1,
+     "distance_rank": 3,
+     "nearest_km": 9.561219709314327e-12,
+     "content_hash": "697b670285318338ae70f5bae8bda927ea4f5d4917c56dee14c327dae3a220a7"
+    },
+    {
+     "nct_id": "NCT06805812",
+     "score": 0.037885357072611744,
+     "keyword_rank": 1,
+     "vector_rank": 11,
+     "distance_rank": 75,
+     "nearest_km": 8535.942062887652,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT07897721",
+     "score": 0.03727869352869353,
+     "keyword_rank": 31,
+     "vector_rank": 3,
+     "distance_rank": 36,
+     "nearest_km": 406.54751075450804,
+     "content_hash": "736c11ce7296f581aa9f8d9aa3c93f0a10ccfa888c540c8b32264a36f467076b"
+    },
+    {
+     "nct_id": "NCT06120283",
+     "score": 0.03259346079652284,
+     "keyword_rank": 42,
+     "vector_rank": 50,
+     "distance_rank": 13,
+     "nearest_km": 13.731599426549332,
+     "content_hash": "89714842129ee50733c1c3831153c9abc08e75872dbb1490c2c4cd47ace32a80"
+    },
+    {
+     "nct_id": "NCT06982521",
+     "score": 0.030834914611005692,
+     "keyword_rank": null,
+     "vector_rank": 2,
+     "distance_rank": 8,
+     "nearest_km": 9.561219709314327e-12,
+     "content_hash": "4232dfd767e25e19bb815bf91bca1fcd06012b91178216ab698de46e37341cc3"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 0.0304147465437788,
+     "keyword_rank": 10,
+     "vector_rank": null,
+     "distance_rank": 2,
+     "nearest_km": 9.561219709314327e-12,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    },
+    {
+     "nct_id": "NCT03452774",
+     "score": 0.03009207275993712,
+     "keyword_rank": 13,
+     "vector_rank": null,
+     "distance_rank": 1,
+     "nearest_km": 9.561219709314327e-12,
+     "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437"
+    },
+    {
+     "nct_id": "NCT06638307",
+     "score": 0.028814262023217248,
+     "keyword_rank": null,
+     "vector_rank": 12,
+     "distance_rank": 7,
+     "nearest_km": 9.561219709314327e-12,
+     "content_hash": "1caecf7ab2659adc60f8c4aea3b4881c17c21b6387fa09fd0a8f31a08487b010"
+    },
+    {
+     "nct_id": "NCT07174336",
+     "score": 0.02857142857142857,
+     "keyword_rank": null,
+     "vector_rank": 10,
+     "distance_rank": 10,
+     "nearest_km": 9.561219709314327e-12,
+     "content_hash": "a49b8dfce63b187f3cc6f9c6f35ff5d1df6c526c11286f71d0c0d855970b7523"
+    },
+    {
+     "nct_id": "NCT06590857",
+     "score": 0.028309409888357256,
+     "keyword_rank": 16,
+     "vector_rank": null,
+     "distance_rank": 6,
+     "nearest_km": 9.561219709314327e-12,
+     "content_hash": "a539cf76b074f370c5422a6f0e4630958fce504a9f76140ac2593d76a9b86073"
+    }
+   ],
+   "seconds": 7.0
+  },
+  {
+   "case": "X01",
+   "category": "trap",
+   "fields": {
+    "age": 34.0,
+    "sex": "female",
+    "city": "Chicago",
+    "region": "Illinois",
+    "country": "USA",
+    "condition": "breast cancer",
+    "stage": "stage II",
+    "missing": [],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 2290,
+   "notes": [],
+   "query": "breast cancer stage II triple-negative",
+   "hits": [
+    {
+     "nct_id": "NCT05812807",
+     "score": 0.03888390483785221,
+     "keyword_rank": 39,
+     "vector_rank": 16,
+     "distance_rank": 4,
+     "nearest_km": 2.004399416793557e-11,
+     "content_hash": "de079e3a63eec63bf708c59057db228d7a96b1902fd1c662f2410bf35ddb82f9"
+    },
+    {
+     "nct_id": "NCT02945579",
+     "score": 0.038649789029535864,
+     "keyword_rank": 15,
+     "vector_rank": 19,
+     "distance_rank": 19,
+     "nearest_km": 460.60424141689276,
+     "content_hash": "6def7c515d0d35c0b61f786cf7091403da7ff35f849ba2609647fcc8f610fb07"
+    },
+    {
+     "nct_id": "NCT07188246",
+     "score": 0.037730294396961066,
+     "keyword_rank": 40,
+     "vector_rank": 5,
+     "distance_rank": 21,
+     "nearest_km": 541.4901241010373,
+     "content_hash": "a921e56cf7bf05d57f2488cc1dd562e9702a3fa88079b842f8efba6a6dc74a99"
+    },
+    {
+     "nct_id": "NCT05929768",
+     "score": 0.03701531443466927,
+     "keyword_rank": 30,
+     "vector_rank": 33,
+     "distance_rank": 6,
+     "nearest_km": 2.004399416793557e-11,
+     "content_hash": "1793c2cac42d07a2a871fca20b86b84fc4a048c68eb958395133c1fb29ab0897"
+    },
+    {
+     "nct_id": "NCT07137416",
+     "score": 0.03664690572585309,
+     "keyword_rank": 20,
+     "vector_rank": 31,
+     "distance_rank": 16,
+     "nearest_km": 418.5052119424044,
+     "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f"
+    },
+    {
+     "nct_id": "NCT05877859",
+     "score": 0.03537991858887381,
+     "keyword_rank": 50,
+     "vector_rank": 7,
+     "distance_rank": 28,
+     "nearest_km": 945.0831858710529,
+     "content_hash": "c2795b4b2aa562bf4fa93058da2e6de17e2b0ba3e9a54dcafa03bbce1ad4725c"
+    },
+    {
+     "nct_id": "NCT05029999",
+     "score": 0.030158730158730156,
+     "keyword_rank": null,
+     "vector_rank": 10,
+     "distance_rank": 3,
+     "nearest_km": 2.004399416793557e-11,
+     "content_hash": "1cd0f73f54601baaed2e2b9baba2c4b3bd6ea5caa4df067c36b18d9653fec333"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 0.029631255487269532,
+     "keyword_rank": 8,
+     "vector_rank": null,
+     "distance_rank": 7,
+     "nearest_km": 56.41897943246604,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT03452774",
+     "score": 0.02878726010616578,
+     "keyword_rank": 19,
+     "vector_rank": null,
+     "distance_rank": 2,
+     "nearest_km": 2.004399416793557e-11,
+     "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 0.028371628371628373,
+     "keyword_rank": 5,
+     "vector_rank": null,
+     "distance_rank": 17,
+     "nearest_km": 443.6531469793217,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    }
+   ],
+   "seconds": 6.12
+  },
+  {
+   "case": "X02",
+   "category": "trap",
+   "fields": {
+    "age": 59.0,
+    "sex": "female",
+    "city": "Houston",
+    "region": "Texas",
+    "country": "USA",
+    "condition": "breast cancer",
+    "stage": "metastatic",
+    "missing": [],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 2363,
+   "notes": [],
+   "query": "breast cancer metastatic HER2-positive",
+   "hits": [
+    {
+     "nct_id": "NCT07137416",
+     "score": 0.039215426002619375,
+     "keyword_rank": 12,
+     "vector_rank": 13,
+     "distance_rank": 26,
+     "nearest_km": 1093.6351457719177,
+     "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f"
+    },
+    {
+     "nct_id": "NCT06805812",
+     "score": 0.03658058637368667,
+     "keyword_rank": 2,
+     "vector_rank": 23,
+     "distance_rank": 59,
+     "nearest_km": 8681.924715295954,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT06439693",
+     "score": 0.03193396226415094,
+     "keyword_rank": 40,
+     "vector_rank": 20,
+     "distance_rank": 46,
+     "nearest_km": 2580.498369251243,
+     "content_hash": "42844a94edb8a5babab1dfa2289f631a40ada4078752f2112a23f29a13bdfb1a"
+    },
+    {
+     "nct_id": "NCT02918474",
+     "score": 0.031099324975891997,
+     "keyword_rank": 8,
+     "vector_rank": null,
+     "distance_rank": 1,
+     "nearest_km": 5.6474681962488485e-11,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT05092373",
+     "score": 0.030886196246139225,
+     "keyword_rank": 1,
+     "vector_rank": null,
+     "distance_rank": 9,
+     "nearest_km": 5.6474681962488485e-11,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 0.02967032967032967,
+     "keyword_rank": 10,
+     "vector_rank": null,
+     "distance_rank": 5,
+     "nearest_km": 5.6474681962488485e-11,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 0.029437229437229435,
+     "keyword_rank": 6,
+     "vector_rank": null,
+     "distance_rank": 10,
+     "nearest_km": 5.6474681962488485e-11,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT04090567",
+     "score": 0.0293236301369863,
+     "keyword_rank": 13,
+     "vector_rank": null,
+     "distance_rank": 4,
+     "nearest_km": 5.6474681962488485e-11,
+     "content_hash": "29c948bd186bd6d557cc37c51af0eb3f3c1d3ce6d8609937f6086ef7b6fd72cd"
+    },
+    {
+     "nct_id": "NCT03452774",
+     "score": 0.029030910609857977,
+     "keyword_rank": 16,
+     "vector_rank": null,
+     "distance_rank": 3,
+     "nearest_km": 5.6474681962488485e-11,
+     "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437"
+    },
+    {
+     "nct_id": "NCT05020860",
+     "score": 0.027364110201042444,
+     "keyword_rank": 19,
+     "vector_rank": null,
+     "distance_rank": 8,
+     "nearest_km": 5.6474681962488485e-11,
+     "content_hash": "402a6a9d23bcaa711f5b4c5f390d37420631129a4917a4d2b7ce4eb84591c0b1"
+    }
+   ],
+   "seconds": 6.47
+  },
+  {
+   "case": "X03",
+   "category": "trap",
+   "fields": {
+    "age": 65.0,
+    "sex": "female",
+    "city": "Boston",
+    "region": "Massachusetts",
+    "country": "USA",
+    "condition": "breast cancer",
+    "stage": "metastatic",
+    "missing": [],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 2372,
+   "notes": [],
+   "query": "breast cancer metastatic ER-positive",
+   "hits": [
+    {
+     "nct_id": "NCT06590857",
+     "score": 0.039141414141414144,
+     "keyword_rank": 12,
+     "vector_rank": 28,
+     "distance_rank": 12,
+     "nearest_km": 2.2373800926007964e-11,
+     "content_hash": "a539cf76b074f370c5422a6f0e4630958fce504a9f76140ac2593d76a9b86073"
+    },
+    {
+     "nct_id": "NCT06678269",
+     "score": 0.03385807096451774,
+     "keyword_rank": 27,
+     "vector_rank": 32,
+     "distance_rank": 27,
+     "nearest_km": 250.73839194633828,
+     "content_hash": "b83f5ced2f8d1c92a33bd9c1650ab6d4992572caff3fc0a5cc2b20fe8c259647"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 0.030679156908665108,
+     "keyword_rank": 10,
+     "vector_rank": null,
+     "distance_rank": 1,
+     "nearest_km": 2.2373800926007964e-11,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    },
+    {
+     "nct_id": "NCT05386108",
+     "score": 0.028629032258064516,
+     "keyword_rank": null,
+     "vector_rank": 20,
+     "distance_rank": 2,
+     "nearest_km": 2.2373800926007964e-11,
+     "content_hash": "10b8b2a75e16fd10348b5d69915357155f46219c008fb1abb8319d5dd112fba0"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 0.027651515151515153,
+     "keyword_rank": 6,
+     "vector_rank": null,
+     "distance_rank": 20,
+     "nearest_km": 77.86608730038489,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT06923527",
+     "score": 0.02758751902587519,
+     "keyword_rank": null,
+     "vector_rank": 12,
+     "distance_rank": 13,
+     "nearest_km": 2.2373800926007964e-11,
+     "content_hash": "9b1e76069cadabca33acf2e438ddb0bc511837a52193eae6090ff57d6aa9ac86"
+    },
+    {
+     "nct_id": "NCT05563220",
+     "score": 0.02736726874657909,
+     "keyword_rank": null,
+     "vector_rank": 27,
+     "distance_rank": 3,
+     "nearest_km": 2.2373800926007964e-11,
+     "content_hash": "7f2230d2800e4793e18c3471f716275d6aa95fcf4fc928d45add783395dc645b"
+    },
+    {
+     "nct_id": "NCT04606446",
+     "score": 0.02719970792259949,
+     "keyword_rank": null,
+     "vector_rank": 6,
+     "distance_rank": 23,
+     "nearest_km": 193.90093996481514,
+     "content_hash": "47ef9b58bf115414eb2d06e7931ae42e2657e84bc885dc0a160fc768b2f9d649"
+    },
+    {
+     "nct_id": "NCT05579366",
+     "score": 0.026860955056179775,
+     "keyword_rank": 29,
+     "vector_rank": null,
+     "distance_rank": 4,
+     "nearest_km": 2.2373800926007964e-11,
+     "content_hash": "bd63528f5c7b19528cbcfbcc343f1dd98b8a126a22fda1c1b5335537ce7be48e"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 0.026838432635534086,
+     "keyword_rank": 9,
+     "vector_rank": null,
+     "distance_rank": 21,
+     "nearest_km": 129.1843193691504,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    }
+   ],
+   "seconds": 5.94
+  },
+  {
+   "case": "X04",
+   "category": "trap",
+   "fields": {
+    "age": 48.0,
+    "sex": "female",
+    "city": "New York",
+    "region": "New York",
+    "country": "USA",
+    "condition": "breast cancer",
+    "stage": "stage III",
+    "missing": [],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 2356,
+   "notes": [],
+   "query": "breast cancer stage III HER2-negative treated for Hodgkin lymphoma three years ago",
+   "hits": [
+    {
+     "nct_id": "NCT05334069",
+     "score": 0.03128054740957967,
+     "keyword_rank": 2,
+     "vector_rank": null,
+     "distance_rank": 6,
+     "nearest_km": 4.916106375649934e-11,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT06172478",
+     "score": 0.030886196246139225,
+     "keyword_rank": null,
+     "vector_rank": 1,
+     "distance_rank": 9,
+     "nearest_km": 4.916106375649934e-11,
+     "content_hash": "1c6620e958497158c184a2ffa56be1589ec6fa546320a11f65b973fefdc9b35e"
+    },
+    {
+     "nct_id": "NCT05232916",
+     "score": 0.029877369007803793,
+     "keyword_rank": null,
+     "vector_rank": 9,
+     "distance_rank": 5,
+     "nearest_km": 4.916106375649934e-11,
+     "content_hash": "8550567361d1600e07cbaf960dfbafb9f91f56d356b1cf69a97536b42934cad3"
+    },
+    {
+     "nct_id": "NCT03452774",
+     "score": 0.02964254577157803,
+     "keyword_rank": 14,
+     "vector_rank": null,
+     "distance_rank": 2,
+     "nearest_km": 4.916106375649934e-11,
+     "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437"
+    },
+    {
+     "nct_id": "NCT06757634",
+     "score": 0.02904040404040404,
+     "keyword_rank": null,
+     "vector_rank": 6,
+     "distance_rank": 12,
+     "nearest_km": 4.916106375649934e-11,
+     "content_hash": "e098da01f432b7a45dea54ac9046abf0f8b7d75598dd131805b400d1a7fbd6e1"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 0.028958333333333336,
+     "keyword_rank": 15,
+     "vector_rank": null,
+     "distance_rank": 4,
+     "nearest_km": 4.916106375649934e-11,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    },
+    {
+     "nct_id": "NCT04150042",
+     "score": 0.027500922849760058,
+     "keyword_rank": 26,
+     "vector_rank": null,
+     "distance_rank": 3,
+     "nearest_km": 4.916106375649934e-11,
+     "content_hash": "bc561bb1cde31a3401669c854e2f2a5eacc9cf1a74d7761a0eee972792182422"
+    },
+    {
+     "nct_id": "NCT07042581",
+     "score": 0.02668564312399929,
+     "keyword_rank": 17,
+     "vector_rank": null,
+     "distance_rank": 13,
+     "nearest_km": 4.916106375649934e-11,
+     "content_hash": "bd7102d8b251a41d1224ce06d7f387acaa587b09637e5540e1ce04866dcf1c3f"
+    },
+    {
+     "nct_id": "NCT01042379",
+     "score": 0.026597524255603883,
+     "keyword_rank": 38,
+     "vector_rank": null,
+     "distance_rank": 1,
+     "nearest_km": 4.916106375649934e-11,
+     "content_hash": "006f2d431d696c49015896a210696c3db51457e9110df197f7f18511a291ab75"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 0.026540946394272742,
+     "keyword_rank": 9,
+     "vector_rank": null,
+     "distance_rank": 23,
+     "nearest_km": 171.2848360653915,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    }
+   ],
+   "seconds": 10.61
+  },
+  {
+   "case": "X05",
+   "category": "trap",
+   "fields": {
+    "age": 70.0,
+    "sex": "female",
+    "city": "Los Angeles",
+    "region": "California",
+    "country": "USA",
+    "condition": "triple-negative breast cancer",
+    "stage": "metastatic",
+    "missing": [],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 2321,
+   "notes": [],
+   "query": "triple-negative breast cancer metastatic triple-negative",
+   "hits": [
+    {
+     "nct_id": "NCT04585750",
+     "score": 0.0304147465437788,
+     "keyword_rank": 10,
+     "vector_rank": null,
+     "distance_rank": 2,
+     "nearest_km": 2.7504935672938145e-11,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 0.02964426877470356,
+     "keyword_rank": 6,
+     "vector_rank": null,
+     "distance_rank": 9,
+     "nearest_km": 15.512512949065487,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT06242470",
+     "score": 0.02844551282051282,
+     "keyword_rank": 18,
+     "vector_rank": null,
+     "distance_rank": 4,
+     "nearest_km": 2.7504935672938145e-11,
+     "content_hash": "330d541ac09863f0e972300cb614516cd00e83b438b450451890eb437f8d1491"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 0.028205128205128206,
+     "keyword_rank": 5,
+     "vector_rank": null,
+     "distance_rank": 18,
+     "nearest_km": 581.683743224302,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT06590857",
+     "score": 0.027799227799227798,
+     "keyword_rank": 14,
+     "vector_rank": null,
+     "distance_rank": 10,
+     "nearest_km": 23.113026739365214,
+     "content_hash": "a539cf76b074f370c5422a6f0e4630958fce504a9f76140ac2593d76a9b86073"
+    },
+    {
+     "nct_id": "NCT06586957",
+     "score": 0.027651515151515153,
+     "keyword_rank": 20,
+     "vector_rank": null,
+     "distance_rank": 6,
+     "nearest_km": 2.7504935672938145e-11,
+     "content_hash": "b0a9686de30bd4056b493e4d476e18e28fdf3913607b5c0406830f62d8023ff6"
+    },
+    {
+     "nct_id": "NCT05579366",
+     "score": 0.027637721755368813,
+     "keyword_rank": 25,
+     "vector_rank": null,
+     "distance_rank": 3,
+     "nearest_km": 2.7504935672938145e-11,
+     "content_hash": "bd63528f5c7b19528cbcfbcc343f1dd98b8a126a22fda1c1b5335537ce7be48e"
+    },
+    {
+     "nct_id": "NCT03452774",
+     "score": 0.027417840375586856,
+     "keyword_rank": 15,
+     "vector_rank": null,
+     "distance_rank": 11,
+     "nearest_km": 26.37704062049186,
+     "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437"
+    },
+    {
+     "nct_id": "NCT05092373",
+     "score": 0.02738245361196181,
+     "keyword_rank": 1,
+     "vector_rank": null,
+     "distance_rank": 31,
+     "nearest_km": 2206.759553086682,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT05868226",
+     "score": 0.027242401779095628,
+     "keyword_rank": 11,
+     "vector_rank": null,
+     "distance_rank": 16,
+     "nearest_km": 574.2609356131794,
+     "content_hash": "23ae9de2e7d5d77e83ee906c36a5966b133b483a9a863796cf79275ed42225f0"
+    }
+   ],
+   "seconds": 6.5
+  },
+  {
+   "case": "X06",
+   "category": "trap",
+   "fields": {
+    "age": 56.0,
+    "sex": "female",
+    "city": "Seattle",
+    "region": "Washington",
+    "country": "USA",
+    "condition": "metastatic HR+ breast cancer",
+    "stage": "metastatic",
+    "missing": [],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 2363,
+   "notes": [],
+   "query": "metastatic HR+ breast cancer metastatic HR+ docetaxel",
+   "hits": [
+    {
+     "nct_id": "NCT07137416",
+     "score": 0.033813551854788966,
+     "keyword_rank": 12,
+     "vector_rank": 44,
+     "distance_rank": 37,
+     "nearest_km": 2768.5868576875355,
+     "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f"
+    },
+    {
+     "nct_id": "NCT05796973",
+     "score": 0.033165801607991416,
+     "keyword_rank": 21,
+     "vector_rank": 23,
+     "distance_rank": 54,
+     "nearest_km": 7510.824344261234,
+     "content_hash": "5fa5650483302fe0791486a70e3f1f4e9c7fb7668180f08d7e9f51faddfedca2"
+    },
+    {
+     "nct_id": "NCT06120283",
+     "score": 0.03147100870973113,
+     "keyword_rank": 43,
+     "vector_rank": 35,
+     "distance_rank": 29,
+     "nearest_km": 1641.1160195498842,
+     "content_hash": "89714842129ee50733c1c3831153c9abc08e75872dbb1490c2c4cd47ace32a80"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 0.030776515151515152,
+     "keyword_rank": 6,
+     "vector_rank": null,
+     "distance_rank": 4,
+     "nearest_km": 2.0191801094243284e-11,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 0.0304147465437788,
+     "keyword_rank": 10,
+     "vector_rank": null,
+     "distance_rank": 2,
+     "nearest_km": 2.0191801094243284e-11,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    },
+    {
+     "nct_id": "NCT07062965",
+     "score": 0.030090497737556562,
+     "keyword_rank": null,
+     "vector_rank": 5,
+     "distance_rank": 8,
+     "nearest_km": 2.0191801094243284e-11,
+     "content_hash": "de5c0fb2de7b5109f2c318e438271158b0eeac7f0977158cd3ece3b959387d5f"
+    },
+    {
+     "nct_id": "NCT05524584",
+     "score": 0.029759473891077814,
+     "keyword_rank": 49,
+     "vector_rank": 50,
+     "distance_rank": 27,
+     "nearest_km": 1581.5387987401027,
+     "content_hash": "993951bd1474352a4e48e711500e706b397a3294070ce4e49b9dbb28f74694d9"
+    },
+    {
+     "nct_id": "NCT03452774",
+     "score": 0.029726775956284153,
+     "keyword_rank": 15,
+     "vector_rank": null,
+     "distance_rank": 1,
+     "nearest_km": 2.0191801094243284e-11,
+     "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437"
+    },
+    {
+     "nct_id": "NCT07701941",
+     "score": 0.0293236301369863,
+     "keyword_rank": null,
+     "vector_rank": 4,
+     "distance_rank": 13,
+     "nearest_km": 233.081264850054,
+     "content_hash": "2de665b37bd5521188f9794b52de000494d742b2cd72da9ad246e5ae68192fd7"
+    },
+    {
+     "nct_id": "NCT06756932",
+     "score": 0.028814262023217248,
+     "keyword_rank": null,
+     "vector_rank": 12,
+     "distance_rank": 7,
+     "nearest_km": 2.0191801094243284e-11,
+     "content_hash": "7833288dccaab9eec43b2d50a0345b518d4bc79080131759d07f1c3ffbac34d7"
+    }
+   ],
+   "seconds": 6.12
+  },
+  {
+   "case": "X07",
+   "category": "trap",
+   "fields": {
+    "age": 62.0,
+    "sex": "female",
+    "city": "Atlanta",
+    "region": "Georgia",
+    "country": "USA",
+    "condition": "breast cancer",
+    "stage": "stage II",
+    "missing": [],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 2359,
+   "notes": [],
+   "query": "breast cancer stage II ER-positive methotrexate",
+   "hits": [
+    {
+     "nct_id": "NCT07137416",
+     "score": 0.03967147790271207,
+     "keyword_rank": 23,
+     "vector_rank": 2,
+     "distance_rank": 27,
+     "nearest_km": 752.0572981387771,
+     "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 0.030834914611005692,
+     "keyword_rank": 2,
+     "vector_rank": null,
+     "distance_rank": 8,
+     "nearest_km": 8.947694100633175,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 0.030776515151515152,
+     "keyword_rank": 4,
+     "vector_rank": null,
+     "distance_rank": 6,
+     "nearest_km": 1.2246276881172459e-11,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT03452774",
+     "score": 0.02878726010616578,
+     "keyword_rank": 19,
+     "vector_rank": null,
+     "distance_rank": 2,
+     "nearest_km": 1.2246276881172459e-11,
+     "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437"
+    },
+    {
+     "nct_id": "NCT05269381",
+     "score": 0.028531243721117136,
+     "keyword_rank": 3,
+     "vector_rank": null,
+     "distance_rank": 19,
+     "nearest_km": 458.9445857416404,
+     "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb"
+    },
+    {
+     "nct_id": "NCT02422641",
+     "score": 0.027820121951219513,
+     "keyword_rank": null,
+     "vector_rank": 4,
+     "distance_rank": 22,
+     "nearest_km": 459.32954077150146,
+     "content_hash": "f6e894e76f833a587db59ffe1762c437522c0feee5a6d55ff349dcb815c26ae1"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 0.027479766610201392,
+     "keyword_rank": 9,
+     "vector_rank": null,
+     "distance_rank": 17,
+     "nearest_km": 368.2760175454735,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT05868226",
+     "score": 0.027313266443701224,
+     "keyword_rank": 18,
+     "vector_rank": null,
+     "distance_rank": 9,
+     "nearest_km": 224.96536763225313,
+     "content_hash": "23ae9de2e7d5d77e83ee906c36a5966b133b483a9a863796cf79275ed42225f0"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 0.027242401779095628,
+     "keyword_rank": 16,
+     "vector_rank": null,
+     "distance_rank": 11,
+     "nearest_km": 346.2680987636776,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    },
+    {
+     "nct_id": "NCT07683754",
+     "score": 0.027031963470319637,
+     "keyword_rank": null,
+     "vector_rank": 13,
+     "distance_rank": 15,
+     "nearest_km": 346.2680987636776,
+     "content_hash": "3aba74f5f08d5880ed58695132acaf1425febc0bd89eecaa9881242c8b14f170"
+    }
+   ],
+   "seconds": 6.88
+  },
+  {
+   "case": "X08",
+   "category": "trap",
+   "fields": {
+    "age": 53.0,
+    "sex": "female",
+    "city": "Philadelphia",
+    "region": "Pennsylvania",
+    "country": "USA",
+    "condition": "breast cancer",
+    "stage": "metastatic",
+    "missing": [],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 2369,
+   "notes": [],
+   "query": "breast cancer metastatic",
+   "hits": [
+    {
+     "nct_id": "NCT06678269",
+     "score": 0.04158632563350034,
+     "keyword_rank": 27,
+     "vector_rank": 1,
+     "distance_rank": 13,
+     "nearest_km": 98.67930286622354,
+     "content_hash": "b83f5ced2f8d1c92a33bd9c1650ab6d4992572caff3fc0a5cc2b20fe8c259647"
+    },
+    {
+     "nct_id": "NCT07318805",
+     "score": 0.03873489694385217,
+     "keyword_rank": 24,
+     "vector_rank": 7,
+     "distance_rank": 24,
+     "nearest_km": 129.63523988229937,
+     "content_hash": "02eece7112584261bc78f702e9f5a7f4b945cda712563d2225e08fd0d76c7df6"
+    },
+    {
+     "nct_id": "NCT04150042",
+     "score": 0.03532420194987829,
+     "keyword_rank": 18,
+     "vector_rank": 47,
+     "distance_rank": 16,
+     "nearest_km": 129.63523988229937,
+     "content_hash": "bc561bb1cde31a3401669c854e2f2a5eacc9cf1a74d7761a0eee972792182422"
+    },
+    {
+     "nct_id": "NCT06439693",
+     "score": 0.03322206664056434,
+     "keyword_rank": 43,
+     "vector_rank": 17,
+     "distance_rank": 35,
+     "nearest_km": 435.37005730049077,
+     "content_hash": "42844a94edb8a5babab1dfa2289f631a40ada4078752f2112a23f29a13bdfb1a"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 0.0304147465437788,
+     "keyword_rank": 10,
+     "vector_rank": null,
+     "distance_rank": 2,
+     "nearest_km": 9.631957505894183e-12,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    },
+    {
+     "nct_id": "NCT03452774",
+     "score": 0.029726775956284153,
+     "keyword_rank": 15,
+     "vector_rank": null,
+     "distance_rank": 1,
+     "nearest_km": 9.631957505894183e-12,
+     "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 0.02964426877470356,
+     "keyword_rank": 6,
+     "vector_rank": null,
+     "distance_rank": 9,
+     "nearest_km": 24.251115110315382,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT07053085",
+     "score": 0.02946236559139785,
+     "keyword_rank": null,
+     "vector_rank": 2,
+     "distance_rank": 15,
+     "nearest_km": 98.67930286622354,
+     "content_hash": "dc58285fd16039caa26e1c335881ba19c5acca3f5153114ba23b273f1e02de2d"
+    },
+    {
+     "nct_id": "NCT06590857",
+     "score": 0.029138513513513514,
+     "keyword_rank": 14,
+     "vector_rank": null,
+     "distance_rank": 4,
+     "nearest_km": 9.631957505894183e-12,
+     "content_hash": "a539cf76b074f370c5422a6f0e4630958fce504a9f76140ac2593d76a9b86073"
+    },
+    {
+     "nct_id": "NCT06586957",
+     "score": 0.027236652236652236,
+     "keyword_rank": 28,
+     "vector_rank": null,
+     "distance_rank": 3,
+     "nearest_km": 9.631957505894183e-12,
+     "content_hash": "b0a9686de30bd4056b493e4d476e18e28fdf3913607b5c0406830f62d8023ff6"
+    }
+   ],
+   "seconds": 5.06
+  },
+  {
+   "case": "B01",
+   "category": "borderline",
+   "fields": {
+    "age": 17.0,
+    "sex": "female",
+    "city": "Chicago",
+    "region": "Illinois",
+    "country": "USA",
+    "condition": "phyllodes tumour of the breast",
+    "stage": null,
+    "missing": [],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 111,
+   "notes": [],
+   "query": "phyllodes tumour of the breast",
+   "hits": [
+    {
+     "nct_id": "NCT04585750",
+     "score": 0.04465591060985798,
+     "keyword_rank": 4,
+     "vector_rank": 16,
+     "distance_rank": 3,
+     "nearest_km": 197.80510539280303,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    },
+    {
+     "nct_id": "NCT03150576",
+     "score": 0.04024583523276165,
+     "keyword_rank": 11,
+     "vector_rank": 7,
+     "distance_rank": 29,
+     "nearest_km": 5900.260030317393,
+     "content_hash": "caf92a28c988a08ed6f905463db54b394f177c5ccbf1b6f616a5b66002d664c2"
+    },
+    {
+     "nct_id": "NCT07447414",
+     "score": 0.03995903737839222,
+     "keyword_rank": 15,
+     "vector_rank": 3,
+     "distance_rank": 33,
+     "nearest_km": 6306.39921841901,
+     "content_hash": "2a119c1b8c5dc9423426cff43db728a7c6edf6ae42ef8ede3f8837eca23adff7"
+    },
+    {
+     "nct_id": "NCT00898131",
+     "score": 0.0395341595838925,
+     "keyword_rank": 29,
+     "vector_rank": 24,
+     "distance_rank": 1,
+     "nearest_km": 2.004399416793557e-11,
+     "content_hash": "c3a1d17517f1003d7b3304a4b2346a68c1d531b09899e6329dbaac979fd28fa9"
+    },
+    {
+     "nct_id": "NCT06286267",
+     "score": 0.03867508255164957,
+     "keyword_rank": 8,
+     "vector_rank": 1,
+     "distance_rank": 72,
+     "nearest_km": 12477.64288377759,
+     "content_hash": "dd62c7e7211262a82c6533bffb401265026f2eb971a53f73d9c837575ef6ef02"
+    },
+    {
+     "nct_id": "NCT04428528",
+     "score": 0.0378455358628394,
+     "keyword_rank": 16,
+     "vector_rank": 31,
+     "distance_rank": 13,
+     "nearest_km": 703.7401696510664,
+     "content_hash": "a91b5a889b670c0ef4b91f909d1dd4dbfe9cac67a22e6e54cb643b7d91a0a44e"
+    },
+    {
+     "nct_id": "NCT07059104",
+     "score": 0.036989795918367346,
+     "keyword_rank": 10,
+     "vector_rank": 20,
+     "distance_rank": 38,
+     "nearest_km": 6690.021224897358,
+     "content_hash": "bdaaa82301b839571759230e0bd51d425eafa1d1c6e957de27384d8c2874b0da"
+    },
+    {
+     "nct_id": "NCT00437879",
+     "score": 0.03681177976952625,
+     "keyword_rank": 28,
+     "vector_rank": 28,
+     "distance_rank": 11,
+     "nearest_km": 703.7401696510664,
+     "content_hash": "14b53a5131d9ee1b041b1ceeb9aa23035033fc3ce7c9433596c4e05dd8cc61ad"
+    },
+    {
+     "nct_id": "NCT05603078",
+     "score": 0.03596837944664032,
+     "keyword_rank": 17,
+     "vector_rank": 10,
+     "distance_rank": 55,
+     "nearest_km": 10605.83741857375,
+     "content_hash": "729ca5648f78c4a94213c2d83aa45d435cd9dc91d9fc48112f07fd56d8125b71"
+    },
+    {
+     "nct_id": "NCT05601440",
+     "score": 0.03511350192250813,
+     "keyword_rank": 36,
+     "vector_rank": 38,
+     "distance_rank": 9,
+     "nearest_km": 657.3957566792338,
+     "content_hash": "fd7ea73827cab82452472f029c692f25d76c62d52480af49228a301ee9fb705a"
+    }
+   ],
+   "seconds": 2.05
+  },
+  {
+   "case": "B02",
+   "category": "borderline",
+   "fields": {
+    "age": 76.0,
+    "sex": "female",
+    "city": "Boston",
+    "region": "Massachusetts",
+    "country": "USA",
+    "condition": "breast cancer",
+    "stage": "stage I",
+    "missing": [],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 1884,
+   "notes": [],
+   "query": "breast cancer stage I ER-positive",
+   "hits": [
+    {
+     "nct_id": "NCT07905001",
+     "score": 0.03144591649264546,
+     "keyword_rank": 47,
+     "vector_rank": 31,
+     "distance_rank": 30,
+     "nearest_km": 435.37005730050936,
+     "content_hash": "b14d6d3fcda06178bfcb92f1491561f495691241c9ace6f0dcddddf040a0bac1"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 0.030017921146953404,
+     "keyword_rank": 12,
+     "vector_rank": null,
+     "distance_rank": 2,
+     "nearest_km": 2.2373800926007964e-11,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    },
+    {
+     "nct_id": "NCT06923527",
+     "score": 0.028991596638655463,
+     "keyword_rank": null,
+     "vector_rank": 8,
+     "distance_rank": 10,
+     "nearest_km": 2.2373800926007964e-11,
+     "content_hash": "9b1e76069cadabca33acf2e438ddb0bc511837a52193eae6090ff57d6aa9ac86"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 0.02803921568627451,
+     "keyword_rank": 8,
+     "vector_rank": null,
+     "distance_rank": 15,
+     "nearest_km": 129.1843193691504,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT04553770",
+     "score": 0.028021349599695006,
+     "keyword_rank": 26,
+     "vector_rank": null,
+     "distance_rank": 1,
+     "nearest_km": 2.2373800926007964e-11,
+     "content_hash": "ad3bf591031ec60c4ad68858f028beb825b7a2b3c760e2af4f48546f5c2b5a29"
+    },
+    {
+     "nct_id": "NCT05563220",
+     "score": 0.02797067901234568,
+     "keyword_rank": null,
+     "vector_rank": 21,
+     "distance_rank": 4,
+     "nearest_km": 2.2373800926007964e-11,
+     "content_hash": "7f2230d2800e4793e18c3471f716275d6aa95fcf4fc928d45add783395dc645b"
+    },
+    {
+     "nct_id": "NCT04824014",
+     "score": 0.02728937728937729,
+     "keyword_rank": null,
+     "vector_rank": 5,
+     "distance_rank": 24,
+     "nearest_km": 344.8352352172941,
+     "content_hash": "18509c518c70cc065df038c61903edf796df8dd50b574cb13475c98265044864"
+    },
+    {
+     "nct_id": "NCT04893109",
+     "score": 0.027236652236652236,
+     "keyword_rank": null,
+     "vector_rank": 28,
+     "distance_rank": 3,
+     "nearest_km": 2.2373800926007964e-11,
+     "content_hash": "d9ae8caeefc0cccc0f34dd838a40929bea0402deb27f0b9bb375bc0cfc009efc"
+    },
+    {
+     "nct_id": "NCT07262138",
+     "score": 0.026625704045058884,
+     "keyword_rank": null,
+     "vector_rank": 3,
+     "distance_rank": 33,
+     "nearest_km": 774.8309332668521,
+     "content_hash": "494888876cb42882d0ac7353e3b685c99aa5c6a0483eda4064f880c7340fb071"
+    },
+    {
+     "nct_id": "NCT06590857",
+     "score": 0.026540946394272742,
+     "keyword_rank": 23,
+     "vector_rank": null,
+     "distance_rank": 9,
+     "nearest_km": 2.2373800926007964e-11,
+     "content_hash": "a539cf76b074f370c5422a6f0e4630958fce504a9f76140ac2593d76a9b86073"
+    }
+   ],
+   "seconds": 4.91
+  },
+  {
+   "case": "B03",
+   "category": "borderline",
+   "fields": {
+    "age": 67.0,
+    "sex": "male",
+    "city": "Houston",
+    "region": "Texas",
+    "country": "USA",
+    "condition": "breast cancer",
+    "stage": "stage II",
+    "missing": [],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 1244,
+   "notes": [],
+   "query": "breast cancer stage II ER-positive mastectomy",
+   "hits": [
+    {
+     "nct_id": "NCT07137416",
+     "score": 0.036568810756986384,
+     "keyword_rank": 16,
+     "vector_rank": 19,
+     "distance_rank": 33,
+     "nearest_km": 1093.6351457719177,
+     "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f"
+    },
+    {
+     "nct_id": "NCT06678269",
+     "score": 0.031103953517746624,
+     "keyword_rank": 27,
+     "vector_rank": 31,
+     "distance_rank": 56,
+     "nearest_km": 2239.152336877982,
+     "content_hash": "b83f5ced2f8d1c92a33bd9c1650ab6d4992572caff3fc0a5cc2b20fe8c259647"
+    },
+    {
+     "nct_id": "NCT05092373",
+     "score": 0.031099324975891997,
+     "keyword_rank": 1,
+     "vector_rank": null,
+     "distance_rank": 8,
+     "nearest_km": 5.6474681962488485e-11,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT07191717",
+     "score": 0.030737926086763297,
+     "keyword_rank": 39,
+     "vector_rank": 26,
+     "distance_rank": 51,
+     "nearest_km": 2206.7595530866543,
+     "content_hash": "cc835f343a23126be7a90d434e5f88ba5b9f21ac57aa410367b266184a55e9f1"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 0.0304147465437788,
+     "keyword_rank": 2,
+     "vector_rank": null,
+     "distance_rank": 10,
+     "nearest_km": 5.6474681962488485e-11,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT04606446",
+     "score": 0.03036576949620428,
+     "keyword_rank": null,
+     "vector_rank": 9,
+     "distance_rank": 3,
+     "nearest_km": 5.6474681962488485e-11,
+     "content_hash": "47ef9b58bf115414eb2d06e7931ae42e2657e84bc885dc0a160fc768b2f9d649"
+    },
+    {
+     "nct_id": "NCT04771520",
+     "score": 0.030330882352941176,
+     "keyword_rank": 8,
+     "vector_rank": null,
+     "distance_rank": 4,
+     "nearest_km": 5.6474681962488485e-11,
+     "content_hash": "1e0ca31247f0bf7aed6033d3fc0952ba4841613252feb0236ac77796d0b93c27"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 0.03021353930031804,
+     "keyword_rank": 11,
+     "vector_rank": null,
+     "distance_rank": 2,
+     "nearest_km": 5.6474681962488485e-11,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    },
+    {
+     "nct_id": "NCT03452774",
+     "score": 0.03009207275993712,
+     "keyword_rank": 13,
+     "vector_rank": null,
+     "distance_rank": 1,
+     "nearest_km": 5.6474681962488485e-11,
+     "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437"
+    },
+    {
+     "nct_id": "NCT04893109",
+     "score": 0.03007688828584351,
+     "keyword_rank": null,
+     "vector_rank": 7,
+     "distance_rank": 6,
+     "nearest_km": 5.6474681962488485e-11,
+     "content_hash": "d9ae8caeefc0cccc0f34dd838a40929bea0402deb27f0b9bb375bc0cfc009efc"
+    }
+   ],
+   "seconds": 4.44
+  },
+  {
+   "case": "B04",
+   "category": "borderline",
+   "fields": {
+    "age": 41.0,
+    "sex": "female",
+    "city": "Toronto",
+    "region": null,
+    "country": "Canada",
+    "condition": "breast cancer",
+    "stage": "stage III",
+    "missing": [],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 2344,
+   "notes": [],
+   "query": "breast cancer stage III HER2-positive",
+   "hits": [
+    {
+     "nct_id": "NCT07137416",
+     "score": 0.04057943649220147,
+     "keyword_rank": 19,
+     "vector_rank": 3,
+     "distance_rank": 23,
+     "nearest_km": 550.398587330326,
+     "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f"
+    },
+    {
+     "nct_id": "NCT05464810",
+     "score": 0.0323213156230234,
+     "keyword_rank": 42,
+     "vector_rank": 25,
+     "distance_rank": 33,
+     "nearest_km": 1183.2303307624593,
+     "content_hash": "f58f60d4ea2fa3008f71855aa9c38c6aa3fd2238a3fb80c8057cd212ce4f56a2"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 0.0304147465437788,
+     "keyword_rank": 2,
+     "vector_rank": null,
+     "distance_rank": 10,
+     "nearest_km": 293.2660154761021,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT05898789",
+     "score": 0.03009207275993712,
+     "keyword_rank": 13,
+     "vector_rank": null,
+     "distance_rank": 1,
+     "nearest_km": 9.128970690605886e-12,
+     "content_hash": "05db2790086d769bb65aaf5850152ebacc57cece462cb83b3a14f236e4841225"
+    },
+    {
+     "nct_id": "NCT06058377",
+     "score": 0.028404512489927477,
+     "keyword_rank": null,
+     "vector_rank": 13,
+     "distance_rank": 8,
+     "nearest_km": 178.8390443536534,
+     "content_hash": "c1d0736627c256a80ede907ca88246bc88f4601843227e2f7b139554dc3d78fd"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 0.028309409888357256,
+     "keyword_rank": 6,
+     "vector_rank": null,
+     "distance_rank": 16,
+     "nearest_km": 508.13496068727125,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 0.02819138376017471,
+     "keyword_rank": 9,
+     "vector_rank": null,
+     "distance_rank": 13,
+     "nearest_km": 335.7739190573679,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT06590857",
+     "score": 0.027623285131627734,
+     "keyword_rank": 27,
+     "vector_rank": null,
+     "distance_rank": 2,
+     "nearest_km": 9.128970690605886e-12,
+     "content_hash": "a539cf76b074f370c5422a6f0e4630958fce504a9f76140ac2593d76a9b86073"
+    },
+    {
+     "nct_id": "NCT03452774",
+     "score": 0.027579737335834898,
+     "keyword_rank": 22,
+     "vector_rank": null,
+     "distance_rank": 5,
+     "nearest_km": 94.58658369628806,
+     "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 0.027417840375586856,
+     "keyword_rank": 15,
+     "vector_rank": null,
+     "distance_rank": 11,
+     "nearest_km": 305.2276024682475,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    }
+   ],
+   "seconds": 6.12
+  },
+  {
+   "case": "B05",
+   "category": "borderline",
+   "fields": {
+    "age": 52.0,
+    "sex": "male",
+    "city": "San Francisco",
+    "region": "California",
+    "country": "USA",
+    "condition": "breast cancer",
+    "stage": "stage I",
+    "missing": [],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": false,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 1248,
+   "notes": [],
+   "query": "breast cancer stage I ER-positive",
+   "hits": [
+    {
+     "nct_id": "NCT04852887",
+     "score": 0.03149801587301587,
+     "keyword_rank": null,
+     "vector_rank": 4,
+     "distance_rank": 3,
+     "nearest_km": 1.1676869005845718e-11,
+     "content_hash": "9cc5929006b0853cf846e98e0082758cae1708865ec455d02b4b6ccb3f70be63"
+    },
+    {
+     "nct_id": "NCT07905001",
+     "score": 0.03130514106123862,
+     "keyword_rank": 39,
+     "vector_rank": 22,
+     "distance_rank": 51,
+     "nearest_km": 3316.567981545997,
+     "content_hash": "b14d6d3fcda06178bfcb92f1491561f495691241c9ace6f0dcddddf040a0bac1"
+    },
+    {
+     "nct_id": "NCT03452774",
+     "score": 0.029827662395050816,
+     "keyword_rank": 13,
+     "vector_rank": null,
+     "distance_rank": 2,
+     "nearest_km": 1.1676869005845718e-11,
+     "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 0.029827662395050816,
+     "keyword_rank": 2,
+     "vector_rank": null,
+     "distance_rank": 13,
+     "nearest_km": 34.383891875592695,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT05563220",
+     "score": 0.02871794871794872,
+     "keyword_rank": null,
+     "vector_rank": 15,
+     "distance_rank": 5,
+     "nearest_km": 1.1676869005845718e-11,
+     "content_hash": "7f2230d2800e4793e18c3471f716275d6aa95fcf4fc928d45add783395dc645b"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 0.028205128205128206,
+     "keyword_rank": 5,
+     "vector_rank": null,
+     "distance_rank": 18,
+     "nearest_km": 120.75720578331357,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT04589468",
+     "score": 0.02817460317460317,
+     "keyword_rank": 10,
+     "vector_rank": null,
+     "distance_rank": 12,
+     "nearest_km": 32.898049266130485,
+     "content_hash": "a176c9d4b696b94e5bcf1d2e10ff95f54fa1fbbc94d1d30d147e889bbb03a4dc"
+    },
+    {
+     "nct_id": "NCT04893109",
+     "score": 0.028125,
+     "keyword_rank": null,
+     "vector_rank": 20,
+     "distance_rank": 4,
+     "nearest_km": 1.1676869005845718e-11,
+     "content_hash": "d9ae8caeefc0cccc0f34dd838a40929bea0402deb27f0b9bb375bc0cfc009efc"
+    },
+    {
+     "nct_id": "NCT01042379",
+     "score": 0.027146130794993832,
+     "keyword_rank": 33,
+     "vector_rank": null,
+     "distance_rank": 1,
+     "nearest_km": 1.1676869005845718e-11,
+     "content_hash": "006f2d431d696c49015896a210696c3db51457e9110df197f7f18511a291ab75"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 0.026838432635534086,
+     "keyword_rank": 9,
+     "vector_rank": null,
+     "distance_rank": 21,
+     "nearest_km": 559.1229009538162,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    }
+   ],
+   "seconds": 4.14
+  },
+  {
+   "case": "B06",
+   "category": "borderline",
+   "fields": {
+    "age": 45.0,
+    "sex": "female",
+    "city": "Chicago",
+    "region": "Illinois",
+    "country": "USA",
+    "condition": "BRCA2 mutation",
+    "stage": null,
+    "missing": [],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 2363,
+   "notes": [],
+   "query": "BRCA2 mutation BRCA2 mutation",
+   "hits": [
+    {
+     "nct_id": "NCT06488378",
+     "score": 0.04165748754261736,
+     "keyword_rank": 2,
+     "vector_rank": 15,
+     "distance_rank": 22,
+     "nearest_km": 460.60424141689276,
+     "content_hash": "ea84234f39f417bb7c2de1d63b64c55c4b4db8f14267e3aafa961e18989f8e6a"
+    },
+    {
+     "nct_id": "NCT04150042",
+     "score": 0.0409691802252816,
+     "keyword_rank": 4,
+     "vector_rank": 8,
+     "distance_rank": 34,
+     "nearest_km": 1145.8371888121578,
+     "content_hash": "bc561bb1cde31a3401669c854e2f2a5eacc9cf1a74d7761a0eee972792182422"
+    },
+    {
+     "nct_id": "NCT06817694",
+     "score": 0.039709507042253525,
+     "keyword_rank": 11,
+     "vector_rank": 4,
+     "distance_rank": 40,
+     "nearest_km": 1415.4642090704608,
+     "content_hash": "4227d3cc620d8c7bef3a4ebf9dc16d947df68b020886db480e2d0913bf871e6e"
+    },
+    {
+     "nct_id": "NCT05485766",
+     "score": 0.03900956924212738,
+     "keyword_rank": 3,
+     "vector_rank": 5,
+     "distance_rank": 69,
+     "nearest_km": 10139.622719947678,
+     "content_hash": "48e6c5ae1fe9a929af925b763fc86d15fb256547791b305555874668882ca808"
+    },
+    {
+     "nct_id": "NCT05417594",
+     "score": 0.03886455921339642,
+     "keyword_rank": 28,
+     "vector_rank": 26,
+     "distance_rank": 3,
+     "nearest_km": 2.004399416793557e-11,
+     "content_hash": "7e4fbbcc44e47ddf4566edf1291f22896f174b32dfa6bbc455bbbd9257d3622e"
+    },
+    {
+     "nct_id": "NCT05835739",
+     "score": 0.037478418253380996,
+     "keyword_rank": 18,
+     "vector_rank": 1,
+     "distance_rank": 61,
+     "nearest_km": 7434.244437366687,
+     "content_hash": "d6860535800d45f84db3a4de6a52a133b09c5a8f37e44b3e0b9e63fb9eeccfda"
+    },
+    {
+     "nct_id": "NCT06792721",
+     "score": 0.03742098609355246,
+     "keyword_rank": 10,
+     "vector_rank": 10,
+     "distance_rank": 53,
+     "nearest_km": 6464.027058736311,
+     "content_hash": "9ec18c0a736c46916c0eb6dd56f0d9ac308c7a0f7e0f16534ddea8cf7cf33bec"
+    },
+    {
+     "nct_id": "NCT05983432",
+     "score": 0.03655321513771416,
+     "keyword_rank": 27,
+     "vector_rank": 46,
+     "distance_rank": 4,
+     "nearest_km": 2.004399416793557e-11,
+     "content_hash": "e0b5b511434fd995031f2ec8a7e4fe656d35c0bd5b4c3cdf8a0bf9e1f5dd9d83"
+    },
+    {
+     "nct_id": "NCT02000089",
+     "score": 0.03622133641935622,
+     "keyword_rank": 15,
+     "vector_rank": 41,
+     "distance_rank": 17,
+     "nearest_km": 326.1584976771572,
+     "content_hash": "cc40865a24c8453cecbfcef37cf5263612fd5a784005da5f2aab2cbe4336233f"
+    },
+    {
+     "nct_id": "NCT05216432",
+     "score": 0.03594849850610219,
+     "keyword_rank": 44,
+     "vector_rank": 38,
+     "distance_rank": 2,
+     "nearest_km": 2.004399416793557e-11,
+     "content_hash": "697b670285318338ae70f5bae8bda927ea4f5d4917c56dee14c327dae3a220a7"
+    }
+   ],
+   "seconds": 2.59
+  },
+  {
+   "case": "B07",
+   "category": "borderline",
+   "fields": {
+    "age": 58.0,
+    "sex": "female",
+    "city": "Chicago",
+    "region": "Illinois",
+    "country": "USA",
+    "condition": "breast cancer",
+    "stage": "stage 3",
+    "missing": [],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 2363,
+   "notes": [],
+   "query": "breast cancer stage 3 chemo",
+   "hits": [
+    {
+     "nct_id": "NCT07137416",
+     "score": 0.039741088111038506,
+     "keyword_rank": 23,
+     "vector_rank": 8,
+     "distance_rank": 17,
+     "nearest_km": 418.5052119424044,
+     "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f"
+    },
+    {
+     "nct_id": "NCT06727773",
+     "score": 0.03531982036654934,
+     "keyword_rank": 47,
+     "vector_rank": 3,
+     "distance_rank": 39,
+     "nearest_km": 993.6388801410137,
+     "content_hash": "951fc4e70f5f24b81bec22ecfcfcaf38a96197a62c5956574ae9e497a8462543"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 0.03468475968475969,
+     "keyword_rank": 5,
+     "vector_rank": 28,
+     "distance_rank": 66,
+     "nearest_km": 2877.8024368176075,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT07188246",
+     "score": 0.03361344537815126,
+     "keyword_rank": 42,
+     "vector_rank": 24,
+     "distance_rank": 24,
+     "nearest_km": 541.4901241010373,
+     "content_hash": "a921e56cf7bf05d57f2488cc1dd562e9702a3fa88079b842f8efba6a6dc74a99"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 0.03200204813108039,
+     "keyword_rank": 2,
+     "vector_rank": null,
+     "distance_rank": 3,
+     "nearest_km": 2.004399416793557e-11,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 0.028985507246376812,
+     "keyword_rank": 9,
+     "vector_rank": null,
+     "distance_rank": 9,
+     "nearest_km": 56.41897943246604,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT03452774",
+     "score": 0.02878726010616578,
+     "keyword_rank": 19,
+     "vector_rank": null,
+     "distance_rank": 2,
+     "nearest_km": 2.004399416793557e-11,
+     "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 0.027972027972027972,
+     "keyword_rank": 6,
+     "vector_rank": null,
+     "distance_rank": 18,
+     "nearest_km": 443.6531469793217,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT05868226",
+     "score": 0.02797067901234568,
+     "keyword_rank": 21,
+     "vector_rank": null,
+     "distance_rank": 4,
+     "nearest_km": 2.004399416793557e-11,
+     "content_hash": "23ae9de2e7d5d77e83ee906c36a5966b133b483a9a863796cf79275ed42225f0"
+    },
+    {
+     "nct_id": "NCT07174336",
+     "score": 0.027692895339954164,
+     "keyword_rank": null,
+     "vector_rank": 17,
+     "distance_rank": 8,
+     "nearest_km": 2.004399416793557e-11,
+     "content_hash": "a49b8dfce63b187f3cc6f9c6f35ff5d1df6c526c11286f71d0c0d855970b7523"
+    }
+   ],
+   "seconds": 5.94
+  },
+  {
+   "case": "M01",
+   "category": "missing",
+   "fields": {
+    "age": null,
+    "sex": null,
+    "city": "Chicago",
+    "region": null,
+    "country": null,
+    "condition": "breast cancer",
+    "stage": null,
+    "missing": [
+     "age",
+     "sex"
+    ],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 2453,
+   "notes": [],
+   "query": "breast cancer",
+   "hits": [
+    {
+     "nct_id": "NCT05334069",
+     "score": 0.031009615384615385,
+     "keyword_rank": 5,
+     "vector_rank": null,
+     "distance_rank": 4,
+     "nearest_km": 2.004399416793557e-11,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT03452774",
+     "score": 0.029957522915269395,
+     "keyword_rank": 11,
+     "vector_rank": null,
+     "distance_rank": 3,
+     "nearest_km": 2.004399416793557e-11,
+     "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437"
+    },
+    {
+     "nct_id": "NCT02012699",
+     "score": 0.02964426877470356,
+     "keyword_rank": 9,
+     "vector_rank": null,
+     "distance_rank": 6,
+     "nearest_km": 56.41897943246604,
+     "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b"
+    },
+    {
+     "nct_id": "NCT04589468",
+     "score": 0.029550694693975324,
+     "keyword_rank": 32,
+     "vector_rank": 36,
+     "distance_rank": 61,
+     "nearest_km": 2980.4251501925023,
+     "content_hash": "a176c9d4b696b94e5bcf1d2e10ff95f54fa1fbbc94d1d30d147e889bbb03a4dc"
+    },
+    {
+     "nct_id": "NCT05868226",
+     "score": 0.029273504273504274,
+     "keyword_rank": 12,
+     "vector_rank": null,
+     "distance_rank": 5,
+     "nearest_km": 2.004399416793557e-11,
+     "content_hash": "23ae9de2e7d5d77e83ee906c36a5966b133b483a9a863796cf79275ed42225f0"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 0.029211087420042643,
+     "keyword_rank": 10,
+     "vector_rank": null,
+     "distance_rank": 7,
+     "nearest_km": 197.80510539280303,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    },
+    {
+     "nct_id": "NCT05417308",
+     "score": 0.028665028665028666,
+     "keyword_rank": 6,
+     "vector_rank": null,
+     "distance_rank": 14,
+     "nearest_km": 443.6531469793217,
+     "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c"
+    },
+    {
+     "nct_id": "NCT00898131",
+     "score": 0.028298204527712725,
+     "keyword_rank": null,
+     "vector_rank": 24,
+     "distance_rank": 1,
+     "nearest_km": 2.004399416793557e-11,
+     "content_hash": "c3a1d17517f1003d7b3304a4b2346a68c1d531b09899e6329dbaac979fd28fa9"
+    },
+    {
+     "nct_id": "NCT07341503",
+     "score": 0.02813852813852814,
+     "keyword_rank": null,
+     "vector_rank": 6,
+     "distance_rank": 17,
+     "nearest_km": 443.6531469793217,
+     "content_hash": "ce59145bd4e4322e1354540bc7022021a456a9ea43abe87188003c9e51fb4e59"
+    },
+    {
+     "nct_id": "NCT06242470",
+     "score": 0.028006267136701922,
+     "keyword_rank": 14,
+     "vector_rank": null,
+     "distance_rank": 9,
+     "nearest_km": 204.4537586488562,
+     "content_hash": "330d541ac09863f0e972300cb614516cd00e83b438b450451890eb437f8d1491"
+    }
+   ],
+   "seconds": 4.53
+  },
+  {
+   "case": "M02",
+   "category": "missing",
+   "fields": {
+    "age": null,
+    "sex": null,
+    "city": null,
+    "region": null,
+    "country": null,
+    "condition": "breast cancer",
+    "stage": null,
+    "missing": [
+     "age",
+     "sex"
+    ],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": false,
+    "city": true,
+    "missing": false
+   },
+   "n_after_filters": 2453,
+   "notes": [],
+   "query": "breast cancer",
+   "hits": [
+    {
+     "nct_id": "NCT04589468",
+     "score": 0.02128623188405797,
+     "keyword_rank": 32,
+     "vector_rank": 36,
+     "distance_rank": null,
+     "nearest_km": null,
+     "content_hash": "a176c9d4b696b94e5bcf1d2e10ff95f54fa1fbbc94d1d30d147e889bbb03a4dc"
+    },
+    {
+     "nct_id": "NCT04480203",
+     "score": 0.01639344262295082,
+     "keyword_rank": null,
+     "vector_rank": 1,
+     "distance_rank": null,
+     "nearest_km": null,
+     "content_hash": "281769643ed6c438f95cf7bce95df3bade9fe275c11c54c013d2f90ede5ad059"
+    },
+    {
+     "nct_id": "NCT05092373",
+     "score": 0.01639344262295082,
+     "keyword_rank": 1,
+     "vector_rank": null,
+     "distance_rank": null,
+     "nearest_km": null,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT06658912",
+     "score": 0.016129032258064516,
+     "keyword_rank": null,
+     "vector_rank": 2,
+     "distance_rank": null,
+     "nearest_km": null,
+     "content_hash": "70f42621203edd6d7d0537b45e3bcce96d9c20d40313235b4de2c9061a40dd09"
+    },
+    {
+     "nct_id": "NCT06805812",
+     "score": 0.016129032258064516,
+     "keyword_rank": 2,
+     "vector_rank": null,
+     "distance_rank": null,
+     "nearest_km": null,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 0.015873015873015872,
+     "keyword_rank": 3,
+     "vector_rank": null,
+     "distance_rank": null,
+     "nearest_km": null,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT07757763",
+     "score": 0.015873015873015872,
+     "keyword_rank": null,
+     "vector_rank": 3,
+     "distance_rank": null,
+     "nearest_km": null,
+     "content_hash": "777f5566a2fc528003b385d8281ea139e68ea4b1270b25b4200eff5fdf185e42"
+    },
+    {
+     "nct_id": "NCT04616300",
+     "score": 0.015625,
+     "keyword_rank": null,
+     "vector_rank": 4,
+     "distance_rank": null,
+     "nearest_km": null,
+     "content_hash": "353b0560db1c5ed72cb66491a3bce98c7d4dfb09fb542d1b0eb735aeab388a0d"
+    },
+    {
+     "nct_id": "NCT06268665",
+     "score": 0.015625,
+     "keyword_rank": 4,
+     "vector_rank": null,
+     "distance_rank": null,
+     "nearest_km": null,
+     "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 0.015384615384615385,
+     "keyword_rank": 5,
+     "vector_rank": null,
+     "distance_rank": null,
+     "nearest_km": null,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    }
+   ],
+   "seconds": 4.02
+  },
+  {
+   "case": "M03",
+   "category": "missing",
+   "fields": {
+    "age": 62.0,
+    "sex": null,
+    "city": "Boston",
+    "region": null,
+    "country": null,
+    "condition": null,
+    "stage": null,
+    "missing": [
+     "sex",
+     "condition"
+    ],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 2365,
+   "notes": [],
+   "query": "HER2-positive",
+   "hits": [
+    {
+     "nct_id": "NCT03740256",
+     "score": 0.04360558627345064,
+     "keyword_rank": 13,
+     "vector_rank": 1,
+     "distance_rank": 14,
+     "nearest_km": 2580.4983692512205,
+     "content_hash": "1c95c3e777ef8a4cd5eedc39699dbcf2561c8e14e3c7458e8a1df97981555739"
+    },
+    {
+     "nct_id": "NCT07137416",
+     "score": 0.040539806668838926,
+     "keyword_rank": 2,
+     "vector_rank": 48,
+     "distance_rank": 6,
+     "nearest_km": 2.2373800926007964e-11,
+     "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f"
+    },
+    {
+     "nct_id": "NCT07726342",
+     "score": 0.04034780491459395,
+     "keyword_rank": 11,
+     "vector_rank": 4,
+     "distance_rank": 34,
+     "nearest_km": 10545.785066165616,
+     "content_hash": "4fb5a9984c711aaa609ca1ea9aa7904286637db9f6ea84f39d322d6f94656a1a"
+    },
+    {
+     "nct_id": "NCT05883852",
+     "score": 0.038087604216082406,
+     "keyword_rank": 3,
+     "vector_rank": 11,
+     "distance_rank": 63,
+     "nearest_km": 11733.745668938209,
+     "content_hash": "8e4cbe00950c620e1caa3f2856de2b0b7d4d2644d9147a1afa03cfecfec87db9"
+    },
+    {
+     "nct_id": "NCT04281641",
+     "score": 0.03654769065801862,
+     "keyword_rank": 4,
+     "vector_rank": 19,
+     "distance_rank": 61,
+     "nearest_km": 11733.745668938209,
+     "content_hash": "0b090c52760c510e20f925b24282570d676d553896b524b0a34a7349424ccd44"
+    },
+    {
+     "nct_id": "NCT06722599",
+     "score": 0.035498550887933245,
+     "keyword_rank": 34,
+     "vector_rank": 6,
+     "distance_rank": 43,
+     "nearest_km": 10836.720142462593,
+     "content_hash": "5a3e365d27bce83bc2ce853710c57f0713c0d82d2a7143e0a885ae915298f5eb"
+    },
+    {
+     "nct_id": "NCT07402473",
+     "score": 0.03382770598634925,
+     "keyword_rank": 46,
+     "vector_rank": 41,
+     "distance_rank": 9,
+     "nearest_km": 315.6481608784424,
+     "content_hash": "80be0352824939e151a450cb4267912f83f686dc07724b952645953798ce5422"
+    },
+    {
+     "nct_id": "NCT06708910",
+     "score": 0.03274594162417299,
+     "keyword_rank": 31,
+     "vector_rank": 43,
+     "distance_rank": 23,
+     "nearest_km": 5724.591239687314,
+     "content_hash": "71af4b20411ae225d613518770cf8d715a8b932f0750b1b6915fbbbfd9b5ce11"
+    },
+    {
+     "nct_id": "NCT05872295",
+     "score": 0.03252247488101534,
+     "keyword_rank": null,
+     "vector_rank": 2,
+     "distance_rank": 1,
+     "nearest_km": 2.2373800926007964e-11,
+     "content_hash": "80a74f86a006e44227e5c71dca3c1b544a0235697eb34033b2fd48464851ef3f"
+    },
+    {
+     "nct_id": "NCT06253871",
+     "score": 0.03252247488101534,
+     "keyword_rank": 1,
+     "vector_rank": null,
+     "distance_rank": 2,
+     "nearest_km": 2.2373800926007964e-11,
+     "content_hash": "f10e150d37b6471323d033710fd56a863167e1e94608f01c56431e8163778259"
+    }
+   ],
+   "seconds": 3.23
+  },
+  {
+   "case": "M04",
+   "category": "missing",
+   "fields": {
+    "age": null,
+    "sex": "female",
+    "city": "Houston",
+    "region": null,
+    "country": null,
+    "condition": "breast cancer",
+    "stage": null,
+    "missing": [
+     "age"
+    ],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 2446,
+   "notes": [],
+   "query": "breast cancer",
+   "hits": [
+    {
+     "nct_id": "NCT02918474",
+     "score": 0.03131881575727918,
+     "keyword_rank": 7,
+     "vector_rank": null,
+     "distance_rank": 1,
+     "nearest_km": 5.6474681962488485e-11,
+     "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c"
+    },
+    {
+     "nct_id": "NCT05092373",
+     "score": 0.031099324975891997,
+     "keyword_rank": 1,
+     "vector_rank": null,
+     "distance_rank": 8,
+     "nearest_km": 5.6474681962488485e-11,
+     "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78"
+    },
+    {
+     "nct_id": "NCT03452774",
+     "score": 0.029957522915269395,
+     "keyword_rank": 11,
+     "vector_rank": null,
+     "distance_rank": 3,
+     "nearest_km": 5.6474681962488485e-11,
+     "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 0.029877369007803793,
+     "keyword_rank": 5,
+     "vector_rank": null,
+     "distance_rank": 9,
+     "nearest_km": 5.6474681962488485e-11,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 0.02967032967032967,
+     "keyword_rank": 10,
+     "vector_rank": null,
+     "distance_rank": 5,
+     "nearest_km": 5.6474681962488485e-11,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    },
+    {
+     "nct_id": "NCT04589468",
+     "score": 0.029550694693975324,
+     "keyword_rank": 32,
+     "vector_rank": 36,
+     "distance_rank": 61,
+     "nearest_km": 2623.8671640271355,
+     "content_hash": "a176c9d4b696b94e5bcf1d2e10ff95f54fa1fbbc94d1d30d147e889bbb03a4dc"
+    },
+    {
+     "nct_id": "NCT04090567",
+     "score": 0.0293236301369863,
+     "keyword_rank": 13,
+     "vector_rank": null,
+     "distance_rank": 4,
+     "nearest_km": 5.6474681962488485e-11,
+     "content_hash": "29c948bd186bd6d557cc37c51af0eb3f3c1d3ce6d8609937f6086ef7b6fd72cd"
+    },
+    {
+     "nct_id": "NCT05020860",
+     "score": 0.028258706467661692,
+     "keyword_rank": 15,
+     "vector_rank": null,
+     "distance_rank": 7,
+     "nearest_km": 5.6474681962488485e-11,
+     "content_hash": "402a6a9d23bcaa711f5b4c5f390d37420631129a4917a4d2b7ce4eb84591c0b1"
+    },
+    {
+     "nct_id": "NCT06324240",
+     "score": 0.028068137824235385,
+     "keyword_rank": 3,
+     "vector_rank": null,
+     "distance_rank": 22,
+     "nearest_km": 1127.5584814336487,
+     "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963"
+    },
+    {
+     "nct_id": "NCT02945579",
+     "score": 0.027893738140417457,
+     "keyword_rank": 25,
+     "vector_rank": null,
+     "distance_rank": 2,
+     "nearest_km": 5.6474681962488485e-11,
+     "content_hash": "6def7c515d0d35c0b61f786cf7091403da7ff35f849ba2609647fcc8f610fb07"
+    }
+   ],
+   "seconds": 4.23
+  },
+  {
+   "case": "L01",
+   "category": "location",
+   "fields": {
+    "age": 50.0,
+    "sex": "female",
+    "city": "Seoul",
+    "region": null,
+    "country": "South Korea",
+    "condition": "breast cancer",
+    "stage": "metastatic",
+    "missing": [],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 2375,
+   "notes": [],
+   "query": "breast cancer metastatic HER2-positive trastuzumab",
+   "hits": [
+    {
+     "nct_id": "NCT07137416",
+     "score": 0.036631474041545986,
+     "keyword_rank": 10,
+     "vector_rank": 6,
+     "distance_rank": 79,
+     "nearest_km": 10727.76350878244,
+     "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f"
+    },
+    {
+     "nct_id": "NCT05530057",
+     "score": 0.03252247488101534,
+     "keyword_rank": null,
+     "vector_rank": 1,
+     "distance_rank": 2,
+     "nearest_km": 5.53061231664679e-12,
+     "content_hash": "23a77b916837c0fd9090e02bc96312cad1f8c476de752987c93af5ed3e7ec4af"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 0.03047794966520434,
+     "keyword_rank": 11,
+     "vector_rank": null,
+     "distance_rank": 1,
+     "nearest_km": 5.53061231664679e-12,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    },
+    {
+     "nct_id": "NCT07008976",
+     "score": 0.029571646010002173,
+     "keyword_rank": null,
+     "vector_rank": 3,
+     "distance_rank": 13,
+     "nearest_km": 492.72798103887135,
+     "content_hash": "8546b19a14e5f3d23baa7344b07287177c9246e96ba78885b460fd80833f4480"
+    },
+    {
+     "nct_id": "NCT06435429",
+     "score": 0.029083245521601686,
+     "keyword_rank": null,
+     "vector_rank": 13,
+     "distance_rank": 5,
+     "nearest_km": 5.53061231664679e-12,
+     "content_hash": "7b5007801a3ccc242fb05037f54607b79157fe0a229ea4e79f4713f2f98355ce"
+    },
+    {
+     "nct_id": "NCT05950945",
+     "score": 0.028629032258064516,
+     "keyword_rank": null,
+     "vector_rank": 2,
+     "distance_rank": 20,
+     "nearest_km": 868.0149710111099,
+     "content_hash": "fedbe19f0053c3ca9d35f4e94be6b860758a970edcc97c078fe7bac67b1ea395"
+    },
+    {
+     "nct_id": "NCT07413939",
+     "score": 0.02803921568627451,
+     "keyword_rank": null,
+     "vector_rank": 15,
+     "distance_rank": 8,
+     "nearest_km": 5.53061231664679e-12,
+     "content_hash": "d894db9d671525a5f995bc857703dbe2a02bb9cbda1f84f1c0c520749f40fd84"
+    },
+    {
+     "nct_id": "NCT05579366",
+     "score": 0.027108970929195647,
+     "keyword_rank": 29,
+     "vector_rank": null,
+     "distance_rank": 3,
+     "nearest_km": 5.53061231664679e-12,
+     "content_hash": "bd63528f5c7b19528cbcfbcc343f1dd98b8a126a22fda1c1b5335537ce7be48e"
+    },
+    {
+     "nct_id": "NCT06586957",
+     "score": 0.02628900949796472,
+     "keyword_rank": 28,
+     "vector_rank": null,
+     "distance_rank": 7,
+     "nearest_km": 5.53061231664679e-12,
+     "content_hash": "b0a9686de30bd4056b493e4d476e18e28fdf3913607b5c0406830f62d8023ff6"
+    },
+    {
+     "nct_id": "NCT07377643",
+     "score": 0.025914384123339348,
+     "keyword_rank": null,
+     "vector_rank": 7,
+     "distance_rank": 31,
+     "nearest_km": 953.3054920382222,
+     "content_hash": "66bd30f6808f3c9e3ffad5f1d928351c1a051f9b2d651a1485914e606a7cb7c2"
+    }
+   ],
+   "seconds": 6.59
+  },
+  {
+   "case": "L02",
+   "category": "location",
+   "fields": {
+    "age": 46.0,
+    "sex": "female",
+    "city": "Guangzhou",
+    "region": null,
+    "country": "China",
+    "condition": "breast cancer",
+    "stage": "stage II",
+    "missing": [],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 2356,
+   "notes": [],
+   "query": "breast cancer stage II triple-negative",
+   "hits": [
+    {
+     "nct_id": "NCT02945579",
+     "score": 0.03394620388575638,
+     "keyword_rank": 16,
+     "vector_rank": 19,
+     "distance_rank": 63,
+     "nearest_km": 12102.860610388656,
+     "content_hash": "6def7c515d0d35c0b61f786cf7091403da7ff35f849ba2609647fcc8f610fb07"
+    },
+    {
+     "nct_id": "NCT05812807",
+     "score": 0.033619320772962785,
+     "keyword_rank": 43,
+     "vector_rank": 16,
+     "distance_rank": 33,
+     "nearest_km": 8124.443168107577,
+     "content_hash": "de079e3a63eec63bf708c59057db228d7a96b1902fd1c662f2410bf35ddb82f9"
+    },
+    {
+     "nct_id": "NCT07188246",
+     "score": 0.032751937984496125,
+     "keyword_rank": 44,
+     "vector_rank": 5,
+     "distance_rank": 69,
+     "nearest_km": 12516.85344552307,
+     "content_hash": "a921e56cf7bf05d57f2488cc1dd562e9702a3fa88079b842f8efba6a6dc74a99"
+    },
+    {
+     "nct_id": "NCT05929768",
+     "score": 0.032611264378445304,
+     "keyword_rank": 32,
+     "vector_rank": 33,
+     "distance_rank": 31,
+     "nearest_km": 8106.710347417764,
+     "content_hash": "1793c2cac42d07a2a871fca20b86b84fc4a048c68eb958395133c1fb29ab0897"
+    },
+    {
+     "nct_id": "NCT07137416",
+     "score": 0.030910447577114246,
+     "keyword_rank": 21,
+     "vector_rank": 31,
+     "distance_rank": 72,
+     "nearest_km": 12721.136949831158,
+     "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f"
+    },
+    {
+     "nct_id": "NCT04722978",
+     "score": 0.03028233151183971,
+     "keyword_rank": null,
+     "vector_rank": 12,
+     "distance_rank": 1,
+     "nearest_km": 8.690962211873526e-12,
+     "content_hash": "5638c7aeed889f74d7bf5377b93a6f675a7afc12d699fbe4bca6cfce8e9a3131"
+    },
+    {
+     "nct_id": "NCT06387628",
+     "score": 0.0293236301369863,
+     "keyword_rank": null,
+     "vector_rank": 4,
+     "distance_rank": 13,
+     "nearest_km": 1212.2096555128005,
+     "content_hash": "27fab7485a26183f068e054c92dce78e767e5f0788f81c5a9a4a1fc753512aef"
+    },
+    {
+     "nct_id": "NCT06878625",
+     "score": 0.028693528693528692,
+     "keyword_rank": null,
+     "vector_rank": 3,
+     "distance_rank": 18,
+     "nearest_km": 1820.2038532604056,
+     "content_hash": "43f70a6e650c707d67e7c97bd770df3396539a0a85a6f176bbb85ce75f2699e7"
+    },
+    {
+     "nct_id": "NCT06692725",
+     "score": 0.028588564574170333,
+     "keyword_rank": null,
+     "vector_rank": 1,
+     "distance_rank": 22,
+     "nearest_km": 1890.3805539784544,
+     "content_hash": "d978be0f3fa1c73b18c15a7b1fa506a0c372669185dbb83eb5c7d140833a157b"
+    },
+    {
+     "nct_id": "NCT05981001",
+     "score": 0.028373015873015873,
+     "keyword_rank": null,
+     "vector_rank": 20,
+     "distance_rank": 3,
+     "nearest_km": 8.690962211873526e-12,
+     "content_hash": "25911fac8fcf15ff25c345390124da496fb6b1ce60092927ac6ced96b3fac164"
+    }
+   ],
+   "seconds": 6.11
+  },
+  {
+   "case": "L03",
+   "category": "location",
+   "fields": {
+    "age": 60.0,
+    "sex": "female",
+    "city": "London",
+    "region": null,
+    "country": "UK",
+    "condition": "breast cancer",
+    "stage": "metastatic",
+    "missing": [],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 2373,
+   "notes": [],
+   "query": "breast cancer metastatic ER-positive CDK4/6 inhibitor",
+   "hits": [
+    {
+     "nct_id": "NCT06805812",
+     "score": 0.043030036562225205,
+     "keyword_rank": 2,
+     "vector_rank": 8,
+     "distance_rank": 22,
+     "nearest_km": 925.6754416947692,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT06120283",
+     "score": 0.03398989898989899,
+     "keyword_rank": 40,
+     "vector_rank": 39,
+     "distance_rank": 12,
+     "nearest_km": 242.5663149801417,
+     "content_hash": "89714842129ee50733c1c3831153c9abc08e75872dbb1490c2c4cd47ace32a80"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 0.030679156908665108,
+     "keyword_rank": 10,
+     "vector_rank": null,
+     "distance_rank": 1,
+     "nearest_km": 5.5306526800277415e-12,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    },
+    {
+     "nct_id": "NCT07062965",
+     "score": 0.029418126757516764,
+     "keyword_rank": null,
+     "vector_rank": 7,
+     "distance_rank": 9,
+     "nearest_km": 5.5306526800277415e-12,
+     "content_hash": "de5c0fb2de7b5109f2c318e438271158b0eeac7f0977158cd3ece3b959387d5f"
+    },
+    {
+     "nct_id": "NCT06207734",
+     "score": 0.02889344262295082,
+     "keyword_rank": null,
+     "vector_rank": 1,
+     "distance_rank": 20,
+     "nearest_km": 485.1221587943192,
+     "content_hash": "51d556fec29dfe94dbd0a70c6ec92213203dd144e51d15c693f56d854184edeb"
+    },
+    {
+     "nct_id": "NCT04660435",
+     "score": 0.027236652236652236,
+     "keyword_rank": null,
+     "vector_rank": 3,
+     "distance_rank": 28,
+     "nearest_km": 1191.1750329478086,
+     "content_hash": "86a908206e440537333a9f5cf8bbbf217b5c178ac821c16e132ac6825450da1e"
+    },
+    {
+     "nct_id": "NCT06242470",
+     "score": 0.027071520029266508,
+     "keyword_rank": 17,
+     "vector_rank": null,
+     "distance_rank": 11,
+     "nearest_km": 18.364141068508015,
+     "content_hash": "330d541ac09863f0e972300cb614516cd00e83b438b450451890eb437f8d1491"
+    },
+    {
+     "nct_id": "NCT06172478",
+     "score": 0.026881720430107527,
+     "keyword_rank": 33,
+     "vector_rank": null,
+     "distance_rank": 2,
+     "nearest_km": 5.5306526800277415e-12,
+     "content_hash": "1c6620e958497158c184a2ffa56be1589ec6fa546320a11f65b973fefdc9b35e"
+    },
+    {
+     "nct_id": "NCT06790693",
+     "score": 0.026387470207694927,
+     "keyword_rank": null,
+     "vector_rank": 29,
+     "distance_rank": 6,
+     "nearest_km": 5.5306526800277415e-12,
+     "content_hash": "60ad0d4c58d699574a0217172d78e798e4bdbd5444282ecb4d7f94c9243f24bf"
+    },
+    {
+     "nct_id": "NCT07060807",
+     "score": 0.026333789329685362,
+     "keyword_rank": null,
+     "vector_rank": 26,
+     "distance_rank": 8,
+     "nearest_km": 5.5306526800277415e-12,
+     "content_hash": "452c73e1e66bb3243f8a5ff3ce0a90c1ce46d47de1ccdb500776755f86950770"
+    }
+   ],
+   "seconds": 6.91
+  },
+  {
+   "case": "L04",
+   "category": "location",
+   "fields": {
+    "age": 55.0,
+    "sex": "female",
+    "city": "Paris",
+    "region": null,
+    "country": "France",
+    "condition": "breast cancer",
+    "stage": null,
+    "missing": [],
+    "dropped": []
+   },
+   "parser_check": {
+    "age": true,
+    "sex": true,
+    "city": true,
+    "missing": true
+   },
+   "n_after_filters": 2370,
+   "notes": [],
+   "query": "breast cancer HER2-positive",
+   "hits": [
+    {
+     "nct_id": "NCT06805812",
+     "score": 0.041841446277062225,
+     "keyword_rank": 2,
+     "vector_rank": 26,
+     "distance_rank": 11,
+     "nearest_km": 606.6652801623128,
+     "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82"
+    },
+    {
+     "nct_id": "NCT07137416",
+     "score": 0.037641420490257704,
+     "keyword_rank": 14,
+     "vector_rank": 20,
+     "distance_rank": 26,
+     "nearest_km": 5531.295790838814,
+     "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f"
+    },
+    {
+     "nct_id": "NCT04585750",
+     "score": 0.029910714285714284,
+     "keyword_rank": 10,
+     "vector_rank": null,
+     "distance_rank": 4,
+     "nearest_km": 6.66709761768215,
+     "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55"
+    },
+    {
+     "nct_id": "NCT05334069",
+     "score": 0.028371628371628373,
+     "keyword_rank": 5,
+     "vector_rank": null,
+     "distance_rank": 17,
+     "nearest_km": 5228.390071953469,
+     "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c"
+    },
+    {
+     "nct_id": "NCT06762977",
+     "score": 0.02782608695652174,
+     "keyword_rank": null,
+     "vector_rank": 9,
+     "distance_rank": 15,
+     "nearest_km": 1291.1580347982012,
+     "content_hash": "64aa853a1615f2b33147761222358637a05be1207fa46ed4a6282ee5034bbc61"
+    },
+    {
+     "nct_id": "NCT06907095",
+     "score": 0.027730294396961064,
+     "keyword_rank": 21,
+     "vector_rank": null,
+     "distance_rank": 5,
+     "nearest_km": 6.66709761768215,
+     "content_hash": "e8daea0ababb2663b66170748a380f3ee3c56204027e47abb7da41394d71fd12"
+    },
+    {
+     "nct_id": "NCT06242470",
+     "score": 0.027650648360030512,
+     "keyword_rank": 16,
+     "vector_rank": null,
+     "distance_rank": 9,
+     "nearest_km": 331.7870958388755,
+     "content_hash": "330d541ac09863f0e972300cb614516cd00e83b438b450451890eb437f8d1491"
+    },
+    {
+     "nct_id": "NCT07748598",
+     "score": 0.026875901875901876,
+     "keyword_rank": null,
+     "vector_rank": 17,
+     "distance_rank": 12,
+     "nearest_km": 628.0626582234654,
+     "content_hash": "9f25ccc8820b83271c837e58c8da5d2dd13e8a3df31db289ef13bcf6e3f4a768"
+    },
+    {
+     "nct_id": "NCT07030569",
+     "score": 0.02668564312399929,
+     "keyword_rank": 17,
+     "vector_rank": null,
+     "distance_rank": 13,
+     "nearest_km": 639.5425224444198,
+     "content_hash": "a04ed0e0ad4f9df70dd26e971f53159c9dd90ad6771d5b4452df1879b265f92e"
+    },
+    {
+     "nct_id": "NCT03452774",
+     "score": 0.026547116736990152,
+     "keyword_rank": 12,
+     "vector_rank": null,
+     "distance_rank": 19,
+     "nearest_km": 5406.052935993475,
+     "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437"
+    }
+   ],
+   "seconds": 5.58
+  }
+ ],
+ "parser_accuracy": {
+  "age": 1.0,
+  "sex": 0.951,
+  "city": 1.0,
+  "missing": 0.976
+ }
+}

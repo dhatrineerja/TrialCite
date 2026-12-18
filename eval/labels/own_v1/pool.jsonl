@@ -1,0 +1,702 @@
+{"case": "E01", "nct_id": "NCT02918474", "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c", "systems": ["rag", "filter_only"]}
+{"case": "E01", "nct_id": "NCT02945579", "content_hash": "6def7c515d0d35c0b61f786cf7091403da7ff35f849ba2609647fcc8f610fb07", "systems": ["rag"]}
+{"case": "E01", "nct_id": "NCT04090567", "content_hash": "29c948bd186bd6d557cc37c51af0eb3f3c1d3ce6d8609937f6086ef7b6fd72cd", "systems": ["rag"]}
+{"case": "E01", "nct_id": "NCT04553770", "content_hash": "ad3bf591031ec60c4ad68858f028beb825b7a2b3c760e2af4f48546f5c2b5a29", "systems": ["rag"]}
+{"case": "E01", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["rag", "filter_only"]}
+{"case": "E01", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["filter_only"]}
+{"case": "E01", "nct_id": "NCT05334069", "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c", "systems": ["rag", "filter_only"]}
+{"case": "E01", "nct_id": "NCT05417308", "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c", "systems": ["filter_only"]}
+{"case": "E01", "nct_id": "NCT05464810", "content_hash": "f58f60d4ea2fa3008f71855aa9c38c6aa3fd2238a3fb80c8057cd212ce4f56a2", "systems": ["rag"]}
+{"case": "E01", "nct_id": "NCT05969860", "content_hash": "9be5cd47322daeca4220de258a218cdcd2e8af557223bcafe17caa58ea70ad4e", "systems": ["filter_only"]}
+{"case": "E01", "nct_id": "NCT06268665", "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd", "systems": ["filter_only"]}
+{"case": "E01", "nct_id": "NCT06324240", "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963", "systems": ["filter_only"]}
+{"case": "E01", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["rag", "filter_only"]}
+{"case": "E01", "nct_id": "NCT07137416", "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f", "systems": ["rag", "filter_only"]}
+{"case": "E01", "nct_id": "NCT07407920", "content_hash": "71f30899934be4efb69cad379d14d656b3dbc60a4083770bf073363c0ce3d7c7", "systems": ["rag"]}
+{"case": "E02", "nct_id": "NCT02012699", "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b", "systems": ["rag", "filter_only"]}
+{"case": "E02", "nct_id": "NCT02918474", "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c", "systems": ["filter_only"]}
+{"case": "E02", "nct_id": "NCT04553770", "content_hash": "ad3bf591031ec60c4ad68858f028beb825b7a2b3c760e2af4f48546f5c2b5a29", "systems": ["rag"]}
+{"case": "E02", "nct_id": "NCT04585750", "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55", "systems": ["rag"]}
+{"case": "E02", "nct_id": "NCT04771520", "content_hash": "1e0ca31247f0bf7aed6033d3fc0952ba4841613252feb0236ac77796d0b93c27", "systems": ["filter_only"]}
+{"case": "E02", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["filter_only"]}
+{"case": "E02", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["rag", "filter_only"]}
+{"case": "E02", "nct_id": "NCT05334069", "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c", "systems": ["rag", "filter_only"]}
+{"case": "E02", "nct_id": "NCT05417308", "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c", "systems": ["rag", "filter_only"]}
+{"case": "E02", "nct_id": "NCT05579366", "content_hash": "bd63528f5c7b19528cbcfbcc343f1dd98b8a126a22fda1c1b5335537ce7be48e", "systems": ["rag"]}
+{"case": "E02", "nct_id": "NCT06058377", "content_hash": "c1d0736627c256a80ede907ca88246bc88f4601843227e2f7b139554dc3d78fd", "systems": ["rag"]}
+{"case": "E02", "nct_id": "NCT06268665", "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd", "systems": ["filter_only"]}
+{"case": "E02", "nct_id": "NCT06324240", "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963", "systems": ["rag", "filter_only"]}
+{"case": "E02", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["filter_only"]}
+{"case": "E02", "nct_id": "NCT07137416", "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f", "systems": ["rag"]}
+{"case": "E03", "nct_id": "NCT02012699", "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b", "systems": ["filter_only"]}
+{"case": "E03", "nct_id": "NCT02918474", "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c", "systems": ["filter_only"]}
+{"case": "E03", "nct_id": "NCT04585750", "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55", "systems": ["rag", "filter_only"]}
+{"case": "E03", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["rag", "filter_only"]}
+{"case": "E03", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["filter_only"]}
+{"case": "E03", "nct_id": "NCT05334069", "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c", "systems": ["rag", "filter_only"]}
+{"case": "E03", "nct_id": "NCT05417308", "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c", "systems": ["filter_only"]}
+{"case": "E03", "nct_id": "NCT05422794", "content_hash": "f815c8ca2d90cb65a7172183e7a01fab1a21480720b0cdbb69a119315e3d9761", "systems": ["rag"]}
+{"case": "E03", "nct_id": "NCT05579366", "content_hash": "bd63528f5c7b19528cbcfbcc343f1dd98b8a126a22fda1c1b5335537ce7be48e", "systems": ["rag"]}
+{"case": "E03", "nct_id": "NCT05812807", "content_hash": "de079e3a63eec63bf708c59057db228d7a96b1902fd1c662f2410bf35ddb82f9", "systems": ["rag"]}
+{"case": "E03", "nct_id": "NCT06242470", "content_hash": "330d541ac09863f0e972300cb614516cd00e83b438b450451890eb437f8d1491", "systems": ["rag"]}
+{"case": "E03", "nct_id": "NCT06246968", "content_hash": "e944203d83fa892dbf2706547376fafdebc3dea1c20bdd57feafcd3ccffb6802", "systems": ["rag"]}
+{"case": "E03", "nct_id": "NCT06268665", "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd", "systems": ["rag", "filter_only"]}
+{"case": "E03", "nct_id": "NCT06324240", "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963", "systems": ["filter_only"]}
+{"case": "E03", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["filter_only"]}
+{"case": "E03", "nct_id": "NCT06841354", "content_hash": "c3b33e182e673a65629ac44fddaa9938325e1dc8bee023634710cf287bc40cad", "systems": ["rag"]}
+{"case": "E04", "nct_id": "NCT02012699", "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b", "systems": ["filter_only"]}
+{"case": "E04", "nct_id": "NCT02918474", "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c", "systems": ["filter_only"]}
+{"case": "E04", "nct_id": "NCT03452774", "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437", "systems": ["rag"]}
+{"case": "E04", "nct_id": "NCT04150042", "content_hash": "bc561bb1cde31a3401669c854e2f2a5eacc9cf1a74d7761a0eee972792182422", "systems": ["rag"]}
+{"case": "E04", "nct_id": "NCT04585750", "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55", "systems": ["rag", "filter_only"]}
+{"case": "E04", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["filter_only"]}
+{"case": "E04", "nct_id": "NCT05095207", "content_hash": "c0b68d8ae097411f130adcd76db35d19a21df9a60ba0b18d641c0f33b1bbdd22", "systems": ["rag"]}
+{"case": "E04", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["filter_only"]}
+{"case": "E04", "nct_id": "NCT05334069", "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c", "systems": ["rag", "filter_only"]}
+{"case": "E04", "nct_id": "NCT05417308", "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c", "systems": ["filter_only"]}
+{"case": "E04", "nct_id": "NCT05696626", "content_hash": "e01311b799b7d19b6c0643b6af053b54f8cd2702b3af68915c5e5dd16a07e70a", "systems": ["rag"]}
+{"case": "E04", "nct_id": "NCT06120283", "content_hash": "89714842129ee50733c1c3831153c9abc08e75872dbb1490c2c4cd47ace32a80", "systems": ["rag"]}
+{"case": "E04", "nct_id": "NCT06268665", "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd", "systems": ["filter_only"]}
+{"case": "E04", "nct_id": "NCT06324240", "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963", "systems": ["filter_only"]}
+{"case": "E04", "nct_id": "NCT06678269", "content_hash": "b83f5ced2f8d1c92a33bd9c1650ab6d4992572caff3fc0a5cc2b20fe8c259647", "systems": ["rag"]}
+{"case": "E04", "nct_id": "NCT06790693", "content_hash": "60ad0d4c58d699574a0217172d78e798e4bdbd5444282ecb4d7f94c9243f24bf", "systems": ["rag"]}
+{"case": "E04", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["rag", "filter_only"]}
+{"case": "E05", "nct_id": "NCT02012699", "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b", "systems": ["filter_only"]}
+{"case": "E05", "nct_id": "NCT02918474", "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c", "systems": ["filter_only"]}
+{"case": "E05", "nct_id": "NCT03452774", "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437", "systems": ["rag"]}
+{"case": "E05", "nct_id": "NCT04585750", "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55", "systems": ["rag", "filter_only"]}
+{"case": "E05", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["filter_only"]}
+{"case": "E05", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["filter_only"]}
+{"case": "E05", "nct_id": "NCT05334069", "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c", "systems": ["rag", "filter_only"]}
+{"case": "E05", "nct_id": "NCT05417308", "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c", "systems": ["filter_only"]}
+{"case": "E05", "nct_id": "NCT05563220", "content_hash": "7f2230d2800e4793e18c3471f716275d6aa95fcf4fc928d45add783395dc645b", "systems": ["rag"]}
+{"case": "E05", "nct_id": "NCT06268665", "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd", "systems": ["rag", "filter_only"]}
+{"case": "E05", "nct_id": "NCT06324240", "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963", "systems": ["filter_only"]}
+{"case": "E05", "nct_id": "NCT06590857", "content_hash": "a539cf76b074f370c5422a6f0e4630958fce504a9f76140ac2593d76a9b86073", "systems": ["rag"]}
+{"case": "E05", "nct_id": "NCT06678269", "content_hash": "b83f5ced2f8d1c92a33bd9c1650ab6d4992572caff3fc0a5cc2b20fe8c259647", "systems": ["rag"]}
+{"case": "E05", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["filter_only"]}
+{"case": "E05", "nct_id": "NCT07379918", "content_hash": "b67ebc57244894091359e48ef09fd3760d7e0f2358f344508079195054d6f132", "systems": ["rag"]}
+{"case": "E05", "nct_id": "NCT07541079", "content_hash": "84f915af7b399ca7599fd8ee35e60a5c4c103fc3b8ce3a1d7357b95b7b757ee5", "systems": ["rag"]}
+{"case": "E05", "nct_id": "NCT07827573", "content_hash": "bf867c5042e60bc7f357de8371f9ff293111732b3108435d1266963609ca26fc", "systems": ["rag"]}
+{"case": "E06", "nct_id": "NCT01042379", "content_hash": "006f2d431d696c49015896a210696c3db51457e9110df197f7f18511a291ab75", "systems": ["rag"]}
+{"case": "E06", "nct_id": "NCT02012699", "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b", "systems": ["rag", "filter_only"]}
+{"case": "E06", "nct_id": "NCT02918474", "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c", "systems": ["filter_only"]}
+{"case": "E06", "nct_id": "NCT02945579", "content_hash": "6def7c515d0d35c0b61f786cf7091403da7ff35f849ba2609647fcc8f610fb07", "systems": ["rag"]}
+{"case": "E06", "nct_id": "NCT03452774", "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437", "systems": ["rag"]}
+{"case": "E06", "nct_id": "NCT04090567", "content_hash": "29c948bd186bd6d557cc37c51af0eb3f3c1d3ce6d8609937f6086ef7b6fd72cd", "systems": ["filter_only"]}
+{"case": "E06", "nct_id": "NCT04150042", "content_hash": "bc561bb1cde31a3401669c854e2f2a5eacc9cf1a74d7761a0eee972792182422", "systems": ["rag"]}
+{"case": "E06", "nct_id": "NCT04585750", "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55", "systems": ["rag"]}
+{"case": "E06", "nct_id": "NCT04771520", "content_hash": "1e0ca31247f0bf7aed6033d3fc0952ba4841613252feb0236ac77796d0b93c27", "systems": ["filter_only"]}
+{"case": "E06", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["filter_only"]}
+{"case": "E06", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["filter_only"]}
+{"case": "E06", "nct_id": "NCT05417308", "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c", "systems": ["filter_only"]}
+{"case": "E06", "nct_id": "NCT05485766", "content_hash": "48e6c5ae1fe9a929af925b763fc86d15fb256547791b305555874668882ca808", "systems": ["rag"]}
+{"case": "E06", "nct_id": "NCT06268665", "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd", "systems": ["filter_only"]}
+{"case": "E06", "nct_id": "NCT06324240", "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963", "systems": ["filter_only"]}
+{"case": "E06", "nct_id": "NCT06590857", "content_hash": "a539cf76b074f370c5422a6f0e4630958fce504a9f76140ac2593d76a9b86073", "systems": ["rag"]}
+{"case": "E06", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["filter_only"]}
+{"case": "E06", "nct_id": "NCT07188246", "content_hash": "a921e56cf7bf05d57f2488cc1dd562e9702a3fa88079b842f8efba6a6dc74a99", "systems": ["rag"]}
+{"case": "E06", "nct_id": "NCT07383506", "content_hash": "242f9c023b93b9b111c83991410c69795f83fb405e4a362deceab36228d94ef0", "systems": ["rag"]}
+{"case": "E07", "nct_id": "NCT01042379", "content_hash": "006f2d431d696c49015896a210696c3db51457e9110df197f7f18511a291ab75", "systems": ["rag"]}
+{"case": "E07", "nct_id": "NCT02012699", "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b", "systems": ["rag", "filter_only"]}
+{"case": "E07", "nct_id": "NCT02918474", "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c", "systems": ["filter_only"]}
+{"case": "E07", "nct_id": "NCT03452774", "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437", "systems": ["rag"]}
+{"case": "E07", "nct_id": "NCT04585750", "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55", "systems": ["rag"]}
+{"case": "E07", "nct_id": "NCT04893109", "content_hash": "d9ae8caeefc0cccc0f34dd838a40929bea0402deb27f0b9bb375bc0cfc009efc", "systems": ["rag"]}
+{"case": "E07", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["filter_only"]}
+{"case": "E07", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["filter_only"]}
+{"case": "E07", "nct_id": "NCT05334069", "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c", "systems": ["rag", "filter_only"]}
+{"case": "E07", "nct_id": "NCT05417308", "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c", "systems": ["filter_only"]}
+{"case": "E07", "nct_id": "NCT05579366", "content_hash": "bd63528f5c7b19528cbcfbcc343f1dd98b8a126a22fda1c1b5335537ce7be48e", "systems": ["rag"]}
+{"case": "E07", "nct_id": "NCT05868226", "content_hash": "23ae9de2e7d5d77e83ee906c36a5966b133b483a9a863796cf79275ed42225f0", "systems": ["rag", "filter_only"]}
+{"case": "E07", "nct_id": "NCT06242470", "content_hash": "330d541ac09863f0e972300cb614516cd00e83b438b450451890eb437f8d1491", "systems": ["rag"]}
+{"case": "E07", "nct_id": "NCT06268665", "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd", "systems": ["filter_only"]}
+{"case": "E07", "nct_id": "NCT06324240", "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963", "systems": ["filter_only"]}
+{"case": "E07", "nct_id": "NCT06590857", "content_hash": "a539cf76b074f370c5422a6f0e4630958fce504a9f76140ac2593d76a9b86073", "systems": ["rag"]}
+{"case": "E07", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["filter_only"]}
+{"case": "E08", "nct_id": "NCT02012699", "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b", "systems": ["filter_only"]}
+{"case": "E08", "nct_id": "NCT02918474", "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c", "systems": ["filter_only"]}
+{"case": "E08", "nct_id": "NCT03452774", "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437", "systems": ["rag"]}
+{"case": "E08", "nct_id": "NCT04585750", "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55", "systems": ["rag", "filter_only"]}
+{"case": "E08", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["rag", "filter_only"]}
+{"case": "E08", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["rag", "filter_only"]}
+{"case": "E08", "nct_id": "NCT05334069", "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c", "systems": ["rag", "filter_only"]}
+{"case": "E08", "nct_id": "NCT05417308", "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c", "systems": ["filter_only"]}
+{"case": "E08", "nct_id": "NCT05868226", "content_hash": "23ae9de2e7d5d77e83ee906c36a5966b133b483a9a863796cf79275ed42225f0", "systems": ["rag"]}
+{"case": "E08", "nct_id": "NCT06268665", "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd", "systems": ["filter_only"]}
+{"case": "E08", "nct_id": "NCT06324240", "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963", "systems": ["rag", "filter_only"]}
+{"case": "E08", "nct_id": "NCT06590857", "content_hash": "a539cf76b074f370c5422a6f0e4630958fce504a9f76140ac2593d76a9b86073", "systems": ["rag"]}
+{"case": "E08", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["filter_only"]}
+{"case": "E08", "nct_id": "NCT07137416", "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f", "systems": ["rag"]}
+{"case": "E08", "nct_id": "NCT07413939", "content_hash": "d894db9d671525a5f995bc857703dbe2a02bb9cbda1f84f1c0c520749f40fd84", "systems": ["rag"]}
+{"case": "E09", "nct_id": "NCT02012699", "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b", "systems": ["rag", "filter_only"]}
+{"case": "E09", "nct_id": "NCT02918474", "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c", "systems": ["filter_only"]}
+{"case": "E09", "nct_id": "NCT03452774", "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437", "systems": ["rag"]}
+{"case": "E09", "nct_id": "NCT04771520", "content_hash": "1e0ca31247f0bf7aed6033d3fc0952ba4841613252feb0236ac77796d0b93c27", "systems": ["filter_only"]}
+{"case": "E09", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["filter_only"]}
+{"case": "E09", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["filter_only"]}
+{"case": "E09", "nct_id": "NCT05334069", "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c", "systems": ["rag", "filter_only"]}
+{"case": "E09", "nct_id": "NCT05417308", "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c", "systems": ["rag", "filter_only"]}
+{"case": "E09", "nct_id": "NCT05868226", "content_hash": "23ae9de2e7d5d77e83ee906c36a5966b133b483a9a863796cf79275ed42225f0", "systems": ["rag"]}
+{"case": "E09", "nct_id": "NCT06268665", "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd", "systems": ["rag", "filter_only"]}
+{"case": "E09", "nct_id": "NCT06324240", "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963", "systems": ["filter_only"]}
+{"case": "E09", "nct_id": "NCT06727773", "content_hash": "951fc4e70f5f24b81bec22ecfcfcaf38a96197a62c5956574ae9e497a8462543", "systems": ["rag"]}
+{"case": "E09", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["filter_only"]}
+{"case": "E09", "nct_id": "NCT07137416", "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f", "systems": ["rag"]}
+{"case": "E09", "nct_id": "NCT07174336", "content_hash": "a49b8dfce63b187f3cc6f9c6f35ff5d1df6c526c11286f71d0c0d855970b7523", "systems": ["rag"]}
+{"case": "E09", "nct_id": "NCT07188246", "content_hash": "a921e56cf7bf05d57f2488cc1dd562e9702a3fa88079b842f8efba6a6dc74a99", "systems": ["rag"]}
+{"case": "E10", "nct_id": "NCT02012699", "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b", "systems": ["rag"]}
+{"case": "E10", "nct_id": "NCT02918474", "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c", "systems": ["filter_only"]}
+{"case": "E10", "nct_id": "NCT03452774", "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437", "systems": ["rag"]}
+{"case": "E10", "nct_id": "NCT04585750", "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55", "systems": ["rag"]}
+{"case": "E10", "nct_id": "NCT04771520", "content_hash": "1e0ca31247f0bf7aed6033d3fc0952ba4841613252feb0236ac77796d0b93c27", "systems": ["filter_only"]}
+{"case": "E10", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["filter_only"]}
+{"case": "E10", "nct_id": "NCT05098210", "content_hash": "82287f66c1017aaac0b89dff5491fac0337cc4c5a828643f9eb7e789cfb146d3", "systems": ["filter_only"]}
+{"case": "E10", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["filter_only"]}
+{"case": "E10", "nct_id": "NCT05334069", "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c", "systems": ["rag", "filter_only"]}
+{"case": "E10", "nct_id": "NCT05417308", "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c", "systems": ["filter_only"]}
+{"case": "E10", "nct_id": "NCT05464810", "content_hash": "f58f60d4ea2fa3008f71855aa9c38c6aa3fd2238a3fb80c8057cd212ce4f56a2", "systems": ["rag"]}
+{"case": "E10", "nct_id": "NCT06268665", "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd", "systems": ["filter_only"]}
+{"case": "E10", "nct_id": "NCT06324240", "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963", "systems": ["filter_only"]}
+{"case": "E10", "nct_id": "NCT06439693", "content_hash": "42844a94edb8a5babab1dfa2289f631a40ada4078752f2112a23f29a13bdfb1a", "systems": ["rag"]}
+{"case": "E10", "nct_id": "NCT06603597", "content_hash": "f09e80e2a0c10e3b7b177553be982a88364123987b2146e23e1e2f291bf20d14", "systems": ["rag"]}
+{"case": "E10", "nct_id": "NCT06678269", "content_hash": "b83f5ced2f8d1c92a33bd9c1650ab6d4992572caff3fc0a5cc2b20fe8c259647", "systems": ["rag"]}
+{"case": "E10", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["rag", "filter_only"]}
+{"case": "E10", "nct_id": "NCT07137416", "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f", "systems": ["rag"]}
+{"case": "S01", "nct_id": "NCT01793168", "content_hash": "5912ae8fafbedd868d1c048e5d81857cca370d0ea80e9302d6abf15e35272a56", "systems": ["filter_only"]}
+{"case": "S01", "nct_id": "NCT02012699", "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b", "systems": ["rag"]}
+{"case": "S01", "nct_id": "NCT02918474", "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c", "systems": ["filter_only"]}
+{"case": "S01", "nct_id": "NCT02945579", "content_hash": "6def7c515d0d35c0b61f786cf7091403da7ff35f849ba2609647fcc8f610fb07", "systems": ["rag"]}
+{"case": "S01", "nct_id": "NCT03452774", "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437", "systems": ["rag"]}
+{"case": "S01", "nct_id": "NCT04585750", "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55", "systems": ["rag"]}
+{"case": "S01", "nct_id": "NCT04771520", "content_hash": "1e0ca31247f0bf7aed6033d3fc0952ba4841613252feb0236ac77796d0b93c27", "systems": ["filter_only"]}
+{"case": "S01", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["filter_only"]}
+{"case": "S01", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["rag", "filter_only"]}
+{"case": "S01", "nct_id": "NCT05334069", "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c", "systems": ["rag", "filter_only"]}
+{"case": "S01", "nct_id": "NCT05417308", "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c", "systems": ["filter_only"]}
+{"case": "S01", "nct_id": "NCT05582499", "content_hash": "94558d81b61a167785e60b0e24b98137a6b07c49dabe8903b5cac32feec29278", "systems": ["rag"]}
+{"case": "S01", "nct_id": "NCT05929768", "content_hash": "1793c2cac42d07a2a871fca20b86b84fc4a048c68eb958395133c1fb29ab0897", "systems": ["rag"]}
+{"case": "S01", "nct_id": "NCT06268665", "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd", "systems": ["filter_only"]}
+{"case": "S01", "nct_id": "NCT06324240", "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963", "systems": ["filter_only"]}
+{"case": "S01", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["filter_only"]}
+{"case": "S01", "nct_id": "NCT07137416", "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f", "systems": ["rag"]}
+{"case": "S01", "nct_id": "NCT07188246", "content_hash": "a921e56cf7bf05d57f2488cc1dd562e9702a3fa88079b842f8efba6a6dc74a99", "systems": ["rag"]}
+{"case": "S02", "nct_id": "NCT05059444", "content_hash": "42d08198da919124c37c1c97222281e6f13149bc256fc7c54b690eabc24d6c5e", "systems": ["rag"]}
+{"case": "S02", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["filter_only"]}
+{"case": "S02", "nct_id": "NCT05334069", "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c", "systems": ["rag"]}
+{"case": "S02", "nct_id": "NCT05564377", "content_hash": "69e8063ae6b2bf04ca3ef1f8deacf123649f4e8b2d239933ac58ff8fe440a06d", "systems": ["rag"]}
+{"case": "S02", "nct_id": "NCT05579366", "content_hash": "bd63528f5c7b19528cbcfbcc343f1dd98b8a126a22fda1c1b5335537ce7be48e", "systems": ["rag"]}
+{"case": "S02", "nct_id": "NCT05868226", "content_hash": "23ae9de2e7d5d77e83ee906c36a5966b133b483a9a863796cf79275ed42225f0", "systems": ["filter_only"]}
+{"case": "S02", "nct_id": "NCT06016387", "content_hash": "c980ec99ca5e22febaa8ef59d6840621c857fbe89b204cda3f8a2e194f681bf9", "systems": ["filter_only"]}
+{"case": "S02", "nct_id": "NCT06253871", "content_hash": "f10e150d37b6471323d033710fd56a863167e1e94608f01c56431e8163778259", "systems": ["rag", "filter_only"]}
+{"case": "S02", "nct_id": "NCT06268665", "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd", "systems": ["filter_only"]}
+{"case": "S02", "nct_id": "NCT06349642", "content_hash": "aae508fa5c1c0f3b688f6329e47f26eda3e973bda94254889b2ab9ebeea7c0e6", "systems": ["rag"]}
+{"case": "S02", "nct_id": "NCT06586957", "content_hash": "b0a9686de30bd4056b493e4d476e18e28fdf3913607b5c0406830f62d8023ff6", "systems": ["rag", "filter_only"]}
+{"case": "S02", "nct_id": "NCT06590857", "content_hash": "a539cf76b074f370c5422a6f0e4630958fce504a9f76140ac2593d76a9b86073", "systems": ["filter_only"]}
+{"case": "S02", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["filter_only"]}
+{"case": "S02", "nct_id": "NCT06876714", "content_hash": "7acddd52fd03797449b48071420258bfb327162b9e2544bbea05777c39fc2ddd", "systems": ["filter_only"]}
+{"case": "S02", "nct_id": "NCT07137416", "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f", "systems": ["rag"]}
+{"case": "S02", "nct_id": "NCT07613151", "content_hash": "e66206786ac2e5e14cc27e43f91462394ffd326613c34d5bb9c7c2a77230d40b", "systems": ["rag"]}
+{"case": "S02", "nct_id": "NCT07977736", "content_hash": "57b08063fd303d0b9051c8c37cb94ca644adfa135c7ee811be198d059812aa3b", "systems": ["rag", "filter_only"]}
+{"case": "S03", "nct_id": "NCT02918474", "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c", "systems": ["filter_only"]}
+{"case": "S03", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["filter_only"]}
+{"case": "S03", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["filter_only"]}
+{"case": "S03", "nct_id": "NCT05417308", "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c", "systems": ["filter_only"]}
+{"case": "S03", "nct_id": "NCT05868226", "content_hash": "23ae9de2e7d5d77e83ee906c36a5966b133b483a9a863796cf79275ed42225f0", "systems": ["rag", "filter_only"]}
+{"case": "S03", "nct_id": "NCT05919108", "content_hash": "c3b29303e3c8f19c2a611928e5bc7774df237282cecf4f8b252c345331e42d5f", "systems": ["rag"]}
+{"case": "S03", "nct_id": "NCT05941520", "content_hash": "3adfaad1f4cbaccc5e78e447bbc81c0f30126df9b0c7118d6479a359731d3bee", "systems": ["rag"]}
+{"case": "S03", "nct_id": "NCT05964504", "content_hash": "768354c654f49b7daef758c422ad1922358a7f5d091eed09a72a90a8c8eec932", "systems": ["rag"]}
+{"case": "S03", "nct_id": "NCT05969860", "content_hash": "9be5cd47322daeca4220de258a218cdcd2e8af557223bcafe17caa58ea70ad4e", "systems": ["filter_only"]}
+{"case": "S03", "nct_id": "NCT06179303", "content_hash": "a9bb287c9e2cd2490e5400bcab2efe958ffe6f3b4d0a89cb7c997cb21b08dfd8", "systems": ["rag"]}
+{"case": "S03", "nct_id": "NCT06324240", "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963", "systems": ["filter_only"]}
+{"case": "S03", "nct_id": "NCT06349642", "content_hash": "aae508fa5c1c0f3b688f6329e47f26eda3e973bda94254889b2ab9ebeea7c0e6", "systems": ["rag"]}
+{"case": "S03", "nct_id": "NCT06380751", "content_hash": "3388540ac519a8f1ba63b10a55357dcbdcd94642848f8d320cbd41bde4390a94", "systems": ["rag"]}
+{"case": "S03", "nct_id": "NCT06590857", "content_hash": "a539cf76b074f370c5422a6f0e4630958fce504a9f76140ac2593d76a9b86073", "systems": ["rag"]}
+{"case": "S03", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["rag", "filter_only"]}
+{"case": "S03", "nct_id": "NCT07042581", "content_hash": "bd7102d8b251a41d1224ce06d7f387acaa587b09637e5540e1ce04866dcf1c3f", "systems": ["filter_only"]}
+{"case": "S03", "nct_id": "NCT07137416", "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f", "systems": ["filter_only"]}
+{"case": "S03", "nct_id": "NCT07905001", "content_hash": "b14d6d3fcda06178bfcb92f1491561f495691241c9ace6f0dcddddf040a0bac1", "systems": ["rag"]}
+{"case": "S04", "nct_id": "NCT01042379", "content_hash": "006f2d431d696c49015896a210696c3db51457e9110df197f7f18511a291ab75", "systems": ["rag"]}
+{"case": "S04", "nct_id": "NCT02012699", "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b", "systems": ["rag", "filter_only"]}
+{"case": "S04", "nct_id": "NCT02918474", "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c", "systems": ["filter_only"]}
+{"case": "S04", "nct_id": "NCT02945579", "content_hash": "6def7c515d0d35c0b61f786cf7091403da7ff35f849ba2609647fcc8f610fb07", "systems": ["rag"]}
+{"case": "S04", "nct_id": "NCT03452774", "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437", "systems": ["rag"]}
+{"case": "S04", "nct_id": "NCT04585750", "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55", "systems": ["rag", "filter_only"]}
+{"case": "S04", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["filter_only"]}
+{"case": "S04", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["filter_only"]}
+{"case": "S04", "nct_id": "NCT05334069", "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c", "systems": ["rag", "filter_only"]}
+{"case": "S04", "nct_id": "NCT05417308", "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c", "systems": ["rag", "filter_only"]}
+{"case": "S04", "nct_id": "NCT06268665", "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd", "systems": ["filter_only"]}
+{"case": "S04", "nct_id": "NCT06324240", "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963", "systems": ["filter_only"]}
+{"case": "S04", "nct_id": "NCT06590857", "content_hash": "a539cf76b074f370c5422a6f0e4630958fce504a9f76140ac2593d76a9b86073", "systems": ["rag"]}
+{"case": "S04", "nct_id": "NCT06678269", "content_hash": "b83f5ced2f8d1c92a33bd9c1650ab6d4992572caff3fc0a5cc2b20fe8c259647", "systems": ["rag"]}
+{"case": "S04", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["filter_only"]}
+{"case": "S04", "nct_id": "NCT07137416", "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f", "systems": ["rag"]}
+{"case": "S05", "nct_id": "NCT02918474", "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c", "systems": ["filter_only"]}
+{"case": "S05", "nct_id": "NCT03448926", "content_hash": "55448f493740749932ce6a992c4c2714b8108e5db2fac8d078a03598af479aa4", "systems": ["rag"]}
+{"case": "S05", "nct_id": "NCT04074720", "content_hash": "9de828e584f2ca8eb442597c023a6a2b83e809f0b9173686eca97c05c707b2c1", "systems": ["rag"]}
+{"case": "S05", "nct_id": "NCT04084730", "content_hash": "3e7ae609ac71ef860b4d914b0315e75ad168300e20f61a731f1edbcdff8378a9", "systems": ["rag"]}
+{"case": "S05", "nct_id": "NCT04169542", "content_hash": "a0b41dae7f4b3c32c03fad644c3ce07b06bee5f43b0b7faea0ef7c63eba96ded", "systems": ["rag"]}
+{"case": "S05", "nct_id": "NCT05059444", "content_hash": "42d08198da919124c37c1c97222281e6f13149bc256fc7c54b690eabc24d6c5e", "systems": ["rag"]}
+{"case": "S05", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["filter_only"]}
+{"case": "S05", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["filter_only"]}
+{"case": "S05", "nct_id": "NCT05417308", "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c", "systems": ["filter_only"]}
+{"case": "S05", "nct_id": "NCT05941520", "content_hash": "3adfaad1f4cbaccc5e78e447bbc81c0f30126df9b0c7118d6479a359731d3bee", "systems": ["rag"]}
+{"case": "S05", "nct_id": "NCT05969860", "content_hash": "9be5cd47322daeca4220de258a218cdcd2e8af557223bcafe17caa58ea70ad4e", "systems": ["filter_only"]}
+{"case": "S05", "nct_id": "NCT06195306", "content_hash": "cc5cf5f216f6b9568144192227a32f1afa341ff91d83143245970b172aa4e5cb", "systems": ["rag"]}
+{"case": "S05", "nct_id": "NCT06268665", "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd", "systems": ["filter_only"]}
+{"case": "S05", "nct_id": "NCT06324240", "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963", "systems": ["filter_only"]}
+{"case": "S05", "nct_id": "NCT06349642", "content_hash": "aae508fa5c1c0f3b688f6329e47f26eda3e973bda94254889b2ab9ebeea7c0e6", "systems": ["filter_only"]}
+{"case": "S05", "nct_id": "NCT06586957", "content_hash": "b0a9686de30bd4056b493e4d476e18e28fdf3913607b5c0406830f62d8023ff6", "systems": ["rag"]}
+{"case": "S05", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["filter_only"]}
+{"case": "S05", "nct_id": "NCT06961955", "content_hash": "96858fc2182ad194c30ed76edbe32a506d6de0e33a96dec8b0f16c5c624f484c", "systems": ["rag"]}
+{"case": "S05", "nct_id": "NCT07137416", "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f", "systems": ["filter_only"]}
+{"case": "S05", "nct_id": "NCT07478016", "content_hash": "3604ed0a5a4376c6d8904db18ad3c5975d450c7cd5b03edad1f4abfd7de74ae0", "systems": ["rag"]}
+{"case": "S06", "nct_id": "NCT02012699", "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b", "systems": ["filter_only"]}
+{"case": "S06", "nct_id": "NCT02918474", "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c", "systems": ["filter_only"]}
+{"case": "S06", "nct_id": "NCT03452774", "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437", "systems": ["rag"]}
+{"case": "S06", "nct_id": "NCT04585750", "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55", "systems": ["rag", "filter_only"]}
+{"case": "S06", "nct_id": "NCT04606446", "content_hash": "47ef9b58bf115414eb2d06e7931ae42e2657e84bc885dc0a160fc768b2f9d649", "systems": ["rag"]}
+{"case": "S06", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["filter_only"]}
+{"case": "S06", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["filter_only"]}
+{"case": "S06", "nct_id": "NCT05334069", "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c", "systems": ["rag", "filter_only"]}
+{"case": "S06", "nct_id": "NCT05417308", "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c", "systems": ["rag", "filter_only"]}
+{"case": "S06", "nct_id": "NCT05579366", "content_hash": "bd63528f5c7b19528cbcfbcc343f1dd98b8a126a22fda1c1b5335537ce7be48e", "systems": ["rag"]}
+{"case": "S06", "nct_id": "NCT05868226", "content_hash": "23ae9de2e7d5d77e83ee906c36a5966b133b483a9a863796cf79275ed42225f0", "systems": ["rag"]}
+{"case": "S06", "nct_id": "NCT06268665", "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd", "systems": ["filter_only"]}
+{"case": "S06", "nct_id": "NCT06324240", "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963", "systems": ["rag", "filter_only"]}
+{"case": "S06", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["rag", "filter_only"]}
+{"case": "S06", "nct_id": "NCT07647328", "content_hash": "2ea1ac2293f54492c811386de8a251f8480aed8a39f9d95e1af9e8d403a30a8e", "systems": ["rag"]}
+{"case": "S07", "nct_id": "NCT02012699", "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b", "systems": ["rag", "filter_only"]}
+{"case": "S07", "nct_id": "NCT02918474", "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c", "systems": ["filter_only"]}
+{"case": "S07", "nct_id": "NCT04348747", "content_hash": "910511ba7d6f3d87bf4936a41bbcd265c1b174ed3a4ca7ddfd6c41dea0ce1e9f", "systems": ["rag"]}
+{"case": "S07", "nct_id": "NCT04585750", "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55", "systems": ["rag", "filter_only"]}
+{"case": "S07", "nct_id": "NCT04899908", "content_hash": "59fcd82638e7796800b73a61cca31f7ee648c5695bd961e624a1f9b2c7e6fba8", "systems": ["rag"]}
+{"case": "S07", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["filter_only"]}
+{"case": "S07", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["filter_only"]}
+{"case": "S07", "nct_id": "NCT05334069", "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c", "systems": ["rag", "filter_only"]}
+{"case": "S07", "nct_id": "NCT05417308", "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c", "systems": ["filter_only"]}
+{"case": "S07", "nct_id": "NCT06176261", "content_hash": "e1bcc539a753d46078e8e347edc58aed9486de62cac67b0bed1b47ea397f1735", "systems": ["rag"]}
+{"case": "S07", "nct_id": "NCT06268665", "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd", "systems": ["filter_only"]}
+{"case": "S07", "nct_id": "NCT06324240", "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963", "systems": ["filter_only"]}
+{"case": "S07", "nct_id": "NCT06439693", "content_hash": "42844a94edb8a5babab1dfa2289f631a40ada4078752f2112a23f29a13bdfb1a", "systems": ["rag"]}
+{"case": "S07", "nct_id": "NCT06590857", "content_hash": "a539cf76b074f370c5422a6f0e4630958fce504a9f76140ac2593d76a9b86073", "systems": ["rag"]}
+{"case": "S07", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["filter_only"]}
+{"case": "S07", "nct_id": "NCT07030569", "content_hash": "a04ed0e0ad4f9df70dd26e971f53159c9dd90ad6771d5b4452df1879b265f92e", "systems": ["rag"]}
+{"case": "S07", "nct_id": "NCT07137416", "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f", "systems": ["rag"]}
+{"case": "S08", "nct_id": "NCT02012699", "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b", "systems": ["filter_only"]}
+{"case": "S08", "nct_id": "NCT02918474", "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c", "systems": ["filter_only"]}
+{"case": "S08", "nct_id": "NCT03452774", "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437", "systems": ["rag"]}
+{"case": "S08", "nct_id": "NCT04585750", "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55", "systems": ["rag", "filter_only"]}
+{"case": "S08", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["filter_only"]}
+{"case": "S08", "nct_id": "NCT05216432", "content_hash": "697b670285318338ae70f5bae8bda927ea4f5d4917c56dee14c327dae3a220a7", "systems": ["rag"]}
+{"case": "S08", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["filter_only"]}
+{"case": "S08", "nct_id": "NCT05334069", "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c", "systems": ["filter_only"]}
+{"case": "S08", "nct_id": "NCT05417308", "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c", "systems": ["filter_only"]}
+{"case": "S08", "nct_id": "NCT06120283", "content_hash": "89714842129ee50733c1c3831153c9abc08e75872dbb1490c2c4cd47ace32a80", "systems": ["rag"]}
+{"case": "S08", "nct_id": "NCT06268665", "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd", "systems": ["filter_only"]}
+{"case": "S08", "nct_id": "NCT06324240", "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963", "systems": ["filter_only"]}
+{"case": "S08", "nct_id": "NCT06590857", "content_hash": "a539cf76b074f370c5422a6f0e4630958fce504a9f76140ac2593d76a9b86073", "systems": ["rag"]}
+{"case": "S08", "nct_id": "NCT06638307", "content_hash": "1caecf7ab2659adc60f8c4aea3b4881c17c21b6387fa09fd0a8f31a08487b010", "systems": ["rag"]}
+{"case": "S08", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["rag", "filter_only"]}
+{"case": "S08", "nct_id": "NCT06982521", "content_hash": "4232dfd767e25e19bb815bf91bca1fcd06012b91178216ab698de46e37341cc3", "systems": ["rag"]}
+{"case": "S08", "nct_id": "NCT07174336", "content_hash": "a49b8dfce63b187f3cc6f9c6f35ff5d1df6c526c11286f71d0c0d855970b7523", "systems": ["rag"]}
+{"case": "S08", "nct_id": "NCT07897721", "content_hash": "736c11ce7296f581aa9f8d9aa3c93f0a10ccfa888c540c8b32264a36f467076b", "systems": ["rag"]}
+{"case": "X01", "nct_id": "NCT02012699", "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b", "systems": ["rag", "filter_only"]}
+{"case": "X01", "nct_id": "NCT02918474", "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c", "systems": ["filter_only"]}
+{"case": "X01", "nct_id": "NCT02945579", "content_hash": "6def7c515d0d35c0b61f786cf7091403da7ff35f849ba2609647fcc8f610fb07", "systems": ["rag"]}
+{"case": "X01", "nct_id": "NCT03452774", "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437", "systems": ["rag"]}
+{"case": "X01", "nct_id": "NCT04771520", "content_hash": "1e0ca31247f0bf7aed6033d3fc0952ba4841613252feb0236ac77796d0b93c27", "systems": ["filter_only"]}
+{"case": "X01", "nct_id": "NCT05029999", "content_hash": "1cd0f73f54601baaed2e2b9baba2c4b3bd6ea5caa4df067c36b18d9653fec333", "systems": ["rag"]}
+{"case": "X01", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["filter_only"]}
+{"case": "X01", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["filter_only"]}
+{"case": "X01", "nct_id": "NCT05417308", "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c", "systems": ["rag", "filter_only"]}
+{"case": "X01", "nct_id": "NCT05812807", "content_hash": "de079e3a63eec63bf708c59057db228d7a96b1902fd1c662f2410bf35ddb82f9", "systems": ["rag"]}
+{"case": "X01", "nct_id": "NCT05877859", "content_hash": "c2795b4b2aa562bf4fa93058da2e6de17e2b0ba3e9a54dcafa03bbce1ad4725c", "systems": ["rag"]}
+{"case": "X01", "nct_id": "NCT05929768", "content_hash": "1793c2cac42d07a2a871fca20b86b84fc4a048c68eb958395133c1fb29ab0897", "systems": ["rag"]}
+{"case": "X01", "nct_id": "NCT06268665", "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd", "systems": ["filter_only"]}
+{"case": "X01", "nct_id": "NCT06324240", "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963", "systems": ["filter_only"]}
+{"case": "X01", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["filter_only"]}
+{"case": "X01", "nct_id": "NCT07137416", "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f", "systems": ["rag"]}
+{"case": "X01", "nct_id": "NCT07188246", "content_hash": "a921e56cf7bf05d57f2488cc1dd562e9702a3fa88079b842f8efba6a6dc74a99", "systems": ["rag"]}
+{"case": "X01", "nct_id": "NCT07741968", "content_hash": "23a43e4da621ef88cdc3989b45ead78095e4dc45b581621d3b5b2d23d9544211", "systems": ["filter_only"]}
+{"case": "X02", "nct_id": "NCT02012699", "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b", "systems": ["filter_only"]}
+{"case": "X02", "nct_id": "NCT02918474", "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c", "systems": ["rag", "filter_only"]}
+{"case": "X02", "nct_id": "NCT03452774", "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437", "systems": ["rag"]}
+{"case": "X02", "nct_id": "NCT04090567", "content_hash": "29c948bd186bd6d557cc37c51af0eb3f3c1d3ce6d8609937f6086ef7b6fd72cd", "systems": ["rag"]}
+{"case": "X02", "nct_id": "NCT04585750", "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55", "systems": ["rag", "filter_only"]}
+{"case": "X02", "nct_id": "NCT05020860", "content_hash": "402a6a9d23bcaa711f5b4c5f390d37420631129a4917a4d2b7ce4eb84591c0b1", "systems": ["rag"]}
+{"case": "X02", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["rag", "filter_only"]}
+{"case": "X02", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["filter_only"]}
+{"case": "X02", "nct_id": "NCT05334069", "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c", "systems": ["rag", "filter_only"]}
+{"case": "X02", "nct_id": "NCT05417308", "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c", "systems": ["filter_only"]}
+{"case": "X02", "nct_id": "NCT06268665", "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd", "systems": ["filter_only"]}
+{"case": "X02", "nct_id": "NCT06324240", "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963", "systems": ["filter_only"]}
+{"case": "X02", "nct_id": "NCT06439693", "content_hash": "42844a94edb8a5babab1dfa2289f631a40ada4078752f2112a23f29a13bdfb1a", "systems": ["rag"]}
+{"case": "X02", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["rag", "filter_only"]}
+{"case": "X02", "nct_id": "NCT07137416", "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f", "systems": ["rag"]}
+{"case": "X03", "nct_id": "NCT02012699", "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b", "systems": ["rag", "filter_only"]}
+{"case": "X03", "nct_id": "NCT02918474", "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c", "systems": ["filter_only"]}
+{"case": "X03", "nct_id": "NCT04585750", "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55", "systems": ["rag", "filter_only"]}
+{"case": "X03", "nct_id": "NCT04606446", "content_hash": "47ef9b58bf115414eb2d06e7931ae42e2657e84bc885dc0a160fc768b2f9d649", "systems": ["rag"]}
+{"case": "X03", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["filter_only"]}
+{"case": "X03", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["filter_only"]}
+{"case": "X03", "nct_id": "NCT05334069", "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c", "systems": ["rag", "filter_only"]}
+{"case": "X03", "nct_id": "NCT05386108", "content_hash": "10b8b2a75e16fd10348b5d69915357155f46219c008fb1abb8319d5dd112fba0", "systems": ["rag"]}
+{"case": "X03", "nct_id": "NCT05417308", "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c", "systems": ["filter_only"]}
+{"case": "X03", "nct_id": "NCT05563220", "content_hash": "7f2230d2800e4793e18c3471f716275d6aa95fcf4fc928d45add783395dc645b", "systems": ["rag"]}
+{"case": "X03", "nct_id": "NCT05579366", "content_hash": "bd63528f5c7b19528cbcfbcc343f1dd98b8a126a22fda1c1b5335537ce7be48e", "systems": ["rag"]}
+{"case": "X03", "nct_id": "NCT06268665", "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd", "systems": ["filter_only"]}
+{"case": "X03", "nct_id": "NCT06324240", "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963", "systems": ["filter_only"]}
+{"case": "X03", "nct_id": "NCT06590857", "content_hash": "a539cf76b074f370c5422a6f0e4630958fce504a9f76140ac2593d76a9b86073", "systems": ["rag"]}
+{"case": "X03", "nct_id": "NCT06678269", "content_hash": "b83f5ced2f8d1c92a33bd9c1650ab6d4992572caff3fc0a5cc2b20fe8c259647", "systems": ["rag"]}
+{"case": "X03", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["filter_only"]}
+{"case": "X03", "nct_id": "NCT06923527", "content_hash": "9b1e76069cadabca33acf2e438ddb0bc511837a52193eae6090ff57d6aa9ac86", "systems": ["rag"]}
+{"case": "X04", "nct_id": "NCT01042379", "content_hash": "006f2d431d696c49015896a210696c3db51457e9110df197f7f18511a291ab75", "systems": ["rag"]}
+{"case": "X04", "nct_id": "NCT02012699", "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b", "systems": ["rag", "filter_only"]}
+{"case": "X04", "nct_id": "NCT02918474", "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c", "systems": ["filter_only"]}
+{"case": "X04", "nct_id": "NCT03452774", "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437", "systems": ["rag"]}
+{"case": "X04", "nct_id": "NCT04090567", "content_hash": "29c948bd186bd6d557cc37c51af0eb3f3c1d3ce6d8609937f6086ef7b6fd72cd", "systems": ["filter_only"]}
+{"case": "X04", "nct_id": "NCT04150042", "content_hash": "bc561bb1cde31a3401669c854e2f2a5eacc9cf1a74d7761a0eee972792182422", "systems": ["rag"]}
+{"case": "X04", "nct_id": "NCT04585750", "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55", "systems": ["rag"]}
+{"case": "X04", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["filter_only"]}
+{"case": "X04", "nct_id": "NCT05232916", "content_hash": "8550567361d1600e07cbaf960dfbafb9f91f56d356b1cf69a97536b42934cad3", "systems": ["rag"]}
+{"case": "X04", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["filter_only"]}
+{"case": "X04", "nct_id": "NCT05334069", "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c", "systems": ["rag", "filter_only"]}
+{"case": "X04", "nct_id": "NCT05417308", "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c", "systems": ["filter_only"]}
+{"case": "X04", "nct_id": "NCT06172478", "content_hash": "1c6620e958497158c184a2ffa56be1589ec6fa546320a11f65b973fefdc9b35e", "systems": ["rag"]}
+{"case": "X04", "nct_id": "NCT06268665", "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd", "systems": ["filter_only"]}
+{"case": "X04", "nct_id": "NCT06324240", "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963", "systems": ["filter_only"]}
+{"case": "X04", "nct_id": "NCT06757634", "content_hash": "e098da01f432b7a45dea54ac9046abf0f8b7d75598dd131805b400d1a7fbd6e1", "systems": ["rag"]}
+{"case": "X04", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["filter_only"]}
+{"case": "X04", "nct_id": "NCT07042581", "content_hash": "bd7102d8b251a41d1224ce06d7f387acaa587b09637e5540e1ce04866dcf1c3f", "systems": ["rag"]}
+{"case": "X05", "nct_id": "NCT02012699", "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b", "systems": ["filter_only"]}
+{"case": "X05", "nct_id": "NCT02918474", "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c", "systems": ["filter_only"]}
+{"case": "X05", "nct_id": "NCT03452774", "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437", "systems": ["rag"]}
+{"case": "X05", "nct_id": "NCT04585750", "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55", "systems": ["rag", "filter_only"]}
+{"case": "X05", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["rag", "filter_only"]}
+{"case": "X05", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["filter_only"]}
+{"case": "X05", "nct_id": "NCT05334069", "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c", "systems": ["rag", "filter_only"]}
+{"case": "X05", "nct_id": "NCT05417308", "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c", "systems": ["filter_only"]}
+{"case": "X05", "nct_id": "NCT05579366", "content_hash": "bd63528f5c7b19528cbcfbcc343f1dd98b8a126a22fda1c1b5335537ce7be48e", "systems": ["rag"]}
+{"case": "X05", "nct_id": "NCT05868226", "content_hash": "23ae9de2e7d5d77e83ee906c36a5966b133b483a9a863796cf79275ed42225f0", "systems": ["rag"]}
+{"case": "X05", "nct_id": "NCT06242470", "content_hash": "330d541ac09863f0e972300cb614516cd00e83b438b450451890eb437f8d1491", "systems": ["rag"]}
+{"case": "X05", "nct_id": "NCT06268665", "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd", "systems": ["rag", "filter_only"]}
+{"case": "X05", "nct_id": "NCT06324240", "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963", "systems": ["filter_only"]}
+{"case": "X05", "nct_id": "NCT06586957", "content_hash": "b0a9686de30bd4056b493e4d476e18e28fdf3913607b5c0406830f62d8023ff6", "systems": ["rag"]}
+{"case": "X05", "nct_id": "NCT06590857", "content_hash": "a539cf76b074f370c5422a6f0e4630958fce504a9f76140ac2593d76a9b86073", "systems": ["rag"]}
+{"case": "X05", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["filter_only"]}
+{"case": "X06", "nct_id": "NCT02012699", "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b", "systems": ["filter_only"]}
+{"case": "X06", "nct_id": "NCT02918474", "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c", "systems": ["filter_only"]}
+{"case": "X06", "nct_id": "NCT03452774", "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437", "systems": ["rag"]}
+{"case": "X06", "nct_id": "NCT04585750", "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55", "systems": ["rag"]}
+{"case": "X06", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["filter_only"]}
+{"case": "X06", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["filter_only"]}
+{"case": "X06", "nct_id": "NCT05334069", "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c", "systems": ["rag", "filter_only"]}
+{"case": "X06", "nct_id": "NCT05417308", "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c", "systems": ["filter_only"]}
+{"case": "X06", "nct_id": "NCT05524584", "content_hash": "993951bd1474352a4e48e711500e706b397a3294070ce4e49b9dbb28f74694d9", "systems": ["rag"]}
+{"case": "X06", "nct_id": "NCT05796973", "content_hash": "5fa5650483302fe0791486a70e3f1f4e9c7fb7668180f08d7e9f51faddfedca2", "systems": ["rag"]}
+{"case": "X06", "nct_id": "NCT05868226", "content_hash": "23ae9de2e7d5d77e83ee906c36a5966b133b483a9a863796cf79275ed42225f0", "systems": ["filter_only"]}
+{"case": "X06", "nct_id": "NCT06120283", "content_hash": "89714842129ee50733c1c3831153c9abc08e75872dbb1490c2c4cd47ace32a80", "systems": ["rag"]}
+{"case": "X06", "nct_id": "NCT06268665", "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd", "systems": ["filter_only"]}
+{"case": "X06", "nct_id": "NCT06324240", "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963", "systems": ["filter_only"]}
+{"case": "X06", "nct_id": "NCT06756932", "content_hash": "7833288dccaab9eec43b2d50a0345b518d4bc79080131759d07f1c3ffbac34d7", "systems": ["rag"]}
+{"case": "X06", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["filter_only"]}
+{"case": "X06", "nct_id": "NCT07062965", "content_hash": "de5c0fb2de7b5109f2c318e438271158b0eeac7f0977158cd3ece3b959387d5f", "systems": ["rag"]}
+{"case": "X06", "nct_id": "NCT07137416", "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f", "systems": ["rag"]}
+{"case": "X06", "nct_id": "NCT07701941", "content_hash": "2de665b37bd5521188f9794b52de000494d742b2cd72da9ad246e5ae68192fd7", "systems": ["rag"]}
+{"case": "X07", "nct_id": "NCT02012699", "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b", "systems": ["rag", "filter_only"]}
+{"case": "X07", "nct_id": "NCT02422641", "content_hash": "f6e894e76f833a587db59ffe1762c437522c0feee5a6d55ff349dcb815c26ae1", "systems": ["rag"]}
+{"case": "X07", "nct_id": "NCT02918474", "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c", "systems": ["filter_only"]}
+{"case": "X07", "nct_id": "NCT03452774", "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437", "systems": ["rag"]}
+{"case": "X07", "nct_id": "NCT04585750", "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55", "systems": ["rag"]}
+{"case": "X07", "nct_id": "NCT04771520", "content_hash": "1e0ca31247f0bf7aed6033d3fc0952ba4841613252feb0236ac77796d0b93c27", "systems": ["filter_only"]}
+{"case": "X07", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["filter_only"]}
+{"case": "X07", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["rag", "filter_only"]}
+{"case": "X07", "nct_id": "NCT05334069", "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c", "systems": ["rag", "filter_only"]}
+{"case": "X07", "nct_id": "NCT05417308", "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c", "systems": ["filter_only"]}
+{"case": "X07", "nct_id": "NCT05868226", "content_hash": "23ae9de2e7d5d77e83ee906c36a5966b133b483a9a863796cf79275ed42225f0", "systems": ["rag"]}
+{"case": "X07", "nct_id": "NCT06268665", "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd", "systems": ["filter_only"]}
+{"case": "X07", "nct_id": "NCT06324240", "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963", "systems": ["rag", "filter_only"]}
+{"case": "X07", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["filter_only"]}
+{"case": "X07", "nct_id": "NCT07137416", "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f", "systems": ["rag"]}
+{"case": "X07", "nct_id": "NCT07683754", "content_hash": "3aba74f5f08d5880ed58695132acaf1425febc0bd89eecaa9881242c8b14f170", "systems": ["rag"]}
+{"case": "X08", "nct_id": "NCT02012699", "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b", "systems": ["filter_only"]}
+{"case": "X08", "nct_id": "NCT02918474", "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c", "systems": ["filter_only"]}
+{"case": "X08", "nct_id": "NCT03452774", "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437", "systems": ["rag"]}
+{"case": "X08", "nct_id": "NCT04150042", "content_hash": "bc561bb1cde31a3401669c854e2f2a5eacc9cf1a74d7761a0eee972792182422", "systems": ["rag"]}
+{"case": "X08", "nct_id": "NCT04585750", "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55", "systems": ["rag", "filter_only"]}
+{"case": "X08", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["filter_only"]}
+{"case": "X08", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["filter_only"]}
+{"case": "X08", "nct_id": "NCT05334069", "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c", "systems": ["rag", "filter_only"]}
+{"case": "X08", "nct_id": "NCT05417308", "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c", "systems": ["filter_only"]}
+{"case": "X08", "nct_id": "NCT06268665", "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd", "systems": ["filter_only"]}
+{"case": "X08", "nct_id": "NCT06324240", "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963", "systems": ["filter_only"]}
+{"case": "X08", "nct_id": "NCT06439693", "content_hash": "42844a94edb8a5babab1dfa2289f631a40ada4078752f2112a23f29a13bdfb1a", "systems": ["rag"]}
+{"case": "X08", "nct_id": "NCT06586957", "content_hash": "b0a9686de30bd4056b493e4d476e18e28fdf3913607b5c0406830f62d8023ff6", "systems": ["rag"]}
+{"case": "X08", "nct_id": "NCT06590857", "content_hash": "a539cf76b074f370c5422a6f0e4630958fce504a9f76140ac2593d76a9b86073", "systems": ["rag"]}
+{"case": "X08", "nct_id": "NCT06678269", "content_hash": "b83f5ced2f8d1c92a33bd9c1650ab6d4992572caff3fc0a5cc2b20fe8c259647", "systems": ["rag"]}
+{"case": "X08", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["filter_only"]}
+{"case": "X08", "nct_id": "NCT07053085", "content_hash": "dc58285fd16039caa26e1c335881ba19c5acca3f5153114ba23b273f1e02de2d", "systems": ["rag"]}
+{"case": "X08", "nct_id": "NCT07318805", "content_hash": "02eece7112584261bc78f702e9f5a7f4b945cda712563d2225e08fd0d76c7df6", "systems": ["rag"]}
+{"case": "B01", "nct_id": "NCT00437879", "content_hash": "14b53a5131d9ee1b041b1ceeb9aa23035033fc3ce7c9433596c4e05dd8cc61ad", "systems": ["rag"]}
+{"case": "B01", "nct_id": "NCT00898131", "content_hash": "c3a1d17517f1003d7b3304a4b2346a68c1d531b09899e6329dbaac979fd28fa9", "systems": ["rag"]}
+{"case": "B01", "nct_id": "NCT03150576", "content_hash": "caf92a28c988a08ed6f905463db54b394f177c5ccbf1b6f616a5b66002d664c2", "systems": ["rag"]}
+{"case": "B01", "nct_id": "NCT04428528", "content_hash": "a91b5a889b670c0ef4b91f909d1dd4dbfe9cac67a22e6e54cb643b7d91a0a44e", "systems": ["rag"]}
+{"case": "B01", "nct_id": "NCT04585750", "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55", "systems": ["rag", "filter_only"]}
+{"case": "B01", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["filter_only"]}
+{"case": "B01", "nct_id": "NCT05372640", "content_hash": "8360da2d0a3b4744d09e84ccb13f31fed18d340f870c1e573d5bd7487b832381", "systems": ["filter_only"]}
+{"case": "B01", "nct_id": "NCT05601440", "content_hash": "fd7ea73827cab82452472f029c692f25d76c62d52480af49228a301ee9fb705a", "systems": ["rag"]}
+{"case": "B01", "nct_id": "NCT05603078", "content_hash": "729ca5648f78c4a94213c2d83aa45d435cd9dc91d9fc48112f07fd56d8125b71", "systems": ["rag"]}
+{"case": "B01", "nct_id": "NCT06113016", "content_hash": "979dbbf62901c0f66b09a6586745a000b02c88afbcf212c2ff58a3d64ce5334b", "systems": ["filter_only"]}
+{"case": "B01", "nct_id": "NCT06286267", "content_hash": "dd62c7e7211262a82c6533bffb401265026f2eb971a53f73d9c837575ef6ef02", "systems": ["rag", "filter_only"]}
+{"case": "B01", "nct_id": "NCT06532812", "content_hash": "8264a72e9a5418bbca3a755336116adda25b8ea7f16f0352bde1e5d3e5a99a36", "systems": ["filter_only"]}
+{"case": "B01", "nct_id": "NCT06590857", "content_hash": "a539cf76b074f370c5422a6f0e4630958fce504a9f76140ac2593d76a9b86073", "systems": ["filter_only"]}
+{"case": "B01", "nct_id": "NCT07030569", "content_hash": "a04ed0e0ad4f9df70dd26e971f53159c9dd90ad6771d5b4452df1879b265f92e", "systems": ["filter_only"]}
+{"case": "B01", "nct_id": "NCT07059104", "content_hash": "bdaaa82301b839571759230e0bd51d425eafa1d1c6e957de27384d8c2874b0da", "systems": ["rag", "filter_only"]}
+{"case": "B01", "nct_id": "NCT07443943", "content_hash": "d19fe36cf4c88073a9bdd83f3b2ad9d11232e17d80b67b24b16f2b91aced543b", "systems": ["filter_only"]}
+{"case": "B01", "nct_id": "NCT07447414", "content_hash": "2a119c1b8c5dc9423426cff43db728a7c6edf6ae42ef8ede3f8837eca23adff7", "systems": ["rag"]}
+{"case": "B02", "nct_id": "NCT02012699", "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b", "systems": ["rag", "filter_only"]}
+{"case": "B02", "nct_id": "NCT02918474", "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c", "systems": ["filter_only"]}
+{"case": "B02", "nct_id": "NCT04090567", "content_hash": "29c948bd186bd6d557cc37c51af0eb3f3c1d3ce6d8609937f6086ef7b6fd72cd", "systems": ["filter_only"]}
+{"case": "B02", "nct_id": "NCT04553770", "content_hash": "ad3bf591031ec60c4ad68858f028beb825b7a2b3c760e2af4f48546f5c2b5a29", "systems": ["rag"]}
+{"case": "B02", "nct_id": "NCT04585750", "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55", "systems": ["rag"]}
+{"case": "B02", "nct_id": "NCT04771520", "content_hash": "1e0ca31247f0bf7aed6033d3fc0952ba4841613252feb0236ac77796d0b93c27", "systems": ["filter_only"]}
+{"case": "B02", "nct_id": "NCT04824014", "content_hash": "18509c518c70cc065df038c61903edf796df8dd50b574cb13475c98265044864", "systems": ["rag"]}
+{"case": "B02", "nct_id": "NCT04893109", "content_hash": "d9ae8caeefc0cccc0f34dd838a40929bea0402deb27f0b9bb375bc0cfc009efc", "systems": ["rag"]}
+{"case": "B02", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["filter_only"]}
+{"case": "B02", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["filter_only"]}
+{"case": "B02", "nct_id": "NCT05417308", "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c", "systems": ["filter_only"]}
+{"case": "B02", "nct_id": "NCT05563220", "content_hash": "7f2230d2800e4793e18c3471f716275d6aa95fcf4fc928d45add783395dc645b", "systems": ["rag"]}
+{"case": "B02", "nct_id": "NCT06268665", "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd", "systems": ["filter_only"]}
+{"case": "B02", "nct_id": "NCT06324240", "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963", "systems": ["filter_only"]}
+{"case": "B02", "nct_id": "NCT06590857", "content_hash": "a539cf76b074f370c5422a6f0e4630958fce504a9f76140ac2593d76a9b86073", "systems": ["rag"]}
+{"case": "B02", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["filter_only"]}
+{"case": "B02", "nct_id": "NCT06923527", "content_hash": "9b1e76069cadabca33acf2e438ddb0bc511837a52193eae6090ff57d6aa9ac86", "systems": ["rag"]}
+{"case": "B02", "nct_id": "NCT07262138", "content_hash": "494888876cb42882d0ac7353e3b685c99aa5c6a0483eda4064f880c7340fb071", "systems": ["rag"]}
+{"case": "B02", "nct_id": "NCT07905001", "content_hash": "b14d6d3fcda06178bfcb92f1491561f495691241c9ace6f0dcddddf040a0bac1", "systems": ["rag"]}
+{"case": "B03", "nct_id": "NCT02012699", "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b", "systems": ["filter_only"]}
+{"case": "B03", "nct_id": "NCT03452774", "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437", "systems": ["rag"]}
+{"case": "B03", "nct_id": "NCT04585750", "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55", "systems": ["rag"]}
+{"case": "B03", "nct_id": "NCT04589468", "content_hash": "a176c9d4b696b94e5bcf1d2e10ff95f54fa1fbbc94d1d30d147e889bbb03a4dc", "systems": ["filter_only"]}
+{"case": "B03", "nct_id": "NCT04606446", "content_hash": "47ef9b58bf115414eb2d06e7931ae42e2657e84bc885dc0a160fc768b2f9d649", "systems": ["rag"]}
+{"case": "B03", "nct_id": "NCT04771520", "content_hash": "1e0ca31247f0bf7aed6033d3fc0952ba4841613252feb0236ac77796d0b93c27", "systems": ["rag", "filter_only"]}
+{"case": "B03", "nct_id": "NCT04893109", "content_hash": "d9ae8caeefc0cccc0f34dd838a40929bea0402deb27f0b9bb375bc0cfc009efc", "systems": ["rag"]}
+{"case": "B03", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["rag", "filter_only"]}
+{"case": "B03", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["filter_only"]}
+{"case": "B03", "nct_id": "NCT05334069", "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c", "systems": ["rag", "filter_only"]}
+{"case": "B03", "nct_id": "NCT05898789", "content_hash": "05db2790086d769bb65aaf5850152ebacc57cece462cb83b3a14f236e4841225", "systems": ["filter_only"]}
+{"case": "B03", "nct_id": "NCT06268665", "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd", "systems": ["filter_only"]}
+{"case": "B03", "nct_id": "NCT06324240", "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963", "systems": ["filter_only"]}
+{"case": "B03", "nct_id": "NCT06678269", "content_hash": "b83f5ced2f8d1c92a33bd9c1650ab6d4992572caff3fc0a5cc2b20fe8c259647", "systems": ["rag"]}
+{"case": "B03", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["filter_only"]}
+{"case": "B03", "nct_id": "NCT07137416", "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f", "systems": ["rag"]}
+{"case": "B03", "nct_id": "NCT07191717", "content_hash": "cc835f343a23126be7a90d434e5f88ba5b9f21ac57aa410367b266184a55e9f1", "systems": ["rag"]}
+{"case": "B04", "nct_id": "NCT02012699", "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b", "systems": ["rag", "filter_only"]}
+{"case": "B04", "nct_id": "NCT02918474", "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c", "systems": ["filter_only"]}
+{"case": "B04", "nct_id": "NCT03452774", "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437", "systems": ["rag"]}
+{"case": "B04", "nct_id": "NCT04585750", "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55", "systems": ["rag"]}
+{"case": "B04", "nct_id": "NCT04771520", "content_hash": "1e0ca31247f0bf7aed6033d3fc0952ba4841613252feb0236ac77796d0b93c27", "systems": ["filter_only"]}
+{"case": "B04", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["filter_only"]}
+{"case": "B04", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["filter_only"]}
+{"case": "B04", "nct_id": "NCT05334069", "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c", "systems": ["rag", "filter_only"]}
+{"case": "B04", "nct_id": "NCT05417308", "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c", "systems": ["rag", "filter_only"]}
+{"case": "B04", "nct_id": "NCT05464810", "content_hash": "f58f60d4ea2fa3008f71855aa9c38c6aa3fd2238a3fb80c8057cd212ce4f56a2", "systems": ["rag"]}
+{"case": "B04", "nct_id": "NCT05898789", "content_hash": "05db2790086d769bb65aaf5850152ebacc57cece462cb83b3a14f236e4841225", "systems": ["rag"]}
+{"case": "B04", "nct_id": "NCT06058377", "content_hash": "c1d0736627c256a80ede907ca88246bc88f4601843227e2f7b139554dc3d78fd", "systems": ["rag"]}
+{"case": "B04", "nct_id": "NCT06268665", "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd", "systems": ["filter_only"]}
+{"case": "B04", "nct_id": "NCT06324240", "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963", "systems": ["filter_only"]}
+{"case": "B04", "nct_id": "NCT06590857", "content_hash": "a539cf76b074f370c5422a6f0e4630958fce504a9f76140ac2593d76a9b86073", "systems": ["rag"]}
+{"case": "B04", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["filter_only"]}
+{"case": "B04", "nct_id": "NCT07137416", "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f", "systems": ["rag"]}
+{"case": "B05", "nct_id": "NCT01042379", "content_hash": "006f2d431d696c49015896a210696c3db51457e9110df197f7f18511a291ab75", "systems": ["rag"]}
+{"case": "B05", "nct_id": "NCT02012699", "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b", "systems": ["filter_only"]}
+{"case": "B05", "nct_id": "NCT02918474", "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c", "systems": ["filter_only"]}
+{"case": "B05", "nct_id": "NCT03452774", "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437", "systems": ["rag"]}
+{"case": "B05", "nct_id": "NCT04585750", "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55", "systems": ["rag"]}
+{"case": "B05", "nct_id": "NCT04589468", "content_hash": "a176c9d4b696b94e5bcf1d2e10ff95f54fa1fbbc94d1d30d147e889bbb03a4dc", "systems": ["rag"]}
+{"case": "B05", "nct_id": "NCT04771520", "content_hash": "1e0ca31247f0bf7aed6033d3fc0952ba4841613252feb0236ac77796d0b93c27", "systems": ["filter_only"]}
+{"case": "B05", "nct_id": "NCT04852887", "content_hash": "9cc5929006b0853cf846e98e0082758cae1708865ec455d02b4b6ccb3f70be63", "systems": ["rag"]}
+{"case": "B05", "nct_id": "NCT04893109", "content_hash": "d9ae8caeefc0cccc0f34dd838a40929bea0402deb27f0b9bb375bc0cfc009efc", "systems": ["rag"]}
+{"case": "B05", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["filter_only"]}
+{"case": "B05", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["filter_only"]}
+{"case": "B05", "nct_id": "NCT05334069", "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c", "systems": ["rag", "filter_only"]}
+{"case": "B05", "nct_id": "NCT05417308", "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c", "systems": ["filter_only"]}
+{"case": "B05", "nct_id": "NCT05563220", "content_hash": "7f2230d2800e4793e18c3471f716275d6aa95fcf4fc928d45add783395dc645b", "systems": ["rag"]}
+{"case": "B05", "nct_id": "NCT06268665", "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd", "systems": ["rag", "filter_only"]}
+{"case": "B05", "nct_id": "NCT06324240", "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963", "systems": ["filter_only"]}
+{"case": "B05", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["filter_only"]}
+{"case": "B05", "nct_id": "NCT07905001", "content_hash": "b14d6d3fcda06178bfcb92f1491561f495691241c9ace6f0dcddddf040a0bac1", "systems": ["rag"]}
+{"case": "B06", "nct_id": "NCT02000089", "content_hash": "cc40865a24c8453cecbfcef37cf5263612fd5a784005da5f2aab2cbe4336233f", "systems": ["rag"]}
+{"case": "B06", "nct_id": "NCT02012699", "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b", "systems": ["filter_only"]}
+{"case": "B06", "nct_id": "NCT03452774", "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437", "systems": ["filter_only"]}
+{"case": "B06", "nct_id": "NCT04150042", "content_hash": "bc561bb1cde31a3401669c854e2f2a5eacc9cf1a74d7761a0eee972792182422", "systems": ["rag"]}
+{"case": "B06", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["filter_only"]}
+{"case": "B06", "nct_id": "NCT05216432", "content_hash": "697b670285318338ae70f5bae8bda927ea4f5d4917c56dee14c327dae3a220a7", "systems": ["rag"]}
+{"case": "B06", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["filter_only"]}
+{"case": "B06", "nct_id": "NCT05334069", "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c", "systems": ["filter_only"]}
+{"case": "B06", "nct_id": "NCT05417308", "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c", "systems": ["filter_only"]}
+{"case": "B06", "nct_id": "NCT05417594", "content_hash": "7e4fbbcc44e47ddf4566edf1291f22896f174b32dfa6bbc455bbbd9257d3622e", "systems": ["rag"]}
+{"case": "B06", "nct_id": "NCT05485766", "content_hash": "48e6c5ae1fe9a929af925b763fc86d15fb256547791b305555874668882ca808", "systems": ["rag"]}
+{"case": "B06", "nct_id": "NCT05835739", "content_hash": "d6860535800d45f84db3a4de6a52a133b09c5a8f37e44b3e0b9e63fb9eeccfda", "systems": ["rag"]}
+{"case": "B06", "nct_id": "NCT05983432", "content_hash": "e0b5b511434fd995031f2ec8a7e4fe656d35c0bd5b4c3cdf8a0bf9e1f5dd9d83", "systems": ["rag"]}
+{"case": "B06", "nct_id": "NCT06242470", "content_hash": "330d541ac09863f0e972300cb614516cd00e83b438b450451890eb437f8d1491", "systems": ["filter_only"]}
+{"case": "B06", "nct_id": "NCT06268665", "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd", "systems": ["filter_only"]}
+{"case": "B06", "nct_id": "NCT06324240", "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963", "systems": ["filter_only"]}
+{"case": "B06", "nct_id": "NCT06488378", "content_hash": "ea84234f39f417bb7c2de1d63b64c55c4b4db8f14267e3aafa961e18989f8e6a", "systems": ["rag"]}
+{"case": "B06", "nct_id": "NCT06792721", "content_hash": "9ec18c0a736c46916c0eb6dd56f0d9ac308c7a0f7e0f16534ddea8cf7cf33bec", "systems": ["rag"]}
+{"case": "B06", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["filter_only"]}
+{"case": "B06", "nct_id": "NCT06817694", "content_hash": "4227d3cc620d8c7bef3a4ebf9dc16d947df68b020886db480e2d0913bf871e6e", "systems": ["rag"]}
+{"case": "B07", "nct_id": "NCT02012699", "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b", "systems": ["rag", "filter_only"]}
+{"case": "B07", "nct_id": "NCT02918474", "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c", "systems": ["filter_only"]}
+{"case": "B07", "nct_id": "NCT03452774", "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437", "systems": ["rag"]}
+{"case": "B07", "nct_id": "NCT04771520", "content_hash": "1e0ca31247f0bf7aed6033d3fc0952ba4841613252feb0236ac77796d0b93c27", "systems": ["filter_only"]}
+{"case": "B07", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["filter_only"]}
+{"case": "B07", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["filter_only"]}
+{"case": "B07", "nct_id": "NCT05334069", "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c", "systems": ["rag", "filter_only"]}
+{"case": "B07", "nct_id": "NCT05417308", "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c", "systems": ["rag", "filter_only"]}
+{"case": "B07", "nct_id": "NCT05868226", "content_hash": "23ae9de2e7d5d77e83ee906c36a5966b133b483a9a863796cf79275ed42225f0", "systems": ["rag"]}
+{"case": "B07", "nct_id": "NCT06268665", "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd", "systems": ["rag", "filter_only"]}
+{"case": "B07", "nct_id": "NCT06324240", "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963", "systems": ["filter_only"]}
+{"case": "B07", "nct_id": "NCT06727773", "content_hash": "951fc4e70f5f24b81bec22ecfcfcaf38a96197a62c5956574ae9e497a8462543", "systems": ["rag"]}
+{"case": "B07", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["filter_only"]}
+{"case": "B07", "nct_id": "NCT07137416", "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f", "systems": ["rag"]}
+{"case": "B07", "nct_id": "NCT07174336", "content_hash": "a49b8dfce63b187f3cc6f9c6f35ff5d1df6c526c11286f71d0c0d855970b7523", "systems": ["rag"]}
+{"case": "B07", "nct_id": "NCT07188246", "content_hash": "a921e56cf7bf05d57f2488cc1dd562e9702a3fa88079b842f8efba6a6dc74a99", "systems": ["rag"]}
+{"case": "M01", "nct_id": "NCT00898131", "content_hash": "c3a1d17517f1003d7b3304a4b2346a68c1d531b09899e6329dbaac979fd28fa9", "systems": ["rag"]}
+{"case": "M01", "nct_id": "NCT02012699", "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b", "systems": ["rag", "filter_only"]}
+{"case": "M01", "nct_id": "NCT02918474", "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c", "systems": ["filter_only"]}
+{"case": "M01", "nct_id": "NCT03452774", "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437", "systems": ["rag"]}
+{"case": "M01", "nct_id": "NCT04585750", "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55", "systems": ["rag", "filter_only"]}
+{"case": "M01", "nct_id": "NCT04589468", "content_hash": "a176c9d4b696b94e5bcf1d2e10ff95f54fa1fbbc94d1d30d147e889bbb03a4dc", "systems": ["rag"]}
+{"case": "M01", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["filter_only"]}
+{"case": "M01", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["filter_only"]}
+{"case": "M01", "nct_id": "NCT05334069", "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c", "systems": ["rag", "filter_only"]}
+{"case": "M01", "nct_id": "NCT05417308", "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c", "systems": ["rag", "filter_only"]}
+{"case": "M01", "nct_id": "NCT05868226", "content_hash": "23ae9de2e7d5d77e83ee906c36a5966b133b483a9a863796cf79275ed42225f0", "systems": ["rag"]}
+{"case": "M01", "nct_id": "NCT06242470", "content_hash": "330d541ac09863f0e972300cb614516cd00e83b438b450451890eb437f8d1491", "systems": ["rag"]}
+{"case": "M01", "nct_id": "NCT06268665", "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd", "systems": ["filter_only"]}
+{"case": "M01", "nct_id": "NCT06324240", "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963", "systems": ["filter_only"]}
+{"case": "M01", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["filter_only"]}
+{"case": "M01", "nct_id": "NCT07341503", "content_hash": "ce59145bd4e4322e1354540bc7022021a456a9ea43abe87188003c9e51fb4e59", "systems": ["rag"]}
+{"case": "M02", "nct_id": "NCT02012699", "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b", "systems": ["filter_only"]}
+{"case": "M02", "nct_id": "NCT02918474", "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c", "systems": ["filter_only"]}
+{"case": "M02", "nct_id": "NCT04480203", "content_hash": "281769643ed6c438f95cf7bce95df3bade9fe275c11c54c013d2f90ede5ad059", "systems": ["rag"]}
+{"case": "M02", "nct_id": "NCT04585750", "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55", "systems": ["filter_only"]}
+{"case": "M02", "nct_id": "NCT04589468", "content_hash": "a176c9d4b696b94e5bcf1d2e10ff95f54fa1fbbc94d1d30d147e889bbb03a4dc", "systems": ["rag"]}
+{"case": "M02", "nct_id": "NCT04616300", "content_hash": "353b0560db1c5ed72cb66491a3bce98c7d4dfb09fb542d1b0eb735aeab388a0d", "systems": ["rag"]}
+{"case": "M02", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["rag", "filter_only"]}
+{"case": "M02", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["filter_only"]}
+{"case": "M02", "nct_id": "NCT05334069", "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c", "systems": ["rag", "filter_only"]}
+{"case": "M02", "nct_id": "NCT05417308", "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c", "systems": ["filter_only"]}
+{"case": "M02", "nct_id": "NCT06268665", "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd", "systems": ["rag", "filter_only"]}
+{"case": "M02", "nct_id": "NCT06324240", "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963", "systems": ["rag", "filter_only"]}
+{"case": "M02", "nct_id": "NCT06658912", "content_hash": "70f42621203edd6d7d0537b45e3bcce96d9c20d40313235b4de2c9061a40dd09", "systems": ["rag"]}
+{"case": "M02", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["rag", "filter_only"]}
+{"case": "M02", "nct_id": "NCT07757763", "content_hash": "777f5566a2fc528003b385d8281ea139e68ea4b1270b25b4200eff5fdf185e42", "systems": ["rag"]}
+{"case": "M03", "nct_id": "NCT03740256", "content_hash": "1c95c3e777ef8a4cd5eedc39699dbcf2561c8e14e3c7458e8a1df97981555739", "systems": ["rag"]}
+{"case": "M03", "nct_id": "NCT04281641", "content_hash": "0b090c52760c510e20f925b24282570d676d553896b524b0a34a7349424ccd44", "systems": ["rag"]}
+{"case": "M03", "nct_id": "NCT04585750", "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55", "systems": ["filter_only"]}
+{"case": "M03", "nct_id": "NCT05868226", "content_hash": "23ae9de2e7d5d77e83ee906c36a5966b133b483a9a863796cf79275ed42225f0", "systems": ["filter_only"]}
+{"case": "M03", "nct_id": "NCT05872295", "content_hash": "80a74f86a006e44227e5c71dca3c1b544a0235697eb34033b2fd48464851ef3f", "systems": ["rag"]}
+{"case": "M03", "nct_id": "NCT05883852", "content_hash": "8e4cbe00950c620e1caa3f2856de2b0b7d4d2644d9147a1afa03cfecfec87db9", "systems": ["rag", "filter_only"]}
+{"case": "M03", "nct_id": "NCT06016387", "content_hash": "c980ec99ca5e22febaa8ef59d6840621c857fbe89b204cda3f8a2e194f681bf9", "systems": ["filter_only"]}
+{"case": "M03", "nct_id": "NCT06253871", "content_hash": "f10e150d37b6471323d033710fd56a863167e1e94608f01c56431e8163778259", "systems": ["rag", "filter_only"]}
+{"case": "M03", "nct_id": "NCT06708910", "content_hash": "71af4b20411ae225d613518770cf8d715a8b932f0750b1b6915fbbbfd9b5ce11", "systems": ["rag"]}
+{"case": "M03", "nct_id": "NCT06722599", "content_hash": "5a3e365d27bce83bc2ce853710c57f0713c0d82d2a7143e0a885ae915298f5eb", "systems": ["rag"]}
+{"case": "M03", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["filter_only"]}
+{"case": "M03", "nct_id": "NCT07030569", "content_hash": "a04ed0e0ad4f9df70dd26e971f53159c9dd90ad6771d5b4452df1879b265f92e", "systems": ["filter_only"]}
+{"case": "M03", "nct_id": "NCT07137416", "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f", "systems": ["rag", "filter_only"]}
+{"case": "M03", "nct_id": "NCT07358182", "content_hash": "3910d7aad9ff127ff4d2b4cf9875325bba12e98db5ff5ba9f3c06b5993685050", "systems": ["filter_only"]}
+{"case": "M03", "nct_id": "NCT07402473", "content_hash": "80be0352824939e151a450cb4267912f83f686dc07724b952645953798ce5422", "systems": ["rag"]}
+{"case": "M03", "nct_id": "NCT07726342", "content_hash": "4fb5a9984c711aaa609ca1ea9aa7904286637db9f6ea84f39d322d6f94656a1a", "systems": ["rag"]}
+{"case": "M03", "nct_id": "NCT07977736", "content_hash": "57b08063fd303d0b9051c8c37cb94ca644adfa135c7ee811be198d059812aa3b", "systems": ["filter_only"]}
+{"case": "M04", "nct_id": "NCT02012699", "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b", "systems": ["filter_only"]}
+{"case": "M04", "nct_id": "NCT02918474", "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c", "systems": ["rag", "filter_only"]}
+{"case": "M04", "nct_id": "NCT02945579", "content_hash": "6def7c515d0d35c0b61f786cf7091403da7ff35f849ba2609647fcc8f610fb07", "systems": ["rag"]}
+{"case": "M04", "nct_id": "NCT03452774", "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437", "systems": ["rag"]}
+{"case": "M04", "nct_id": "NCT04090567", "content_hash": "29c948bd186bd6d557cc37c51af0eb3f3c1d3ce6d8609937f6086ef7b6fd72cd", "systems": ["rag"]}
+{"case": "M04", "nct_id": "NCT04585750", "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55", "systems": ["rag", "filter_only"]}
+{"case": "M04", "nct_id": "NCT04589468", "content_hash": "a176c9d4b696b94e5bcf1d2e10ff95f54fa1fbbc94d1d30d147e889bbb03a4dc", "systems": ["rag"]}
+{"case": "M04", "nct_id": "NCT05020860", "content_hash": "402a6a9d23bcaa711f5b4c5f390d37420631129a4917a4d2b7ce4eb84591c0b1", "systems": ["rag"]}
+{"case": "M04", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["rag", "filter_only"]}
+{"case": "M04", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["filter_only"]}
+{"case": "M04", "nct_id": "NCT05334069", "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c", "systems": ["rag", "filter_only"]}
+{"case": "M04", "nct_id": "NCT05417308", "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c", "systems": ["filter_only"]}
+{"case": "M04", "nct_id": "NCT06268665", "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd", "systems": ["filter_only"]}
+{"case": "M04", "nct_id": "NCT06324240", "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963", "systems": ["rag", "filter_only"]}
+{"case": "M04", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["filter_only"]}
+{"case": "L01", "nct_id": "NCT02012699", "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b", "systems": ["filter_only"]}
+{"case": "L01", "nct_id": "NCT02918474", "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c", "systems": ["filter_only"]}
+{"case": "L01", "nct_id": "NCT04585750", "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55", "systems": ["rag"]}
+{"case": "L01", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["filter_only"]}
+{"case": "L01", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["filter_only"]}
+{"case": "L01", "nct_id": "NCT05334069", "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c", "systems": ["filter_only"]}
+{"case": "L01", "nct_id": "NCT05417308", "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c", "systems": ["filter_only"]}
+{"case": "L01", "nct_id": "NCT05530057", "content_hash": "23a77b916837c0fd9090e02bc96312cad1f8c476de752987c93af5ed3e7ec4af", "systems": ["rag"]}
+{"case": "L01", "nct_id": "NCT05579366", "content_hash": "bd63528f5c7b19528cbcfbcc343f1dd98b8a126a22fda1c1b5335537ce7be48e", "systems": ["rag"]}
+{"case": "L01", "nct_id": "NCT05950945", "content_hash": "fedbe19f0053c3ca9d35f4e94be6b860758a970edcc97c078fe7bac67b1ea395", "systems": ["rag"]}
+{"case": "L01", "nct_id": "NCT06268665", "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd", "systems": ["filter_only"]}
+{"case": "L01", "nct_id": "NCT06324240", "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963", "systems": ["filter_only"]}
+{"case": "L01", "nct_id": "NCT06435429", "content_hash": "7b5007801a3ccc242fb05037f54607b79157fe0a229ea4e79f4713f2f98355ce", "systems": ["rag"]}
+{"case": "L01", "nct_id": "NCT06586957", "content_hash": "b0a9686de30bd4056b493e4d476e18e28fdf3913607b5c0406830f62d8023ff6", "systems": ["rag"]}
+{"case": "L01", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["filter_only"]}
+{"case": "L01", "nct_id": "NCT07008976", "content_hash": "8546b19a14e5f3d23baa7344b07287177c9246e96ba78885b460fd80833f4480", "systems": ["rag"]}
+{"case": "L01", "nct_id": "NCT07137416", "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f", "systems": ["rag", "filter_only"]}
+{"case": "L01", "nct_id": "NCT07377643", "content_hash": "66bd30f6808f3c9e3ffad5f1d928351c1a051f9b2d651a1485914e606a7cb7c2", "systems": ["rag"]}
+{"case": "L01", "nct_id": "NCT07413939", "content_hash": "d894db9d671525a5f995bc857703dbe2a02bb9cbda1f84f1c0c520749f40fd84", "systems": ["rag"]}
+{"case": "L02", "nct_id": "NCT02012699", "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b", "systems": ["filter_only"]}
+{"case": "L02", "nct_id": "NCT02918474", "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c", "systems": ["filter_only"]}
+{"case": "L02", "nct_id": "NCT02945579", "content_hash": "6def7c515d0d35c0b61f786cf7091403da7ff35f849ba2609647fcc8f610fb07", "systems": ["rag"]}
+{"case": "L02", "nct_id": "NCT04722978", "content_hash": "5638c7aeed889f74d7bf5377b93a6f675a7afc12d699fbe4bca6cfce8e9a3131", "systems": ["rag"]}
+{"case": "L02", "nct_id": "NCT04771520", "content_hash": "1e0ca31247f0bf7aed6033d3fc0952ba4841613252feb0236ac77796d0b93c27", "systems": ["filter_only"]}
+{"case": "L02", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["filter_only"]}
+{"case": "L02", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["filter_only"]}
+{"case": "L02", "nct_id": "NCT05334069", "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c", "systems": ["filter_only"]}
+{"case": "L02", "nct_id": "NCT05417308", "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c", "systems": ["filter_only"]}
+{"case": "L02", "nct_id": "NCT05812807", "content_hash": "de079e3a63eec63bf708c59057db228d7a96b1902fd1c662f2410bf35ddb82f9", "systems": ["rag"]}
+{"case": "L02", "nct_id": "NCT05929768", "content_hash": "1793c2cac42d07a2a871fca20b86b84fc4a048c68eb958395133c1fb29ab0897", "systems": ["rag"]}
+{"case": "L02", "nct_id": "NCT05981001", "content_hash": "25911fac8fcf15ff25c345390124da496fb6b1ce60092927ac6ced96b3fac164", "systems": ["rag"]}
+{"case": "L02", "nct_id": "NCT06268665", "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd", "systems": ["filter_only"]}
+{"case": "L02", "nct_id": "NCT06324240", "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963", "systems": ["filter_only"]}
+{"case": "L02", "nct_id": "NCT06387628", "content_hash": "27fab7485a26183f068e054c92dce78e767e5f0788f81c5a9a4a1fc753512aef", "systems": ["rag"]}
+{"case": "L02", "nct_id": "NCT06692725", "content_hash": "d978be0f3fa1c73b18c15a7b1fa506a0c372669185dbb83eb5c7d140833a157b", "systems": ["rag"]}
+{"case": "L02", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["filter_only"]}
+{"case": "L02", "nct_id": "NCT06878625", "content_hash": "43f70a6e650c707d67e7c97bd770df3396539a0a85a6f176bbb85ce75f2699e7", "systems": ["rag"]}
+{"case": "L02", "nct_id": "NCT07137416", "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f", "systems": ["rag"]}
+{"case": "L02", "nct_id": "NCT07188246", "content_hash": "a921e56cf7bf05d57f2488cc1dd562e9702a3fa88079b842f8efba6a6dc74a99", "systems": ["rag"]}
+{"case": "L03", "nct_id": "NCT02012699", "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b", "systems": ["filter_only"]}
+{"case": "L03", "nct_id": "NCT02918474", "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c", "systems": ["filter_only"]}
+{"case": "L03", "nct_id": "NCT04585750", "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55", "systems": ["rag", "filter_only"]}
+{"case": "L03", "nct_id": "NCT04660435", "content_hash": "86a908206e440537333a9f5cf8bbbf217b5c178ac821c16e132ac6825450da1e", "systems": ["rag"]}
+{"case": "L03", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["filter_only"]}
+{"case": "L03", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["filter_only"]}
+{"case": "L03", "nct_id": "NCT05334069", "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c", "systems": ["filter_only"]}
+{"case": "L03", "nct_id": "NCT05417308", "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c", "systems": ["filter_only"]}
+{"case": "L03", "nct_id": "NCT06120283", "content_hash": "89714842129ee50733c1c3831153c9abc08e75872dbb1490c2c4cd47ace32a80", "systems": ["rag"]}
+{"case": "L03", "nct_id": "NCT06172478", "content_hash": "1c6620e958497158c184a2ffa56be1589ec6fa546320a11f65b973fefdc9b35e", "systems": ["rag"]}
+{"case": "L03", "nct_id": "NCT06207734", "content_hash": "51d556fec29dfe94dbd0a70c6ec92213203dd144e51d15c693f56d854184edeb", "systems": ["rag"]}
+{"case": "L03", "nct_id": "NCT06242470", "content_hash": "330d541ac09863f0e972300cb614516cd00e83b438b450451890eb437f8d1491", "systems": ["rag"]}
+{"case": "L03", "nct_id": "NCT06268665", "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd", "systems": ["filter_only"]}
+{"case": "L03", "nct_id": "NCT06324240", "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963", "systems": ["filter_only"]}
+{"case": "L03", "nct_id": "NCT06790693", "content_hash": "60ad0d4c58d699574a0217172d78e798e4bdbd5444282ecb4d7f94c9243f24bf", "systems": ["rag"]}
+{"case": "L03", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["rag", "filter_only"]}
+{"case": "L03", "nct_id": "NCT07060807", "content_hash": "452c73e1e66bb3243f8a5ff3ce0a90c1ce46d47de1ccdb500776755f86950770", "systems": ["rag"]}
+{"case": "L03", "nct_id": "NCT07062965", "content_hash": "de5c0fb2de7b5109f2c318e438271158b0eeac7f0977158cd3ece3b959387d5f", "systems": ["rag"]}
+{"case": "L04", "nct_id": "NCT02012699", "content_hash": "62cd6c430dea2e21fd6ad209883cfd4c5a2dede10a8c9160870d6959f7b76a2b", "systems": ["filter_only"]}
+{"case": "L04", "nct_id": "NCT02918474", "content_hash": "764a8a01c279c19eb100cc5ac0385b52739982cca458542eaec09438103ab10c", "systems": ["filter_only"]}
+{"case": "L04", "nct_id": "NCT03452774", "content_hash": "82c88495b2ba9897bf91980072af694a14a67d07e2b20fc225aa82251717a437", "systems": ["rag"]}
+{"case": "L04", "nct_id": "NCT04585750", "content_hash": "ca3333f166a0a1364ed2f9bc38fe7a39235f6e1ca590c11bf330be294c282f55", "systems": ["rag", "filter_only"]}
+{"case": "L04", "nct_id": "NCT05092373", "content_hash": "5746e96243044a890f261aa03bbd0a2da0150314e5b8d37ece12efecb4dbad78", "systems": ["filter_only"]}
+{"case": "L04", "nct_id": "NCT05269381", "content_hash": "5ce63da8c0b19035303f2736457f6a5fb6780d32f6b67aadc34f17460c900abb", "systems": ["filter_only"]}
+{"case": "L04", "nct_id": "NCT05334069", "content_hash": "cb5786fd591b9a81b8300f2e572ec1bbe23b67757b59c7aa5b0b02d57037135c", "systems": ["rag", "filter_only"]}
+{"case": "L04", "nct_id": "NCT05417308", "content_hash": "1d8183dec55581e7717f8bffcd0dd464980ccf90739d4222467503aa8c23c17c", "systems": ["filter_only"]}
+{"case": "L04", "nct_id": "NCT06242470", "content_hash": "330d541ac09863f0e972300cb614516cd00e83b438b450451890eb437f8d1491", "systems": ["rag"]}
+{"case": "L04", "nct_id": "NCT06268665", "content_hash": "71c2417ef9eb83d5d40ed39d8a239295bb2be9e5f730a34e01fe1b7797af74fd", "systems": ["filter_only"]}
+{"case": "L04", "nct_id": "NCT06324240", "content_hash": "6f9ffd592d7c220aca28e081a7af6ee2ef27455ae109ade2482007f39f1ef963", "systems": ["filter_only"]}
+{"case": "L04", "nct_id": "NCT06762977", "content_hash": "64aa853a1615f2b33147761222358637a05be1207fa46ed4a6282ee5034bbc61", "systems": ["rag"]}
+{"case": "L04", "nct_id": "NCT06805812", "content_hash": "79a05ba6cabb6449ce49e517c103b784e288be486c0b67fec0e56bfb68f29a82", "systems": ["rag", "filter_only"]}
+{"case": "L04", "nct_id": "NCT06907095", "content_hash": "e8daea0ababb2663b66170748a380f3ee3c56204027e47abb7da41394d71fd12", "systems": ["rag"]}
+{"case": "L04", "nct_id": "NCT07030569", "content_hash": "a04ed0e0ad4f9df70dd26e971f53159c9dd90ad6771d5b4452df1879b265f92e", "systems": ["rag"]}
+{"case": "L04", "nct_id": "NCT07137416", "content_hash": "ede3e1adb1ea78553d5a7d79459439fe63011835326bc4a3bd02f3eb9361904f", "systems": ["rag"]}
+{"case": "L04", "nct_id": "NCT07748598", "content_hash": "9f25ccc8820b83271c837e58c8da5d2dd13e8a3df31db289ef13bcf6e3f4a768", "systems": ["rag"]}

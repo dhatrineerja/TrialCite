@@ -153,6 +153,13 @@ def test_filters_drop_closed_wrong_sex_and_age(loaded: psycopg.Connection[Any]) 
     assert allowed["NCT00000002"] == pytest.approx(1370, rel=0.05)  # Chicago to Boston
 
 
+def test_status_filter_can_be_turned_off(loaded: psycopg.Connection[Any]) -> None:
+    every = dbr.filtered_trials(loaded, "breast cancer", 58, "FEMALE", None, statuses=None)
+    assert set(every) == {"NCT00000001", "NCT00000002", "NCT00000004", "NCT00000005"}
+    closed = dbr.filtered_trials(loaded, "breast cancer", None, None, None, ("COMPLETED",))
+    assert set(closed) == {"NCT00000004"}
+
+
 def test_geocode_city_uses_site_coordinates(loaded: psycopg.Connection[Any]) -> None:
     place = dbr.geocode_city(loaded, "chicago", None, "United States")
     assert place is not None and place.region == "Illinois"

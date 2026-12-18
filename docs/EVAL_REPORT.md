@@ -1,0 +1,152 @@
+# TrialCite evaluation report
+
+**Version:** draft 1 (Stage 3), 18 December 2026. Numbers will change as the remaining runs finish; every figure names its results file.
+
+**What this is not:** clinical validation. The cases are invented, the labels come from one labeller (so far), and the benchmark is a research test set.
+
+## 1. Summary so far
+
+| | Filter-only baseline | Fixed RAG (v0.2-rag) |
+|---|---|---|
+| Own set, NDCG@10 | 0.499 | **0.633** |
+| Own set, P@10 (eligible) | 0.363 | **0.441** |
+| Own set, pooled recall@10 | 0.566 | **0.681** |
+| Own set, excluded trials in top 10 | **0.090** | 0.176 |
+| LLM calls per case (search only) | 0 | 1 |
+| Latency per case, p50 / p95 | 8.8 s / 12.9 s | 5.9 s / 7.6 s |
+| TREC 2021 (dev), 2022 (test) | pending | pending |
+| Per-rule verdicts: error when answering, citation faithfulness | n/a | 0.288, 0.790 (Section 7) |
+| Excluded trials flagged as conflict | n/a | 13 of 27 (0.48) |
+
+RAG finds more of the eligible trials and ranks them higher. It also brings more trials that the patient is clearly ruled out of: about 1.8 of its top 10 per case, against 0.9 for the baseline. That is the price of matching on meaning: those trials are about the right disease, which is why the per-rule check that follows search exists. Section 7 measures how well that check catches them.
+
+## 2. Sets
+
+| Set | Purpose | Size | Status |
+|---|---|---|---|
+| Own set v1 (`eval/datasets/own_v1/cases.jsonl`) | Realistic queries to the live product | 41 fictional cases: 10 easy, 8 synonym, 8 trap, 7 borderline, 4 missing details, 4 location | Frozen |
+| TREC Clinical Trials 2021 | Dev set (tuning allowed) | 75 topics, 35,832 judgements | Index built (375,580 trials); runs in progress (Section 6) |
+| TREC Clinical Trials 2022 | Held-out test (final numbers only) | 50 topics, 35,394 judgements | Same index |
+
+## 3. Systems
+
+- **Filter-only baseline** (`eval/runners/baseline.py`): pattern rules pull age and sex from the text, the age and sex limits filter trials, then keyword search on the raw text ranks them. No LLM. No distance ranking.
+- **Fixed RAG** (tag `v0.2-rag`, ADR-0003 to ADR-0005): an LLM reads the description into fields; age and sex filter; keyword, vector and distance ranks are fused (RRF). Per-rule verdicts are a separate step, run on a sample here (Section 7) to save quota.
+
+Both own-set runs used the live index (2,453 recruiting breast cancer trials) on 18 Dec 2026, from commit `0de674a` plus the uncommitted Stage 3 runners.
+
+## 4. Labels
+
+- **Pool:** the union of each system's top 10 for every case: 702 (case, trial) pairs, 159 distinct trials. 118 pairs were found by both systems, 292 by each alone.
+- **Grades** (`eval/labels/GUIDE.md`): 2 = eligible as far as the text shows; 1 = a rule clearly rules the patient out; 0 = not relevant. Result: 270 eligible, 89 excluded, 343 not relevant.
+- **Labeller:** Claude Opus 5.5 (`eval/labels/own_v1/trials.jsonl`), reading the full eligibility text of each trial. Uncertain grades carry a note, and the guide says to take the lower grade when unsure.
+- **Check:** the owner is grading a random 10% (70 pairs, `eval/labels/own_v1/blind_sheet.csv`) without seeing these labels. Agreement (Cohen's kappa) will be reported here. Until then, **the labels come from one labeller and are unchecked.** The labeller is a language model, not a clinician.
+- Labels carry the trial's content hash, so a label goes stale if the trial text changes. None of the scored hits were stale.
+
+## 5. Own set: retrieval
+
+Scored with `python -m eval.runners.score` (file `eval/results/own_v1-scores-2026-12-18.json`). The NDCG, P@10 and recall figures match `ir_measures` to three decimals.
+
+| Group (cases) | System | P@10 | NDCG@10 | Recall@10 (pooled) | Excluded@10 |
+|---|---|---|---|---|---|
+| All (41) | Filter-only | 0.363 | 0.499 | 0.566 | 0.090 |
+| | RAG | 0.441 | 0.633 | 0.681 | 0.176 |
+| Easy (10) | Filter-only | 0.340 | 0.471 | 0.581 | 0.080 |
+| | RAG | 0.420 | 0.634 | 0.702 | 0.160 |
+| Synonym (8) | Filter-only | 0.325 | 0.455 | 0.438 | 0.075 |
+| | RAG | 0.475 | 0.644 | 0.734 | 0.163 |
+| Trap (8) | Filter-only | 0.300 | 0.541 | 0.618 | 0.225 |
+| | RAG | 0.350 | 0.634 | 0.649 | 0.350 |
+| Borderline (7) | Filter-only | 0.243 | 0.373 | 0.619 | 0.043 |
+| | RAG | 0.271 | 0.459 | 0.669 | 0.129 |
+| Missing details (4) | Filter-only | 0.800 | 0.805 | 0.632 | 0.000 |
+| | RAG | 0.875 | 0.891 | 0.676 | 0.025 |
+| Location (4) | Filter-only | 0.400 | 0.491 | 0.525 | 0.050 |
+| | RAG | 0.475 | 0.650 | 0.608 | 0.125 |
+
+How to read it:
+
+- **Pooled recall** counts only the eligible trials that one of these two systems found. A trial neither found is not in the pool, so real recall is lower. It is a fair comparison between the two systems, not an absolute figure.
+- **Synonyms** are where RAG gains most (recall 0.438 → 0.734): the baseline's keywords miss "TNBC" for "triple negative" and similar wording.
+- **Traps** have the most excluded trials in the top 10 for both systems: the patient has the right disease but a rule rules them out (pregnancy, heart failure, active hepatitis B, ECOG 3). Search can't see those rules, and isn't meant to. The verdict step is.
+- **Missing details** score high because a case that says only "breast cancer" leaves almost every breast cancer trial possible.
+- Only the top 10 was kept for each case, so recall@50 can't be computed on the own set yet.
+
+### Parser (RAG only)
+
+Fields read correctly from the 41 descriptions: age 100%, sex 95.1%, city 100%, missing-detail flags 97.6%. The two sex misses:
+
+- **B05:** a transgender man on testosterone was read as "male", which filters out women-only trials that may still apply. The safe reading is to leave sex open and let the rules decide.
+- **M02:** "my mom" left sex empty instead of female. This is harmless, because no filter applied.
+
+## 6. TREC benchmark
+
+**Status: index built; embedding and baseline runs in progress.** Per ADR-0010 (option A), the full 27 April 2021 snapshot is loaded into a local Postgres (`bench_2021`), with the same parser, rule splitter and embedding model as the live index: **375,580 trials** (the expected count), 0 parse failures, 4,960,463 rules, and every judged trial from both years present (DATA.md Section 15).
+
+The recruiting and location filters are off; the age and sex limits stay on. Runner: `python -m eval.benchmark.run --year 2021|2022 --system keyword|rag`. It scores with `ir_measures`: NDCG@10, P@10 and recall@10/50/100 with eligible as relevant, then P@10 and recall@50 with eligible or excluded as relevant, plus Judged@10. Results files record `index: bench_2021`, the design option, the filters that were off, and the split. 2021 is the dev split; 2022 is run once for final numbers.
+
+The keyword baseline uses each whole topic (a paragraph of free text) as its query, so it takes ~265 s per topic at this size (DATA.md Section 15). It runs overnight; RAG follows once the index is embedded.
+
+## 7. Per-rule verdicts
+
+**Sample.** 3 trials at random from each case's RAG top 5 (123 pairs, 53 distinct trials, seed 20261218), judged by the live verdict step (`eval/results/own_v1-verdicts.jsonl`). Labelling every rule of all 123 pairs was too much for one labeller, so, as the guide allows, a seeded random **half** was labelled: 62 pairs, 2,183 rules (`eval/labels/own_v1/rule_sample.txt`, `rules.jsonl`). Groq's free tier rate-limited the run, so the verdicts come from a mix of models in the fallback chain: gpt-oss-120b 53 pairs, gpt-oss-20b 48, qwen3.8-27b 22. Results are for that mix, not one model. Scores: `eval/results/own_v1-rule-scores.json`.
+
+**Per rule** (labels: Claude, GUIDE.md Section 4; the owner's blind check is still to come):
+
+| | After citation check (what users see) | Model's raw claim |
+|---|---|---|
+| Accuracy (all rules) | 0.835 | 0.831 |
+| Abstention (said unknown) | 0.893 | 0.845 |
+| Rules answered met / not met | 233 | 338 |
+| Error when answering | **0.288** | 0.376 |
+| Citation faithfulness (quotes support the verdict) | 0.790 (of 233) | n/a |
+
+| Section | Rules | Accuracy | Abstention | Error when answering |
+|---|---|---|---|---|
+| Inclusion | 1,458 | 0.787 | 0.860 | 0.260 (of 204) |
+| Exclusion | 725 | 0.931 | 0.960 | 0.483 (of 29) |
+
+Verdict against label (after the check):
+
+| Verdict ↓ / label → | met | not met | unknown |
+|---|---|---|---|
+| met | 105 | 2 | 25 |
+| not met | 7 | 61 | 33 |
+| unknown | 65 | 228 | 1,657 |
+
+What this says:
+
+- **The citation check earns its place.** It turns 105 raw answers into "unknown", and the error rate on what is left falls from 0.38 to 0.29, while overall accuracy is unchanged.
+- **Direct contradictions are rare; overreach is the main error.** Only 9 answers say the opposite of the label (met vs not met). Most wrong answers (58 of 67) claim met or not met where the case text doesn't settle the rule: for example "already had chemo" read as "recommended chemotherapy", or "triple negative" read as "ER/PR 10% or less".
+- **It misses most clear failures.** Of 291 rules the patient clearly fails, the verdict step names 61 (0.21); the rest it leaves unknown. Many are sub-rules of a cohort or option list, or rules decided by "without cancer". Missing a failure costs less than inventing one, since unknown never hides a trial, but it explains the next point.
+- **Some errors are negation slips.** In one trial, "must **not** have metastatic disease" and "must **not** have had previous surgery" were judged not met for a stage II patient before surgery: the quotes were right, the conclusion inverted. The citation check cannot catch this, because it checks that the quotes exist, not what follows from them.
+- **Exclusion rules are rarely answered** (29 of 725), and when they are, about half are wrong. Most of those answers quote the cancer under study as "another malignancy" or "prior history of breast cancer".
+
+**Per trial** (all 123 pairs, against the trial grades of Section 4):
+
+| Trial grade | Flagged "conflict" | "Possible match" |
+|---|---|---|
+| 2, eligible | 7 | 41 |
+| 1, excluded | 13 | 14 |
+| 0, not relevant | 25 | 23 |
+
+The verdict step flags 13 of 27 excluded trials (0.48) as a conflict, and wrongly flags 7 of 48 eligible ones (0.15). So it catches about half of the trap trials that search lets through (Section 5), the gap that later stages target: structured rule fields checked by filters (Stage 4) and the reranker and limited agent (Stage 5).
+
+## 8. Cost and latency
+
+| | Filter-only | RAG search |
+|---|---|---|
+| LLM calls (41 cases) | 0 | 41, none cached |
+| Models | none | `gpt-oss-120b` (Groq), with `gpt-oss-20b` as fallback |
+| Tokens | 0 | 15,755 in, 7,291 out (about 384 in, 178 out per case) |
+| Money | 0 | 0 (free tier) |
+| Latency p50 / p95 | 8.8 s / 12.9 s | 5.9 s / 7.6 s |
+
+The figures cover search only; the per-rule step adds one call per trial shown. The baseline is slower than RAG because a raw description becomes a long OR query, the same issue as in Section 6. Latency was measured from the owner's machine against the Neon database.
+
+## 9. Limits
+
+- 41 cases, one disease area. Category figures rest on 4 to 10 cases each.
+- One labeller so far, a language model; the blind check is pending.
+- Pool depth 10 from two systems: recall is relative to the pool.
+- Single run: no repeated runs for variance yet (PLAN 6.4).
