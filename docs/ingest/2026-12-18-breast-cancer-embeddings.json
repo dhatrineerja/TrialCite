@@ -1,0 +1,16 @@
+{
+  "area": "breast cancer",
+  "model": "BAAI/bge-small-en-v1.5",
+  "trials_embedded": 2453,
+  "chunks_written": 4051,
+  "seconds": 811.3,
+  "storage": {
+    "chunks": 4051,
+    "trials": 2453,
+    "chunks_per_trial": 1.65,
+    "table_total_bytes": 11214848,
+    "vector_bytes": 6239980,
+    "text_bytes": 3442904,
+    "bytes_per_trial": 4572
+  }
+}

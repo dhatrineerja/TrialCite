@@ -12,7 +12,7 @@ from ingest.parse import Trial
 
 UpsertResult = Literal["new", "changed", "unchanged"]
 
-TABLES = ("trials", "trial_areas", "locations", "rules", "ingest_runs")
+TABLES = ("trials", "trial_areas", "locations", "rules", "ingest_runs", "trial_chunks")
 
 
 def connect(url: str) -> psycopg.Connection[Any]:
@@ -25,8 +25,11 @@ def apply_schema(conn: psycopg.Connection[Any]) -> None:
         row = conn.execute("SELECT version FROM schema_info").fetchone()
         if row is None:
             conn.execute("INSERT INTO schema_info (version) VALUES (%s)", (SCHEMA_VERSION,))
-        elif row[0] != SCHEMA_VERSION:
+        elif row[0] > SCHEMA_VERSION:
             raise RuntimeError(f"database schema is v{row[0]}, code expects v{SCHEMA_VERSION}")
+        elif row[0] < SCHEMA_VERSION:
+            # Every change so far only adds tables (CREATE ... IF NOT EXISTS above).
+            conn.execute("UPDATE schema_info SET version = %s", (SCHEMA_VERSION,))
 
 
 def upsert_trial(

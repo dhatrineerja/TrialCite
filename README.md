@@ -10,7 +10,7 @@ Describe a fictional patient and get a shortlist of recruiting clinical trials. 
 
 ## Status
 
-🚧 **Stage 1 (data ingestion) complete, 18 Dec 2026** ([checkpoint](docs/checkpoints/stage-1.md)): 2,453 recruiting breast cancer trials split into 48,083 rules with exact offsets. Next: Stage 2, the first matching pipeline. No app yet. See the [build plan](docs/PLAN.md) for stages, checkpoints and how each result will be backed by evidence.
+🚧 **Stage 2 (first matching pipeline) built, 18 Dec 2026** ([checkpoint](docs/checkpoints/stage-2.md)): a command-line demo takes a fictional patient description and returns ranked recruiting breast cancer trials, with every met or not met call quoting both the trial rule and the patient description. Next: Stage 3, measuring it. No app yet. See the [build plan](docs/PLAN.md) for stages, checkpoints and how each result will be backed by evidence.
 
 | Document | What it covers |
 |---|---|

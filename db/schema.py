@@ -1,10 +1,10 @@
 """Database schema. Applying it is idempotent (CREATE ... IF NOT EXISTS).
 
-Vectors are added in Stage 2; the pgvector extension is enabled now so the
-database is ready for them.
+Version 1 (Stage 1): trials, areas, sites, rules, runs.
+Version 2 (Stage 2): trial_chunks with pgvector embeddings.
 """
 
-SCHEMA_VERSION = 1
+SCHEMA_VERSION = 2  # 2: trial_chunks (Stage 2)
 
 SCHEMA = """
 CREATE EXTENSION IF NOT EXISTS vector;
@@ -90,5 +90,17 @@ CREATE TABLE IF NOT EXISTS ingest_runs (
     n_changed      integer,
     n_unchanged    integer,
     n_not_seen     integer
+);
+
+-- Stage 2: text chunks of each trial with their embeddings (ADR-0003).
+-- Only titles, conditions and inclusion rules are embedded, never exclusion rules.
+CREATE TABLE IF NOT EXISTS trial_chunks (
+    nct_id      text NOT NULL REFERENCES trials (nct_id) ON DELETE CASCADE,
+    chunk_idx   integer NOT NULL,
+    text        text NOT NULL,
+    embedding   vector(384) NOT NULL,
+    model       text NOT NULL,
+    source_hash text NOT NULL,  -- trials.content_hash the chunk was built from
+    PRIMARY KEY (nct_id, chunk_idx)
 );
 """

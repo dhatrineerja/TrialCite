@@ -315,7 +315,7 @@ The MedCPT model cards add: outputs are "not intended for direct diagnostic use 
 | Trial sites | 30,054 (contact details dropped) |
 | Trials with no rules | 0 |
 | Rules whose offsets don't match the stored text | 0 |
-| Load time | 67 s for a first load from India to US East (batches of 200 trials) |
+| Load time | 67 s for a first load from the owner's machine to US East (batches of 200 trials) |
 | Re-run | 40 s; all 2,453 unchanged, nothing rewritten, none missing (idempotent) |
 
 **Storage (measured after run 1):**
@@ -345,6 +345,29 @@ The tables grow by a few MB on each re-run (51.0 MB after run 2), because Postgr
 **Not stored, by design:** contact names, emails and phone numbers (`centralContacts`, `overallOfficials`, each site's `contacts`). Checked after loading: no eligibility text contains an email address; 13 site names contain "@", all meaning "at" (for example "DFCI @ Foxborough").
 
 **Text kept exactly as published.** Eligibility text includes markdown escapes (`\>`, `\<`) and repeatedly encoded HTML entities (`&amp;amp;gt;`). Rules keep the exact text so quotes can be checked against offsets; Stage 2 adds a cleaned form for display and matching.
+
+## 14. Live index: Stage 2 embeddings ✅
+
+**Measured 18 Dec 2026** ([report](ingest/2026-12-18-breast-cancer-embeddings.json)). Model `BAAI/bge-small-en-v1.5` (384 dimensions, MIT licence) through fastembed on CPU. Chunks hold a trial's title, conditions and inclusion rules (never exclusion rules), up to ~1,200 characters each and 6 per trial ([ADR-0003](adr/0003-embedding-model-and-granularity.md)).
+
+| Measure | Value |
+|---|---|
+| Chunks | 4,051 for 2,453 trials (1.65 per trial) |
+| `trial_chunks` table | 11.2 MB (4.6 KB per trial): vectors 6.2 MB, text 3.4 MB |
+| Index | none: exact search over the filtered trials |
+| Build time | 811 s from the owner's machine (~0.33 s per trial); re-runs embed only changed trials |
+
+This replaces Section 13's estimate (~30 KB per trial for one vector per rule, plus an index).
+
+**Projected sizes with the measured vectors:**
+
+| Scope | Trials | Text + keyword | Vectors | Total | Fits Neon's free 1 GB? |
+|---|---|---|---|---|---|
+| Breast cancer (level 1) | 2,453 | 48 MB | 11 MB | ~60 MB | Yes |
+| All cancer (level 2) | 18,927 | ~370 MB | ~87 MB | ~460 MB | Yes |
+| Everything recruiting (level 4) | 65,331 | ~1.3 GB | ~300 MB | ~1.6 GB | No: split across projects or a paid database |
+
+**Rule structure that matters for matching:** 14,013 of 48,083 rules (29%), in 922 trials, are nested under another rule or belong to a cohort (a label heading, or an inline "label:" prefix repeated across rules). Such rules are often alternatives, so the matcher never marks a trial as a conflict from them alone ([ADR-0005](adr/0005-citation-check.md)).
 
 ## Still open (needs you)
 

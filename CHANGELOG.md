@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.2-rag (18 Dec 2026)
+
+Stage 2 complete; see [docs/checkpoints/stage-2.md](docs/checkpoints/stage-2.md).
+
+
+- Fixed RAG pipeline and `python -m matcher` demo: patient parser, SQL filters, hybrid keyword + vector search with RRF, one LLM call per trial, and a citation check on every met or not met verdict.
+- LLM chain per ADR-0012 with fallback, region rule and prompt cache.
+- Schema v2 with `trial_chunks`; 2,453 trials embedded (11.2 MB).
+- ADR-0003 (embeddings), 0004 (hybrid search) and 0005 (citation check), accepted.
+
 ## v0.1-data (18 Dec 2026)
 
 Stage 1 complete; see [docs/checkpoints/stage-1.md](docs/checkpoints/stage-1.md).

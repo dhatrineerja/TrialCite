@@ -2,6 +2,21 @@
 
 One entry per working session, newest first.
 
+## 2026-12-18 (Stage 2)
+
+- Did:
+  - Built the fixed pipeline: cleaned text with a map back to original offsets (`ingest/clean.py`), LLM chain with fallback, region rule and prompt cache (`matcher/llm.py`), patient parser, citation checker, per-rule matcher, SQL filters and hybrid search (`db/retrieval.py`, `retrieval/`), and the `python -m matcher` demo.
+  - Schema v2: `trial_chunks` with 384-d vectors. Embedded all 2,453 trials: 4,051 chunks, 11.2 MB.
+  - Ran the Checkpoint 2 example; fixed four problems it showed (distance, stage spelling, grouped rules, display) and one the tests showed (near-exact quotes changing numbers).
+  - Wrote ADR-0003 (embeddings), 0004 (hybrid search) and 0005 (citation check); the owner accepted all three.
+- Learned:
+  - Measured vectors are 4.6 KB per trial, not the ~30 KB estimated for per-rule vectors: all cancer fits the free database.
+  - 29% of rules are nested or in cohorts; treating them as required makes false conflicts, so they now never decide status alone.
+  - A read in a non-autocommit psycopg connection keeps a transaction open; later `conn.transaction()` blocks become savepoints and nothing commits.
+  - Neon's pooler keeps prepared statements across client connections, which breaks tests that recreate the schema.
+- Blocked on: nothing.
+- Next: Stage 3 (evaluation set and baselines).
+
 ## 2026-12-18 (Stage 1)
 
 - Did:
@@ -10,7 +25,7 @@ One entry per working session, newest first.
   - Set up Neon (Postgres 17, AWS US East 1) and loaded 2,453 breast cancer trials, 48,083 rules, 30,054 sites; 48 MB. A second run changed nothing.
   - Spot-checked 20 random trials; fixed two splitter problems it found.
 - Learned:
-  - Writing one trial per transaction from India to US East took over 2 s per trial (about 8 round trips each). Batching 200 trials per transaction in pipeline mode brought the full load to 67 s.
+  - Writing one trial per transaction from the owner's machine to US East took over 2 s per trial (about 8 round trips each). Batching 200 trials per transaction in pipeline mode brought the full load to 67 s.
   - Neon's pooled connection holds sessions open, so dropping a database needs `WITH (FORCE)`.
   - Postgres's English stemmer gives "pregnancy" and "pregnant" different stems; keyword search alone won't connect them, which is a reason for the embeddings in Stage 2.
   - All cancer (level 2) is ~370 MB without vectors but ~1.5-2.1 GB with one vector per rule, so widening needs per-trial vectors or `halfvec`, as ADR-0001 expected.

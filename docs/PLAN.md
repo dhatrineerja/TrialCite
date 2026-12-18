@@ -9,7 +9,7 @@
 | **Owner** | Dhatri Neerja |
 | **Plan version** | 1.2, 18 Dec 2026 (Stage 0 decisions: ADR-0001, 0002, 0012; widening path and stretch Stage 9) |
 | **Companion document** | [PITCH.md](PITCH.md) |
-| **Status** | Stage 1 complete (18 Dec 2026); Stage 2 next |
+| **Status** | Stage 2 complete (18 Dec 2026); Stage 3 next |
 
 **Not medical advice.** TrialCite is a research project. It uses fictional patients only. It helps a doctor check trials faster and does not make decisions.
 
@@ -244,19 +244,29 @@ The order follows the source report's build plan, with a set-up stage before it 
 
 **Tasks**
 
-- [ ] Patient parser: turn free text into structured fields (age, sex, location, condition, stage, prior treatments). Ask for missing key fields rather than guessing.
-- [ ] Structured filters: recruiting status, age, sex, distance from location.
-- [ ] Hybrid search: keyword (Postgres full-text) plus embeddings (pgvector) with a simple score fusion. Use a small CPU embedding model so live queries match the index.
-- [ ] Per-criterion matcher: for each rule of the top trials, the LLM returns *met*, *not met* or *unknown* with a quote.
-- [ ] Citation checker: verify the quote exists in the trial text (exact or near-exact match against stored offsets). If it fails, force the verdict to *unknown*.
-- [ ] LLM order per ADR-0012: Groq models (gpt-oss-120b → gpt-oss-20b → qwen3.8-27b), then Gemini Flash Lite, moving on at limits or errors; log which model answered. One call per trial checks all of its rules. Keep the provider behind one interface so the order is configuration.
-- [ ] Simple command-line demo.
+- [x] Patient parser: turn free text into structured fields (age, sex, location, condition, stage, prior treatments). Ask for missing key fields rather than guessing.
+  - *`matcher/patient.py`: an age is kept only if that number is in the text; missing age, sex or condition stops the search with questions (`--allow-missing` overrides).*
+- [x] Structured filters: recruiting status, age, sex, distance from location.
+  - *In SQL (`db/retrieval.py`); the city is placed from trial site coordinates already in the index, so no outside geocoding.*
+- [x] Hybrid search: keyword (Postgres full-text) plus embeddings (pgvector) with a simple score fusion. Use a small CPU embedding model so live queries match the index.
+  - *bge-small-en-v1.5 on 1.65 chunks per trial, exclusion rules never embedded ([ADR-0003](adr/0003-embedding-model-and-granularity.md)); RRF of keyword, vector and (within those) distance ranks ([ADR-0004](adr/0004-hybrid-search-and-fusion.md)). Measured vector storage: 4.6 KB per trial.*
+- [x] Per-criterion matcher: for each rule of the top trials, the LLM returns *met*, *not met* or *unknown* with a quote.
+  - *Two quotes per verdict, one from the rule and one from the patient description; up to 60 rules per call (`matcher/verdicts.py`).*
+- [x] Citation checker: verify the quote exists in the trial text (exact or near-exact match against stored offsets). If it fails, force the verdict to *unknown*.
+  - *Both quotes checked; near-exact matches may not change a number or a negation ([ADR-0005](adr/0005-citation-check.md)).*
+- [x] LLM order per ADR-0012: Groq models (gpt-oss-120b → gpt-oss-20b → qwen3.8-27b), then Gemini Flash Lite, moving on at limits or errors; log which model answered. One call per trial checks all of its rules. Keep the provider behind one interface so the order is configuration.
+  - *`matcher/llm.py`, with a prompt cache so re-runs cost no quota. Gemini only with a `--country` outside the EEA, Switzerland and UK.*
+- [x] Simple command-line demo.
+  - *`python -m matcher "<fictional patient>" [--country US] [--k 5] [--verbose] [--json]`.*
 
 **Checkpoint 2** (tag `v0.2-rag`)
 
-- [ ] The example query from the report ("58-year-old woman in Chicago with stage 3 breast cancer, already had chemo") returns ranked trials with cited verdicts.
-- [ ] No *met* or *not met* verdict reaches the output without a verified quote (covered by a test).
-- [ ] Fallback works when the main LLM is forced to fail (covered by a test).
+- [x] The example query from the report ("58-year-old woman in Chicago with stage 3 breast cancer, already had chemo") returns ranked trials with cited verdicts.
+  - *18 Dec 2026: [sample output](media/2026-12-18-stage-2-example.txt); 5 trials checked, every met or not met verdict quoted; see the [checkpoint note](checkpoints/stage-2.md).*
+- [x] No *met* or *not met* verdict reaches the output without a verified quote (covered by a test).
+  - *`tests/test_cite.py::test_no_met_or_not_met_without_verified_quotes`, plus tests that invented quotes can't create a conflict.*
+- [x] Fallback works when the main LLM is forced to fail (covered by a test).
+  - *`tests/test_llm.py::test_main_model_forced_to_fail_falls_back`; in the live run the chain also moved on from gpt-oss-120b, so answers came from all three Groq models.*
 
 **Evidence:** sample output saved to `docs/media/`, tests, ADR on embedding model choice, ADR on score fusion.
 

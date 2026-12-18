@@ -1,0 +1,68 @@
+$ python -m matcher "58-year-old woman in Chicago with stage 3 breast cancer, already had chemo" --k 5
+# Fictional patient. Run 18 Dec 2026 on the live index (2,453 trials); answers from the LLM cache of the first run.
+
+(Gemini off: no --country given, or the country is in the EEA/CH/UK)
+Patient: age=58.0 sex=female condition=breast cancer stage=stage 3
+  treatments: chemo; place: Chicago
+  located: Chicago, Illinois, United States
+
+2363 recruiting trials pass the age/sex filters.
+
+1. NCT07137416  Testing the Safety of the Combination of Anti-Cancer Drugs CX-5461 (Pidnarulex) and Trastuzumab Deruxtecan (T-DXd) for Human Epidermal Growth Factor Receptor 2 (HER2)-Positive Solid Tumors and Breast Cancer
+   https://clinicaltrials.gov/study/NCT07137416  (419 km)
+   POSSIBLE MATCH: 1 met, 0 not met, 54 unknown (0 downgraded by the citation check) [groq/openai/gpt-oss-20b]
+   [ok] inclusion rule met: age meets requirement
+       rule: "Age ≥ 18 years"  patient: "58-year-old woman"
+
+2. NCT06727773  Memantine and Exercise to Improve Cognitive Function and Modulate Biological Pathways of Cognitive Decline During Chemotherapy in Breast Cancer
+   https://clinicaltrials.gov/study/NCT06727773  (994 km)
+   POSSIBLE MATCH: 4 met, 0 not met, 11 unknown (0 downgraded by the citation check) [groq/openai/gpt-oss-120b]
+   [ok] inclusion rule met: patient is female
+       rule: "Female"  patient: "58-year-old woman"
+   [ok] inclusion rule met: age is over 18
+       rule: "Age ≥ 18 years at the time of consent."  patient: "58-year-old"
+   [ok] inclusion rule met: stage 3 falls within I-III
+       rule: "Stage I-III Breast Cancer"  patient: "stage 3 breast cancer"
+   [ok] inclusion rule met: patient is receiving chemotherapy
+       rule: "Recommended chemotherapy"  patient: "already had chemo"
+
+3. NCT06268665  Tart Cherry Juice as a Dietary Supplement for the Prevention of Paclitaxel-Induced Neuropathy
+   https://clinicaltrials.gov/study/NCT06268665  (2878 km)
+   POSSIBLE MATCH: 2 met, 0 not met, 27 unknown (0 downgraded by the citation check) [groq/openai/gpt-oss-120b]
+   [ok] inclusion rule met: Patient has stage 3 breast cancer
+       rule: "Histologically confirmed invasive breast or ovarian cancer (Stage I, II, III, or IV) as per AJCC 8th Edition, 2018 Staging Criteria."  patient: "stage 3 breast cancer"
+   [ok] inclusion rule met: Patient is older than 18
+       rule: "Age ≥ 18 years old at the time of consent."  patient: "58-year-old woman"
+
+4. NCT05334069  Collecting Blood Samples From Patients With and Without Cancer to Evaluate Tests for Early Cancer Detection
+   https://clinicaltrials.gov/study/NCT05334069  (0 km)
+   POSSIBLE MATCH: 5 met, 34 not met, 7 unknown (0 downgraded by the citation check) [groq/qwen/qwen3.8-27b]
+   34 nested or cohort rules go against the patient; they may be other options (one of several). See --verbose.
+   [ok] inclusion rule met: The patient has a documented diagnosis of stage 3 breast cancer.
+       rule: "Participants with a cancer diagnosis: Documentation of disease:"  patient: "stage 3 breast cancer"
+   [ok] inclusion rule met: Stage 3 falls within the Stage I-IV range, and breast cancer is not an excluded type.
+       rule: "Stage: Stage I-IV per American Joint Committee on Cancer (AJCC) 7th edition, with the exception of patients with leukemia, lymphoma, and multiple myeloma"  patient: "stage 3 breast cancer"
+   [ok] inclusion rule met: Breast cancer is listed as an eligible tumor type in the subsequent rules.
+       rule: "One of the following tumor types (synchronous cancers are not allowed and all neuroendocrine tumors are excluded):"  patient: "breast cancer"
+   [ok] inclusion rule met: The patient has breast cancer, which matches this tumor type.
+       rule: "Breast"  patient: "breast cancer"
+   [ok] inclusion rule met: The patient is 58 years old, which is between 40 and 75.
+       rule: "Age >= 40 and =< 75"  patient: "58-year-old woman"
+
+5. NCT07188246  Neoadjuvant, SBRT With Intratumoural Pembrolizumab Followed by Neoadjuvant Chemotherapy in Breast Cancer
+   https://clinicaltrials.gov/study/NCT07188246  (541 km)
+   CONFLICT: 3 met, 2 not met, 20 unknown (0 downgraded by the citation check) [groq/qwen/qwen3.8-27b]
+   [ok] inclusion rule met: Stage 3 falls within the eligible range of stages IIB to III.
+       rule: "Invasive mammary carcinoma of stages IIB - III (excluding inflammatory breast cancer)."  patient: "stage 3 breast cancer"
+   [CONFLICT] inclusion rule not met: The patient has already received chemotherapy, implying the neoadjuvant phase is complete or she is not currently planned for it as a primary intervention for this trial context.
+       rule: "Plan to be treated with neoadjuvant chemotherapy."  patient: "already had chemo"
+   [ok] inclusion rule met: The patient is 58 years old, which is greater than 18.
+       rule: "18 years of age or older."  patient: "58-year-old woman"
+   [CONFLICT] exclusion rule met: The patient has already received chemotherapy for her breast cancer, which constitutes prior treatment.
+       rule: "Prior treatment for current breast cancer."  patient: "already had chemo"
+   [ok] exclusion rule not met: The patient is 58 years old, so she is not under 18.
+       rule: "Under 18 years of age."  patient: "58-year-old woman"
+
+TrialCite is a research prototype, not medical advice. A possible match is not eligibility: only the trial team can decide that. Check every rule with them.
+
+LLM calls: 6 (6 from cache); models: groq/openai/gpt-oss-120b, groq/openai/gpt-oss-20b, groq/qwen/qwen3.8-27b
