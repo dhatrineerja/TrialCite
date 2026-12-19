@@ -700,3 +700,4 @@
 {"case": "M02", "nct_id": "NCT07757763", "grade": 2, "content_hash": "777f5566a2fc528003b385d8281ea139e68ea4b1270b25b4200eff5fdf185e42", "labeller": "claude-opus-5.5", "date": "2026-12-18", "note": ""}
 {"case": "E05", "nct_id": "NCT07827573", "grade": 2, "content_hash": "bf867c5042e60bc7f357de8371f9ff293111732b3108435d1266963609ca26fc", "labeller": "claude-opus-5.5", "date": "2026-12-18", "note": ""}
 {"case": "S08", "nct_id": "NCT07897721", "grade": 2, "content_hash": "736c11ce7296f581aa9f8d9aa3c93f0a10ccfa888c540c8b32264a36f467076b", "labeller": "claude-opus-5.5", "date": "2026-12-18", "note": ""}
+{"case": "X06", "nct_id": "NCT05796973", "grade": 1, "content_hash": "5fa5650483302fe0791486a70e3f1f4e9c7fb7668180f08d7e9f51faddfedca2", "labeller": "claude-opus-5.5", "date": "2026-12-19", "note": "changed after reviewing the AI label check: grade 3 neuropathy in the feet fails 'inability to physical exertion' (rule 10)"}

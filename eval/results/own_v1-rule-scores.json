@@ -80,11 +80,11 @@
   "trial_status_by_grade": {
     "grade 0: conflict": 25,
     "grade 0: possible match": 23,
-    "grade 1: conflict": 13,
+    "grade 1: conflict": 14,
     "grade 1: possible match": 14,
-    "grade 2: conflict": 7,
+    "grade 2: conflict": 6,
     "grade 2: possible match": 41
   },
-  "excluded_trials_flagged_conflict": 0.4815,
+  "excluded_trials_flagged_conflict": 0.5,
   "verdict_trials": 123
 }

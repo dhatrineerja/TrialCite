@@ -51,3 +51,41 @@ def test_qrels_and_measures(tmp_path: Path) -> None:
     assert m["R(rel=2)@50"] == pytest.approx(1.0)
     assert m["Judged@10"] == pytest.approx((2 / 3 + 1) / 2, abs=1e-3)
     assert excluded_at_10(run, qrels) == pytest.approx(0.05)
+
+
+def test_eval_command_rejects_unknown_steps() -> None:
+    import pytest
+
+    from eval.__main__ import main
+
+    with pytest.raises(SystemExit) as e:
+        main(["bench", "--steps", "download,nope"])
+    assert e.value.code == 2
+
+
+def test_exclusion_sample_and_score() -> None:
+    from eval.benchmark.exclusion import sample, score
+
+    ranked = {"1": [f"NCT{i:08d}" for i in range(12)]}
+    qrels = {"1": {"NCT00000000": 1, "NCT00000001": 1, "NCT00000002": 2, "NCT00000011": 1}}
+    picks = sample(ranked, qrels, per_grade=3)
+    # only the top 10 count, so NCT00000011 is never picked
+    assert sorted(picks) == [
+        ("1", "NCT00000000", 1),
+        ("1", "NCT00000001", 1),
+        ("1", "NCT00000002", 2),
+    ]
+    assert sample(ranked, qrels, per_grade=3) == picks  # fixed seed
+
+    excl_met = [{"section": "exclusion", "verdict": "met"}]
+    rows = [
+        {"grade": 1, "status": "conflict", "rules": excl_met, "error": None, "model": "m"},
+        {"grade": 1, "status": "possible match", "rules": [], "error": None, "model": "m"},
+        {"grade": 2, "status": "possible match", "rules": [], "error": None, "model": "m"},
+        {"grade": 2, "status": "error", "rules": [], "error": "bad json", "model": "m"},
+    ]
+    s = score(rows)
+    assert s["grade 1 (excluded)"]["flagged_conflict"] == 0.5
+    assert s["grade 1 (excluded)"]["an_exclusion_rule_met"] == 0.5
+    assert s["grade 2 (eligible)"]["trials"] == 1
+    assert s["errors"] == 1

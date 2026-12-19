@@ -8,15 +8,15 @@
 
 | | Filter-only baseline | Fixed RAG (v0.2-rag) |
 |---|---|---|
-| Own set, NDCG@10 | 0.499 | **0.633** |
-| Own set, P@10 (eligible) | 0.363 | **0.441** |
-| Own set, pooled recall@10 | 0.566 | **0.681** |
-| Own set, excluded trials in top 10 | **0.090** | 0.176 |
+| Own set, NDCG@10 | 0.500 | **0.632** |
+| Own set, P@10 (eligible) | 0.363 | **0.439** |
+| Own set, pooled recall@10 | 0.567 | **0.680** |
+| Own set, excluded trials in top 10 | **0.090** | 0.178 |
 | LLM calls per case (search only) | 0 | 1 |
 | Latency per case, p50 / p95 | 8.8 s / 12.9 s | 5.9 s / 7.6 s |
 | TREC 2021 (dev), 2022 (test) | pending | pending |
 | Per-rule verdicts: error when answering, citation faithfulness | n/a | 0.288, 0.790 (Section 7) |
-| Excluded trials flagged as conflict | n/a | 13 of 27 (0.48) |
+| Excluded trials flagged as conflict | n/a | 14 of 28 (0.50) |
 
 RAG finds more of the eligible trials and ranks them higher. It also brings more trials that the patient is clearly ruled out of: about 1.8 of its top 10 per case, against 0.9 for the baseline. That is the price of matching on meaning: those trials are about the right disease, which is why the per-rule check that follows search exists. Section 7 measures how well that check catches them.
 
@@ -38,9 +38,23 @@ Both own-set runs used the live index (2,453 recruiting breast cancer trials) on
 ## 4. Labels
 
 - **Pool:** the union of each system's top 10 for every case: 702 (case, trial) pairs, 159 distinct trials. 118 pairs were found by both systems, 292 by each alone.
-- **Grades** (`eval/labels/GUIDE.md`): 2 = eligible as far as the text shows; 1 = a rule clearly rules the patient out; 0 = not relevant. Result: 270 eligible, 89 excluded, 343 not relevant.
+- **Grades** (`eval/labels/GUIDE.md`): 2 = eligible as far as the text shows; 1 = a rule clearly rules the patient out; 0 = not relevant. Result: 269 eligible, 90 excluded, 343 not relevant (after one correction, below).
 - **Labeller:** Claude Opus 5.5 (`eval/labels/own_v1/trials.jsonl`), reading the full eligibility text of each trial. Uncertain grades carry a note, and the guide says to take the lower grade when unsure.
-- **Check:** the owner is grading a random 10% (70 pairs, `eval/labels/own_v1/blind_sheet.csv`) without seeing these labels. Agreement (Cohen's kappa) will be reported here. Until then, **the labels come from one labeller and are unchecked.** The labeller is a language model, not a clinician.
+- **Check (AI labellers, not a human).** Instead of a second person, independent models from other families graded the same random 70 pairs (`blind_sheet.csv`) from the guide's Section 3, seeing only the case and the trial text, never these labels (`python -m eval.labels.ai_check`, `eval/labels/own_v1/ai_trials.jsonl`, `eval/results/own_v1-label-agreement.json`). Figures are on the labels as they were **before** anyone saw the AI grades:
+
+  | Pair (70 rows) | Exact grade: agreement, kappa | Eligible vs not: agreement, kappa |
+  |---|---|---|
+  | Claude vs gpt-oss-120b (OpenAI) | 0.64, 0.47 | 0.83, 0.65 |
+  | Claude vs Qwen 3.8 27B (Alibaba) | 0.69, 0.54 | 0.87, 0.73 |
+  | gpt-oss-120b vs Qwen 3.8 27B | 0.73, 0.59 | 0.84, 0.67 |
+
+  A third labeller, Gemma 4 31B (Google), was still blocked by Google's capacity limits at the time of writing (11 of 70); it is added when it finishes.
+
+  What it shows: on **eligible or not**, the line P@10 and recall use, Claude agrees with each model about as well as the two models agree with each other (kappa 0.65-0.73, "substantial"). On the **exact grade**, agreement is moderate, and almost all of the gap is one boundary: Claude graded 30 of the 70 pairs not relevant, the models 14 and 20, giving "excluded" instead. Most of those are trials for a receptor subtype the patient doesn't have (a triple-negative trial for a HER2-positive patient). Claude followed TREC, where a trial for a condition the patient doesn't have is not relevant; the guide's wording ("about this patient's situation") allowed both readings, so it was clarified afterwards (GUIDE.md 3.1). This boundary moves NDCG and excluded@10, not P@10 or recall.
+
+  **Review.** Claude then read the 12 pairs where both models agreed with each other but not with Claude. One label was wrong and was corrected: X06, an exercise trial that excludes "inability to physical exertion", for a patient with grade 3 nerve damage in her feet (2 → 1). The other 11 stayed, because the guide decides them: in 3 the models treated facts the case doesn't state as failures (Section 3.1: unknown never lowers a grade); in 3 they graded a hair-loss treatment trial for women on endocrine therapy as relevant for patients whose case doesn't mention hair loss (3.1: treatment-tied trials need the case to mention it); and 5 were the subtype or setting boundary above. All figures in this report use the corrected label; the change moved RAG's P@10 from 0.441 to 0.439.
+
+  **Limits of this check.** It is agreement between language models, not a human or clinical check, and models can share blind spots. High agreement shows the labels are consistent, not that they are right.
 - Labels carry the trial's content hash, so a label goes stale if the trial text changes. None of the scored hits were stale.
 
 ## 5. Own set: retrieval
@@ -49,14 +63,14 @@ Scored with `python -m eval.runners.score` (file `eval/results/own_v1-scores-202
 
 | Group (cases) | System | P@10 | NDCG@10 | Recall@10 (pooled) | Excluded@10 |
 |---|---|---|---|---|---|
-| All (41) | Filter-only | 0.363 | 0.499 | 0.566 | 0.090 |
-| | RAG | 0.441 | 0.633 | 0.681 | 0.176 |
+| All (41) | Filter-only | 0.363 | 0.500 | 0.567 | 0.090 |
+| | RAG | 0.439 | 0.632 | 0.680 | 0.178 |
 | Easy (10) | Filter-only | 0.340 | 0.471 | 0.581 | 0.080 |
 | | RAG | 0.420 | 0.634 | 0.702 | 0.160 |
 | Synonym (8) | Filter-only | 0.325 | 0.455 | 0.438 | 0.075 |
 | | RAG | 0.475 | 0.644 | 0.734 | 0.163 |
-| Trap (8) | Filter-only | 0.300 | 0.541 | 0.618 | 0.225 |
-| | RAG | 0.350 | 0.634 | 0.649 | 0.350 |
+| Trap (8) | Filter-only | 0.300 | 0.543 | 0.621 | 0.225 |
+| | RAG | 0.338 | 0.628 | 0.646 | 0.362 |
 | Borderline (7) | Filter-only | 0.243 | 0.373 | 0.619 | 0.043 |
 | | RAG | 0.271 | 0.459 | 0.669 | 0.129 |
 | Missing details (4) | Filter-only | 0.800 | 0.805 | 0.632 | 0.000 |
@@ -85,7 +99,9 @@ Fields read correctly from the 41 descriptions: age 100%, sex 95.1%, city 100%, 
 
 The recruiting and location filters are off; the age and sex limits stay on. Runner: `python -m eval.benchmark.run --year 2021|2022 --system keyword|rag`. It scores with `ir_measures`: NDCG@10, P@10 and recall@10/50/100 with eligible as relevant, then P@10 and recall@50 with eligible or excluded as relevant, plus Judged@10. Results files record `index: bench_2021`, the design option, the filters that were off, and the split. 2021 is the dev split; 2022 is run once for final numbers.
 
-The keyword baseline uses each whole topic (a paragraph of free text) as its query, so it takes ~265 s per topic at this size (DATA.md Section 15). It runs overnight; RAG follows once the index is embedded.
+The keyword baseline uses each whole topic (a paragraph of free text) as its query, which makes it slow at this size: about 4.5 minutes per topic alone and up to 12 minutes while embedding runs (DATA.md Section 15). Embedding the snapshot takes about 12 hours on the laptop CPU. RAG runs follow once it finishes.
+
+**Exclusion check (planned).** `python -m eval.benchmark.exclusion --year 2021` takes up to 3 trials graded excluded and 3 graded eligible from each topic's RAG top 10, and runs the per-trial verdict step on them with the offline chain. It reports how often excluded trials are flagged "conflict" (the catch rate) and how often eligible ones are (false alarms).
 
 ## 7. Per-rule verdicts
 
@@ -126,11 +142,11 @@ What this says:
 
 | Trial grade | Flagged "conflict" | "Possible match" |
 |---|---|---|
-| 2, eligible | 7 | 41 |
-| 1, excluded | 13 | 14 |
+| 2, eligible | 6 | 41 |
+| 1, excluded | 14 | 14 |
 | 0, not relevant | 25 | 23 |
 
-The verdict step flags 13 of 27 excluded trials (0.48) as a conflict, and wrongly flags 7 of 48 eligible ones (0.15). So it catches about half of the trap trials that search lets through (Section 5), the gap that later stages target: structured rule fields checked by filters (Stage 4) and the reranker and limited agent (Stage 5).
+The verdict step flags 14 of 28 excluded trials (0.50) as a conflict, and wrongly flags 6 of 47 eligible ones (0.13). So it catches about half of the trap trials that search lets through (Section 5), the gap that later stages target: structured rule fields checked by filters (Stage 4) and the reranker and limited agent (Stage 5).
 
 ## 8. Cost and latency
 
@@ -147,6 +163,17 @@ The figures cover search only; the per-rule step adds one call per trial shown. 
 ## 9. Limits
 
 - 41 cases, one disease area. Category figures rest on 4 to 10 cases each.
-- One labeller so far, a language model; the blind check is pending.
+- The labels come from a language model, checked only against other language models (Section 4); no human or clinician has checked them.
 - Pool depth 10 from two systems: recall is relative to the pool.
 - Single run: no repeated runs for variance yet (PLAN 6.4).
+
+## 10. How to reproduce
+
+| What | Command | Needs |
+|---|---|---|
+| Own set, both systems, then scores | `python -m eval own` (or `make own`) | `DATABASE_URL`; Groq or Gemini key for RAG |
+| Per-rule verdict sample | `python -m eval.runners.verdict_sample eval/results/own_v1-rag-<date>.json`, then `python -m eval.runners.score_rules` | same |
+| Benchmark: download, load, embed, run, score | `python -m eval bench` (or `make bench`); `--steps`, `--years`, `--systems` pick parts | Docker Postgres at `BENCH_DATABASE_URL`; `GEMINI_API_KEY` for RAG |
+| Benchmark exclusion check | `python -m eval.benchmark.exclusion --year 2021` | same |
+
+Every step can be re-run after a stop: downloads resume, loading is skipped when the snapshot is already there, and embedding, topic runs and verdict runs continue where they stopped. LLM answers are cached by prompt.

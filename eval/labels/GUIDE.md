@@ -30,7 +30,7 @@ Read the case, then the trial's title, conditions and full eligibility text on t
 
 - **Only what the case text says.** Don't assume facts: a case that doesn't mention pregnancy isn't "not pregnant", it's unknown, and unknown never lowers a grade.
 - **Common meaning is allowed:** "mom" is female; "already had chemo" is prior chemotherapy; "spread to the bones" is metastatic (stage IV); "triple negative" is ER-, PR-, HER2-.
-- **Disease setting decides relevance first.** Early versus metastatic, neoadjuvant versus adjuvant, treatment versus survivorship or prevention. A metastatic-only trial for an early-stage patient is 0, not 1.
+- **Disease setting decides relevance first.** Early versus metastatic, neoadjuvant versus adjuvant, treatment versus survivorship or prevention. A metastatic-only trial for an early-stage patient is 0, not 1. **Subtype counts as setting:** a trial for a receptor subtype the patient doesn't have (a triple-negative trial for a HER2-positive patient, a HER2-low trial for a HER2-positive patient) is 0, the way TREC grades a trial for a condition the patient doesn't have. *(Clarified 19 Dec 2026: the AI label check, Section 6, showed this rule being read both ways. The own_v1 labels reviewed there already followed it.)*
 - **Structured limits count.** Age, sex and recruiting status from the record count as rules. A 17-year-old for an 18+ trial is grade 1 if the trial is otherwise about her situation.
 - **Trials tied to a treatment the patient must be getting** (for example supportive care during weekly paclitaxel, or side effects of an aromatase inhibitor) are relevant only if the case mentions or clearly implies that treatment. A treatment-history rule inside a disease-setting trial ("has received a CDK4/6 inhibitor") is an ordinary rule: unknown if the case doesn't say.
 - **Location doesn't change a grade.** Distance is measured separately; a trial with no site near the patient can still be grade 2.
@@ -62,11 +62,16 @@ From these come per-criterion accuracy, error rate when answering, abstention ra
 
 Every label records who made it (`labeller`) and when. If a second person labels a random 10% of the pool, report agreement (Cohen's kappa for trial grades, percentage agreement for rule labels). If nobody does, the report says the labels come from one labeller and are unchecked.
 
+**What own_v1 does (decided 19 Dec 2026).** The main labeller is Claude. Instead of a second person, independent models from other families grade the same random 70 pairs (`blind_sheet.csv`, seed 20261218) with Section 3 as their instructions, seeing only the case and the stored trial text, never anyone's labels: Gemma 4 31B (Google), gpt-oss-120b (OpenAI) and Qwen 3.8 27B (Alibaba), one model each, no fallback (`python -m eval.labels.ai_check`). The report gives kappa for every pair of labellers and says plainly that this is agreement between models, not a human check: models can share blind spots, so high agreement shows consistency, not correctness. If the owner fills in the blind sheet later, the same script adds a human column.
+
+Disagreements are listed in `ai_disagreements.jsonl`. Claude may review them, but the agreement figures are reported **before** any review, and any label changed afterwards is a new line with a note, counted in the report.
+
 ## 7. Files
 
 | File | One line per |
 |---|---|
 | `eval/labels/own_v1/trials.jsonl` | `{"case", "nct_id", "grade", "content_hash", "labeller", "date", "note"}` |
+| `eval/labels/own_v1/ai_trials.jsonl` | `{"case", "nct_id", "grade", "deciding_rule", "reason", "labeller", "model", "content_hash", "date"}` |
 | `eval/labels/own_v1/rules.jsonl` | `{"case", "nct_id", "rule_id", "pipeline_verdict", "label", "quote_supports", "labeller", "date", "note"}` |
 
 Labels are appended, never edited in place: a correction is a new line with a later date, and the latest line wins.

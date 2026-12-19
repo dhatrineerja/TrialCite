@@ -2,6 +2,22 @@
 
 One entry per working session, newest first.
 
+## 2026-12-18 to 19 (Stage 3, in progress)
+
+- Did:
+  - Own set: 41 fictional cases in six categories, labelling guide, pooled labels for 702 trial pairs, filter-only and fixed-RAG runs and scores (RAG: NDCG@10 0.632 vs 0.500).
+  - Per-rule verdicts on a random 123-pair sample; labelled a seeded half (62 pairs, 2,183 rules) and checked every met / not-met quote. Error when answering 0.288 after the citation check, 0.376 before it.
+  - Benchmark index (ADR-0010 option A): the full 27 April 2021 snapshot in Docker Postgres, 375,580 trials, every judged trial present. Embedding and the keyword baseline are running.
+  - Added `python -m eval own | bench` (and a Makefile) to reproduce each run, and `eval.benchmark.exclusion` for the grade-1 check.
+  - Committed and pushed the work so far (4858bc1, CI green).
+- Learned:
+  - The matcher's main error is overreach, not contradiction: of 67 wrong answers only 9 say the opposite of the label. It also inverts some "must not" rules, which the citation check cannot catch.
+  - Postgres keyword ranking with a paragraph-long OR query is slow at 375k trials (~4-12 min per topic, depending on load). Short queries take ~12 s.
+  - Embedding on this laptop is CPU-bound at ~500 trials a minute alone (4 of 8 cores), ~300 alongside the keyword run: about 12 hours for the snapshot. Laptop sleep stops the jobs; both resume.
+  - Groq's free per-minute limits make a 123-trial verdict run take hours, and the fallback chain mixes three models into one result set.
+- Blocked on: embedding (for the RAG benchmark runs); the owner's blind labels (for agreement).
+- Next: keyword and RAG benchmark scores, exclusion check, agreement, checkpoint note and `v0.3-eval`.
+
 ## 2026-12-18 (Stage 2)
 
 - Did:

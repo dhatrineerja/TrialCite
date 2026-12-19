@@ -1,0 +1,111 @@
+{
+ "raters": {
+  "claude-opus-5.5": 702,
+  "gpt-oss-120b": 70,
+  "qwen3.8-27b": 70,
+  "gemma-4-31b": 11
+ },
+ "pairs": {
+  "claude-opus-5.5 vs gpt-oss-120b (blind 70)": {
+   "n": 70,
+   "agreement": 0.6429,
+   "kappa": 0.4687,
+   "eligible_agreement": 0.8286,
+   "eligible_kappa": 0.6526,
+   "confusion (row x, col y)": {
+    "0->0": 12,
+    "0->1": 12,
+    "0->2": 6,
+    "1->0": 1,
+    "1->1": 8,
+    "2->0": 1,
+    "2->1": 5,
+    "2->2": 25
+   }
+  },
+  "claude-opus-5.5 vs qwen3.8-27b (blind 70)": {
+   "n": 70,
+   "agreement": 0.6857,
+   "kappa": 0.5364,
+   "eligible_agreement": 0.8714,
+   "eligible_kappa": 0.7333,
+   "confusion (row x, col y)": {
+    "0->0": 17,
+    "0->1": 12,
+    "0->2": 1,
+    "1->0": 1,
+    "1->1": 8,
+    "2->0": 2,
+    "2->1": 6,
+    "2->2": 23
+   }
+  },
+  "claude-opus-5.5 vs gemma-4-31b (blind 70)": {
+   "n": 11,
+   "agreement": 0.7273,
+   "kappa": 0.5147,
+   "eligible_agreement": 1.0,
+   "eligible_kappa": 1.0,
+   "confusion (row x, col y)": {
+    "0->0": 5,
+    "0->1": 2,
+    "1->0": 1,
+    "2->2": 3
+   }
+  },
+  "gpt-oss-120b vs qwen3.8-27b (blind 70)": {
+   "n": 70,
+   "agreement": 0.7286,
+   "kappa": 0.5877,
+   "eligible_agreement": 0.8429,
+   "eligible_kappa": 0.674,
+   "confusion (row x, col y)": {
+    "0->0": 12,
+    "0->1": 2,
+    "1->0": 6,
+    "1->1": 17,
+    "1->2": 2,
+    "2->0": 2,
+    "2->1": 7,
+    "2->2": 22
+   }
+  },
+  "gpt-oss-120b vs gemma-4-31b (blind 70)": {
+   "n": 11,
+   "agreement": 0.7273,
+   "kappa": 0.5926,
+   "eligible_agreement": 0.9091,
+   "eligible_kappa": 0.7442,
+   "confusion (row x, col y)": {
+    "0->0": 4,
+    "1->0": 2,
+    "1->1": 2,
+    "1->2": 1,
+    "2->2": 2
+   }
+  },
+  "qwen3.8-27b vs gemma-4-31b (blind 70)": {
+   "n": 11,
+   "agreement": 0.6364,
+   "kappa": 0.4824,
+   "eligible_agreement": 0.9091,
+   "eligible_kappa": 0.7442,
+   "confusion (row x, col y)": {
+    "0->0": 3,
+    "1->0": 3,
+    "1->1": 2,
+    "1->2": 1,
+    "2->2": 2
+   }
+  }
+ },
+ "changed_after_review": [
+  {
+   "case": "X06",
+   "nct_id": "NCT05796973",
+   "before": 2,
+   "after": 1
+  }
+ ],
+ "disagreements": 31
+}

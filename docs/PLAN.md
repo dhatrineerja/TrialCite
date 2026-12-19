@@ -330,7 +330,7 @@ The order follows the source report's build plan, with a set-up stage before it 
 - [x] Use the official TREC measures from the overview paper, such as NDCG@10 and P@10, alongside recall@k. Score with `trec_eval` or `ir_measures`, so the numbers are comparable.
 - [x] Split the topics: use the 2021 topics (75) as the dev set for tuning, and keep the 2022 topics (50) held out for final results only. Record the split in ADR-0010.
 - [ ] Budget LLM calls. Per-criterion checks on 50+ topics × top-k trials use a lot of free quota. Cache every LLM call by (trial, rule, patient) and cap k (for example, k = 10 for the criterion stage). Put the call count and estimated cost in the results file.
-- [ ] Add `make bench`, which runs download → build → run → score, so anyone can reproduce the benchmark from a clean machine.
+- [x] Add `make bench`, which runs download → build → run → score, so anyone can reproduce the benchmark from a clean machine.
 - [x] Add a "Benchmark index" section to `docs/DATA.md`: snapshot date, counts, checksums, licence wording, and the date you checked it.
 
 **Checkpoint 3** (tag `v0.3-eval`)

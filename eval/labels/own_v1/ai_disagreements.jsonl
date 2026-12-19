@@ -1,0 +1,31 @@
+{"case": "B01", "nct_id": "NCT07447414", "claude-opus-5.5": 0, "gpt-oss-120b": 1, "qwen3.8-27b": 0}
+{"case": "B03", "nct_id": "NCT06324240", "claude-opus-5.5": 0, "gpt-oss-120b": 1, "qwen3.8-27b": 1}
+{"case": "E01", "nct_id": "NCT05969860", "claude-opus-5.5": 0, "gpt-oss-120b": 0, "qwen3.8-27b": 1, "gemma-4-31b": 0}
+{"case": "E01", "nct_id": "NCT07407920", "claude-opus-5.5": 1, "gpt-oss-120b": 0, "qwen3.8-27b": 1, "gemma-4-31b": 0}
+{"case": "E02", "nct_id": "NCT04553770", "claude-opus-5.5": 0, "gpt-oss-120b": 1, "qwen3.8-27b": 1, "gemma-4-31b": 1}
+{"case": "E02", "nct_id": "NCT04585750", "claude-opus-5.5": 0, "gpt-oss-120b": 1, "qwen3.8-27b": 1, "gemma-4-31b": 1}
+{"case": "E02", "nct_id": "NCT05417308", "claude-opus-5.5": 0, "gpt-oss-120b": 1, "qwen3.8-27b": 1, "gemma-4-31b": 0}
+{"case": "E03", "nct_id": "NCT05269381", "claude-opus-5.5": 2, "gpt-oss-120b": 1, "qwen3.8-27b": 2, "gemma-4-31b": 2}
+{"case": "E04", "nct_id": "NCT06324240", "claude-opus-5.5": 0, "gpt-oss-120b": 1, "qwen3.8-27b": 0, "gemma-4-31b": 0}
+{"case": "E04", "nct_id": "NCT06678269", "claude-opus-5.5": 2, "gpt-oss-120b": 2, "qwen3.8-27b": 1, "gemma-4-31b": 2}
+{"case": "E09", "nct_id": "NCT06324240", "claude-opus-5.5": 2, "gpt-oss-120b": 2, "qwen3.8-27b": 0}
+{"case": "E09", "nct_id": "NCT07174336", "claude-opus-5.5": 0, "gpt-oss-120b": 2, "qwen3.8-27b": 0}
+{"case": "L01", "nct_id": "NCT04585750", "claude-opus-5.5": 2, "gpt-oss-120b": 2, "qwen3.8-27b": 1}
+{"case": "L03", "nct_id": "NCT05417308", "claude-opus-5.5": 0, "gpt-oss-120b": 2, "qwen3.8-27b": 2}
+{"case": "L04", "nct_id": "NCT06907095", "claude-opus-5.5": 0, "gpt-oss-120b": 1, "qwen3.8-27b": 0}
+{"case": "M02", "nct_id": "NCT05417308", "claude-opus-5.5": 0, "gpt-oss-120b": 2, "qwen3.8-27b": 1}
+{"case": "M02", "nct_id": "NCT07757763", "claude-opus-5.5": 2, "gpt-oss-120b": 1, "qwen3.8-27b": 1}
+{"case": "M04", "nct_id": "NCT06324240", "claude-opus-5.5": 2, "gpt-oss-120b": 0, "qwen3.8-27b": 0}
+{"case": "S03", "nct_id": "NCT05919108", "claude-opus-5.5": 0, "gpt-oss-120b": 1, "qwen3.8-27b": 0}
+{"case": "S06", "nct_id": "NCT04585750", "claude-opus-5.5": 2, "gpt-oss-120b": 2, "qwen3.8-27b": 1}
+{"case": "S06", "nct_id": "NCT06324240", "claude-opus-5.5": 0, "gpt-oss-120b": 1, "qwen3.8-27b": 1}
+{"case": "S06", "nct_id": "NCT07647328", "claude-opus-5.5": 1, "gpt-oss-120b": 1, "qwen3.8-27b": 0}
+{"case": "S07", "nct_id": "NCT05092373", "claude-opus-5.5": 2, "gpt-oss-120b": 1, "qwen3.8-27b": 1}
+{"case": "S08", "nct_id": "NCT05269381", "claude-opus-5.5": 2, "gpt-oss-120b": 1, "qwen3.8-27b": 2}
+{"case": "S08", "nct_id": "NCT05417308", "claude-opus-5.5": 0, "gpt-oss-120b": 2, "qwen3.8-27b": 1}
+{"case": "X02", "nct_id": "NCT04090567", "claude-opus-5.5": 0, "gpt-oss-120b": 1, "qwen3.8-27b": 1}
+{"case": "X04", "nct_id": "NCT04585750", "claude-opus-5.5": 0, "gpt-oss-120b": 2, "qwen3.8-27b": 1}
+{"case": "X05", "nct_id": "NCT05417308", "claude-opus-5.5": 0, "gpt-oss-120b": 1, "qwen3.8-27b": 1}
+{"case": "X05", "nct_id": "NCT06268665", "claude-opus-5.5": 0, "gpt-oss-120b": 2, "qwen3.8-27b": 1}
+{"case": "X06", "nct_id": "NCT05796973", "claude-opus-5.5": 2, "gpt-oss-120b": 1, "qwen3.8-27b": 1}
+{"case": "X07", "nct_id": "NCT05269381", "claude-opus-5.5": 0, "gpt-oss-120b": 1, "qwen3.8-27b": 0}
