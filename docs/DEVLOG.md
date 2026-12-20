@@ -2,6 +2,21 @@
 
 One entry per working session, newest first.
 
+## 2026-12-19 evening to 20 (Stage 3, in progress)
+
+- Did:
+  - Replaced the owner's blind label check with an AI label check (`eval/labels/ai_check.py`), at the owner's request: gpt-oss-120b and Qwen 3.8 27B graded all 70 blind pairs, and Gemma 4 has 37 so far. Reviewed the 12 pairs where both models disagreed with Claude: one label corrected (X06, 2 → 1), the subtype-as-setting rule clarified in the guide. Results in EVAL_REPORT Section 4. Committed 5ee97e3.
+  - Finished embedding the benchmark index: all 375,580 trials, about 4.4 GB, at 02:35 on 20 Dec.
+  - Started the keyword baseline (resumed at topic 7) and the fixed-RAG benchmark runs, 2021 then 2022.
+  - Wrote `docs/ARCHITECTURE.md` (system architecture, RAG pipeline step by step, generative AI use, the planned agent, user flow, deployment, evaluation). The plan had it due in Stage 2; it was written late.
+  - Restructured `docs/PLAN.md` (v1.3): status board, one layout per stage, Stage 5 split into reranker, tools, loop and ablation. Then checked the work so far against the plan and fixed the gaps: this log, the changelog, who made the labels, the architecture doc's late date, and an estimated-cost field in benchmark results. Committed 171bb87 and this.
+- Learned:
+  - The AI labellers agree with Claude on eligible-or-not about as well as with each other (kappa 0.65-0.73); most exact-grade disagreement is one boundary, a trial for a subtype the patient doesn't have.
+  - Gemma 4 on the free Gemini API often answers "high demand" (HTTP 503) for long stretches; the checker now waits and retries. Groq's 200K-tokens-a-day limit needed the same treatment.
+  - Alone, the keyword baseline takes about 2-4 minutes a topic, not the 4-12 it took next to embedding.
+- Blocked on: nothing; benchmark runs in progress.
+- Next: score keyword and RAG on both years, the exclusion check (after the owner's go-ahead), Gemma's last rows, EVAL_REPORT Section 6, checkpoint note and `v0.3-eval`.
+
 ## 2026-12-18 to 19 (Stage 3, in progress)
 
 - Did:

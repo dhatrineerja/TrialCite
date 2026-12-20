@@ -338,7 +338,7 @@ Stage 3 has two parts: **3a**, our own fictional set, which is done; and **3b**,
 - [x] Write 30-50 fictional patient cases covering easy, borderline and tricky cases (missing details, synonyms such as "heart attack" vs "myocardial infarction", exclusion traps).
   - *41 cases in `eval/datasets/own_v1/cases.jsonl`.*
 - [x] Label relevant trials per case, and label a sample of per-criterion verdicts by hand. Write the labelling guide in `eval/labels/GUIDE.md`.
-  - *702 labelled pairs (269 eligible, 90 excluded, 343 not relevant).*
+  - *702 labelled pairs (269 eligible, 90 excluded, 343 not relevant) and 2,183 per-rule labels. **Not by hand:** Claude Opus 5.5 made the labels, reading each trial's full eligibility text; the owner did not label. [EVAL_REPORT.md, Section 4](EVAL_REPORT.md) says so.*
 - [x] Check the labels with a second labeller and report agreement.
   - *No second person labelled. Instead, three AI labellers from other model families graded 70 blind pairs (`eval/labels/ai_check.py`); agreement and its limits are in [EVAL_REPORT.md, Section 4](EVAL_REPORT.md). Gemma 4 is still finishing.*
 - [x] Filter-only baseline: structured filters plus keyword search, no LLM.
@@ -371,6 +371,8 @@ Stage 3 has two parts: **3a**, our own fictional set, which is done; and **3b**,
   - Retrieval: count grade 2 (eligible) as relevant. Report a second figure that also counts grade 1 (excluded) as relevant.
   - Exclusion checking: for trials graded 1, check whether the matcher marks at least one exclusion rule against the patient. This tests the "reads the eligibility text" claim directly (`eval/benchmark/exclusion.py`, written, not yet run).
 - [ ] Budget LLM calls. Per-criterion checks on 50+ topics × top-k trials use a lot of free quota. Cache every LLM call and cap k (for example, k = 10 for the criterion stage). Put the call count and estimated cost in the results file.
+  - *Retrieval runs: 1 parse call per topic (125 in all), cached; call count, tokens and estimated cost ($0, free tiers) go in each results file. The exclusion check (up to 6 verdict calls per topic, about 750) still needs the owner's go-ahead.*
+- [ ] Optional: report variance by running the LLM steps 3 times on a subset (Section 7.4). Not done yet.
 
 *Runs*
 
@@ -685,7 +687,7 @@ Each decision is recorded as `docs/adr/NNNN-title.md` (template in [Appendix B](
 |---|---|---|
 | README.md | 0 | Every stage; final in 8 |
 | docs/PLAN.md | 0 | When scope or status changes |
-| docs/ARCHITECTURE.md | 3 | 4, 5, 6 |
+| docs/ARCHITECTURE.md | 2 (written late, on 20 Dec 2026 in Stage 3) | 4, 5, 6 |
 | docs/PITCH.md | 0 | 8, with real numbers |
 | docs/DATA.md | 0 | 1, 3, 4, 7 |
 | docs/SAFETY.md | 0 | 6 |

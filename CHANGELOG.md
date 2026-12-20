@@ -4,8 +4,12 @@
 
 - Own evaluation set: 41 fictional cases, labelling guide, 702 trial labels and 2,183 per-rule labels (a seeded half of the verdict sample).
 - Own-set results for the filter-only baseline and fixed RAG, per-rule verdict scores, and a first draft of `docs/EVAL_REPORT.md`.
-- Benchmark index from the 27 April 2021 snapshot in local Docker Postgres (ADR-0010 option A): 375,580 trials, every judged ID present. Embedding and the benchmark runs are still going.
-- Search can turn off the recruiting-only filter (for the benchmark); offline LLM chain for benchmark runs; `ir-measures` scoring.
+- Benchmark index from the 27 April 2021 snapshot in local Docker Postgres (ADR-0010 option A): 375,580 trials, every judged ID present, all embedded (about 4.4 GB). The keyword and fixed-RAG benchmark runs are still going.
+- Search can turn off the recruiting-only filter (for the benchmark); offline LLM chain for benchmark runs; `ir-measures` scoring; benchmark results record call counts, tokens and estimated cost.
+- AI label check (`eval/labels/ai_check.py`): models from other families grade 70 blind pairs; agreement reported in `docs/EVAL_REPORT.md` Section 4, and one label corrected after review. The labels are Claude's, not hand-made, and the report says so.
+- `python -m eval own | bench` and a Makefile to reproduce each run; `eval.benchmark.exclusion` for the exclusion check (not yet run).
+- `docs/ARCHITECTURE.md`: system design, RAG pipeline, planned agent and user flow, with diagrams.
+- `docs/PLAN.md` v1.3: restructured, with a status board and Stage 5 split into steps.
 
 ## v0.2-rag (18 Dec 2026)
 

@@ -183,6 +183,9 @@ def main(argv: list[str] | None = None) -> int:
         "llm_models": sorted({c["model"] for c in calls}),
         "input_tokens": sum(c["input_tokens"] or 0 for c in calls if not c["cached"]),
         "output_tokens": sum(c["output_tokens"] or 0 for c in calls if not c["cached"]),
+        # Every model in the offline chain is on a free tier (ADR-0012).
+        "estimated_cost_usd": 0.0,
+        "cost_basis": "free tiers (Gemini API, Gemma 4 / Flash Lite); no paid calls",
     }
     path = args.out / f"{stem}-{datetime.now(UTC):%Y-%m-%d}.json"
     path.write_text(json.dumps(summary, indent=1) + "\n", encoding="utf-8")
