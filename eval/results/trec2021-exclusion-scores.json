@@ -2,26 +2,26 @@
  "benchmark": "TREC CT 2021",
  "index": "bench_2021",
  "grade 1 (excluded)": {
-  "trials": 77,
-  "flagged_conflict": 0.6104,
-  "an_exclusion_rule_met": 0.3247,
+  "trials": 86,
+  "flagged_conflict": 0.6279,
+  "an_exclusion_rule_met": 0.3256,
   "status": {
-   "conflict": 47,
-   "possible match": 30
+   "conflict": 54,
+   "possible match": 32
   }
  },
  "grade 2 (eligible)": {
-  "trials": 100,
-  "flagged_conflict": 0.32,
-  "an_exclusion_rule_met": 0.11,
+  "trials": 113,
+  "flagged_conflict": 0.3097,
+  "an_exclusion_rule_met": 0.115,
   "status": {
-   "possible match": 68,
-   "conflict": 32
+   "possible match": 78,
+   "conflict": 35
   }
  },
  "errors": 1,
  "models": {
-  "gemini/gemini-3.5-flash-lite": 176,
+  "gemini/gemini-3.5-flash-lite": 198,
   "gemini/gemma-4-31b-it": 2
  }
 }

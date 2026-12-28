@@ -1,6 +1,6 @@
 # TrialCite evaluation report
 
-**Version:** draft 2 (Stage 3), 21 December 2026. Own set final; benchmark retrieval final; the exclusion check and the raw-text keyword baseline are still running (Section 6.5). Every figure names its results file.
+**Version:** draft 3 (Stage 3), 28 December 2026. All own-set and benchmark runs are finished; the third AI labeller has done 54 of 70 pairs (Section 4). Every figure names its results file.
 
 **What this is not:** clinical validation. The cases are invented, the labels come from one labeller (so far), and the benchmark is a research test set.
 
@@ -14,10 +14,10 @@
 | Own set, excluded trials in top 10 | **0.090** | 0.178 |
 | LLM calls per case (search only) | 0 | 1 |
 | Latency per case, p50 / p95 | 8.8 s / 12.9 s | 5.9 s / 7.6 s |
-| TREC 2021 (dev), nDCG@10 / P@10 | keyword on the parsed query: 0.121 / 0.089 | **0.299 / 0.213** |
+| TREC 2021 (dev), nDCG@10 / P@10 | keyword on the raw topic: 0.008 / 0.004; on the parsed query: 0.121 / 0.089 | **0.299 / 0.213** |
 | TREC 2022 (test), nDCG@10 / P@10 | keyword on the parsed query: 0.133 / 0.104 | **0.346 / 0.274** (6th-best of 11 teams in 2022: 0.453 / 0.322; ours is a floor, Section 6.3) |
 | Per-rule verdicts: error when answering, citation faithfulness | n/a | 0.288, 0.790 (Section 7) |
-| Excluded trials flagged as conflict | n/a | own set 14 of 28 (0.50); TREC 2021 47 of 77 so far (0.61) |
+| Excluded trials flagged as conflict | n/a | own set 14 of 28 (0.50); TREC 2021 54 of 86 (0.63) |
 
 RAG finds more of the eligible trials and ranks them higher. It also brings more trials that the patient is clearly ruled out of: about 1.8 of its top 10 per case, against 0.9 for the baseline. That is the price of matching on meaning: those trials are about the right disease, which is why the per-rule check that follows search exists. Section 7 measures how well that check catches them.
 
@@ -48,8 +48,11 @@ Both own-set runs used the live index (2,453 recruiting breast cancer trials) on
   | Claude vs gpt-oss-120b (OpenAI) | 0.64, 0.47 | 0.83, 0.65 |
   | Claude vs Qwen 3.8 27B (Alibaba) | 0.69, 0.54 | 0.87, 0.73 |
   | gpt-oss-120b vs Qwen 3.8 27B | 0.73, 0.59 | 0.84, 0.67 |
+  | Claude vs Gemma 4 31B (Google), **54 rows** | 0.83, 0.73 | 0.94, 0.88 |
+  | gpt-oss-120b vs Gemma 4 31B, 54 rows | 0.72, 0.60 | 0.91, 0.81 |
+  | Qwen 3.8 27B vs Gemma 4 31B, 54 rows | 0.69, 0.54 | 0.89, 0.76 |
 
-  A third labeller, Gemma 4 31B (Google), was still blocked by Google's capacity limits at the time of writing (11 of 70); it is added when it finishes.
+  Gemma had graded 54 of the 70 pairs by 28 Dec 2026, held up by Google's capacity limits. Its rows are not directly comparable with the 70-row ones, because they cover only part of the sample. The two paragraphs below were written from the two complete labellers; Gemma's disagreements have not been reviewed one by one.
 
   What it shows: on **eligible or not**, the line P@10 and recall use, Claude agrees with each model about as well as the two models agree with each other (kappa 0.65-0.73, "substantial"). On the **exact grade**, agreement is moderate, and almost all of the gap is one boundary: Claude graded 30 of the 70 pairs not relevant, the models 14 and 20, giving "excluded" instead. Most of those are trials for a receptor subtype the patient doesn't have (a triple-negative trial for a HER2-positive patient). Claude followed TREC, where a trial for a condition the patient doesn't have is not relevant; the guide's wording ("about this patient's situation") allowed both readings, so it was clarified afterwards (GUIDE.md 3.1). This boundary moves NDCG and excluded@10, not P@10 or recall.
 
@@ -110,7 +113,7 @@ Three systems:
 | **Keyword on the parsed query** (`keyword-query`) | The same query, age and sex that the RAG run parsed, reused from its progress file | Keyword search only, top 100 | 0 new |
 | **Keyword on the raw topic** (`keyword`) | The whole topic paragraph, no age or sex filter | Keyword search only, top 100 | 0 |
 
-The first two differ only in the ranker, so their gap is what vector search and fusion add. The third is the "no AI at all" baseline. It is slow at this size (one long OR query over 375k trials takes 10 to 40 minutes a topic on the laptop), so it runs on 2021 only, and its result is added when it finishes (Section 6.5).
+The first two differ only in the ranker, so their gap is what vector search and fusion add. The third is the "no AI at all" baseline. It is slow at this size (one long OR query over 375k trials took a median of 8.7 minutes a topic on the laptop, and over 2 hours at worst), so it was run on 2021 only (Section 6.5).
 
 ### 6.2 Results
 
@@ -120,17 +123,18 @@ TREC grades: 2 = eligible, 1 = excluded, 0 = not relevant. nDCG@10 uses the grad
 |---|---|---|---|---|---|---|---|---|
 | RAG, 2021 (dev) | 75 | **0.299** | **0.213** | **0.355** | **0.160** | **0.215** | 0.421 | 1.4 |
 | Keyword on parsed query, 2021 | 75 | 0.121 | 0.089 | 0.161 | 0.083 | 0.141 | 0.199 | 0.7 |
+| Keyword on raw topic, 2021 | 75 | 0.008 | 0.004 | 0.011 | 0.004 | 0.009 | 0.019 | 0.1 |
 | RAG, 2022 (test) | 50 | **0.346** | **0.274** | **0.394** | 0.182 | 0.260 | 0.532 | 1.2 |
 | Keyword on parsed query, 2022 | 50 | 0.133 | 0.104 | 0.160 | 0.069 | 0.134 | 0.246 | 0.6 |
 
-Files: `eval/results/trec2021-rag-2026-12-21.json`, `trec2021-keyword-query-2026-12-21.json`, `trec2022-rag-2026-12-21.json`, `trec2022-keyword-query-2026-12-21.json`, with the `.run` files beside them. Recall counts eligible trials only.
+Files: `eval/results/trec2021-rag-2026-12-21.json`, `trec2021-keyword-query-2026-12-21.json`, `trec2021-keyword-2026-12-28.json`, `trec2022-rag-2026-12-21.json`, `trec2022-keyword-query-2026-12-21.json`, with the `.run` files beside them. Recall counts eligible trials only.
 
 What it shows:
 
 - **Vector search more than doubles the keyword ranker on the same query**, on both years (2021: nDCG@10 0.30 vs 0.12, P@10 0.21 vs 0.09; 2022: 0.35 vs 0.13, 0.27 vs 0.10). Patients' wording rarely matches trial wording word for word; vectors close that gap, as on the own set's synonym cases.
 - **Like on the own set, RAG brings more excluded trials** (1.2 to 1.4 per top 10 against 0.6 to 0.7): trials about the right disease that a rule rules the patient out of. That is what the verdict step is for (Section 6.4).
 - **Judged@10 is low** (0.42 and 0.53): about half of RAG's top 10 was never judged by TREC, because the system did not exist when the pool was built. Those count as not relevant, so every figure here is a **floor**.
-- **Recall@100 is unequal**: RAG returns fewer than 100 trials for most topics (the union of two top-50 lists), the keyword run always 100.
+- **Recall@100 is unequal**: RAG returns fewer than 100 trials for most topics (the union of two top-50 lists), the keyword runs almost always 100.
 
 ### 6.3 Against published results (2022 only)
 
@@ -155,19 +159,26 @@ Fair reading: TrialCite's fixed retrieval is below the middle of the 2022 field,
 
 `python -m eval.benchmark.exclusion --year 2021` takes up to 3 trials graded excluded and 3 graded eligible from each topic's RAG top 10 (200 in all) and runs the per-trial verdict step on them with the offline chain. A trial "flagged" means status "conflict": at least one rule cited as failed.
 
-**Status: 178 of 200 done** (topics 1 to 67; the run stopped when the laptop shut down on 22 Dec 2026). Google's free Gemini API answered "busy" for hours at a time, and the run waits 5 minutes after each refusal. One answer was not valid JSON and counts as a possible match. Figures so far (`eval/results/trec2021-exclusion-scores.json`):
+**Status: done** (28 Dec 2026, all 200 trials). One answer (a trial graded excluded) was not valid JSON and is left out, so 199 are scored. Figures (`eval/results/trec2021-exclusion-scores.json`):
 
 | TREC grade | Trials | Flagged conflict | An exclusion rule cited as met |
 |---|---|---|---|
-| 1, excluded (should be flagged) | 77 | **0.61** (47) | 0.32 |
-| 2, eligible (should not be) | 100 | 0.32 (32) | 0.11 |
+| 1, excluded (should be flagged) | 86 | **0.63** (54) | 0.33 |
+| 2, eligible (should not be) | 113 | 0.31 (35) | 0.12 |
 
-The verdict step catches about 60% of the excluded trials that search lets through, but also flags almost a third of the eligible ones. On the own set the figures were 0.50 and 0.13 (Section 7). The TREC topics are longer and state more facts, which may explain why both are higher; the samples are small. 176 of the 178 verdicts came from Gemini 3.5 Flash Lite, because Gemma was busy. Final figures replace these when the run finishes.
+The verdict step catches about 63% of the excluded trials that search lets through, but also flags almost a third of the eligible ones. On the own set the figures were 0.50 and 0.13 (Section 7). The TREC topics are longer and state more facts, which may explain why both are higher; the samples are small. 198 of the 200 answers came from Gemini 3.5 Flash Lite, because Gemma was busy.
 
-### 6.5 Still running
+### 6.5 The no-AI baseline is weak, and why
 
-- **Exclusion check:** the other 100 trials.
-- **Keyword on the raw topic, 2021:** 41 of 75 topics when it stopped (laptop shut down, 22 Dec 2026); it resumes where it stopped. Early sign: on the first 17 topics it scored nDCG@10 0.008 against RAG's 0.207 on the same topics, because a paragraph-long OR query matches almost anything.
+Keyword search on the raw topic scored close to zero (nDCG@10 0.008). The cause is the ranker, not only the lack of AI. Its 750 top-10 places went to just 156 different trials, and one trial (NCT00021567) was in the top 10 for 58 of the 75 patients. Postgres's `ts_rank_cd`, as used here, gives rare words no extra weight and does not adjust for text length, so with a paragraph-long OR query, long trials full of common words win for almost every patient.
+
+What follows from that:
+
+- **Don't read 0.299 against 0.008 as "what AI adds".** A standard keyword ranker such as BM25, which does weigh rare words and length, would very likely score higher than ours. It was not tested.
+- The parsed-query run uses the same ranker, so the size of the gap to vector search in Section 6.2 also depends on it.
+- Only 2% of this run's top 10 was judged, so its score is a lower bound too.
+
+A BM25 baseline on the 2021 dev topics would be the fairer test, and is a candidate for Stage 5's ablation.
 
 ### 6.6 Models and cost
 
@@ -177,7 +188,7 @@ Parsing used Google's free API: for 2021 a mix of Gemma 4 31B and Gemini 3.5 Fla
 
 **Sample.** 3 trials at random from each case's RAG top 5 (123 pairs, 53 distinct trials, seed 20261218), judged by the live verdict step (`eval/results/own_v1-verdicts.jsonl`). Labelling every rule of all 123 pairs was too much for one labeller, so, as the guide allows, a seeded random **half** was labelled: 62 pairs, 2,183 rules (`eval/labels/own_v1/rule_sample.txt`, `rules.jsonl`). Groq's free tier rate-limited the run, so the verdicts come from a mix of models in the fallback chain: gpt-oss-120b 53 pairs, gpt-oss-20b 48, qwen3.8-27b 22. Results are for that mix, not one model. Scores: `eval/results/own_v1-rule-scores.json`.
 
-**Per rule** (labels: Claude, GUIDE.md Section 4; the owner's blind check is still to come):
+**Per rule** (labels: Claude, GUIDE.md Section 4; no second labeller has checked the per-rule labels):
 
 | | After citation check (what users see) | Model's raw claim |
 |---|---|---|
