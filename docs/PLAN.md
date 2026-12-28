@@ -8,7 +8,7 @@
 | **Project name** | TrialCite |
 | **Owner** | Dhatri Neerja |
 | **Plan version** | 1.3, 20 Dec 2026 (restructured: status board, one layout per stage, Stage 5 split into steps) |
-| **Status** | Stages 0-2 done; **Stage 3 (evaluation) in progress** |
+| **Status** | Stages 0-3 done; next is **Stage 4 (Kaggle GPU job)** |
 | **Companion documents** | [ARCHITECTURE.md](ARCHITECTURE.md) (system design, RAG pipeline, agent, user flow) · [EVAL_REPORT.md](EVAL_REPORT.md) · [PITCH.md](PITCH.md) |
 
 **Not medical advice.** TrialCite is a research project. It uses fictional patients only. It helps a doctor check trials faster and does not make decisions.
@@ -40,7 +40,7 @@
 | [0 Groundwork](#stage-0-groundwork) | Remove unknowns before writing pipeline code | ✅ Done | `v0.0-groundwork` | 18 Dec 2026 | Hosting works free on ZeroGPU (5/5 checks); 4 ADRs accepted; CI green |
 | [1 Data ingestion](#stage-1-data-ingestion) | A clean copy of recruiting trials | ✅ Done | `v0.1-data` | 18 Dec 2026 | 2,453 trials, 48,083 rules, 48 MB; offsets exact; idempotent |
 | [2 Fixed RAG pipeline](#stage-2-fixed-rag-pipeline) | Patient text in, cited verdicts out | ✅ Done | `v0.2-rag` | 18 Dec 2026 | Example query returns ranked trials; no uncited verdict (tested) |
-| [3 Evaluation](#stage-3-evaluation-set-and-baselines) | Measure before improving | 🔄 In progress | `v0.3-eval` | started 18 Dec 2026 | Own set: RAG P@10 0.439 vs filter-only 0.363. TREC 2022: RAG nDCG@10 0.346, P@10 0.274 (a floor; 6th of 11 teams 0.453 / 0.322) |
+| [3 Evaluation](#stage-3-evaluation-set-and-baselines) | Measure before improving | ✅ Done | `v0.3-eval` | 28 Dec 2026 | Own set: RAG P@10 0.439 vs filter-only 0.363. TREC 2022: RAG nDCG@10 0.346, P@10 0.274 (a floor; 6th of 11 teams 0.453 / 0.322) |
 | [4 Kaggle GPU job](#stage-4-kaggle-gpu-job) | Bulk rule extraction on free GPU | ⏳ Not started | `v0.4-extract` | | |
 | [5 Reranker and agent](#stage-5-reranker-and-limited-agent) | Smarter parts, only if they help | ⏳ Not started | `v0.5-agent` | | |
 | [6 Deployment](#stage-6-deployment) | Public demo on free tiers | ⏳ Not started | `v0.6-deploy` | | |
@@ -48,14 +48,14 @@
 | [8 Publish](#stage-8-publish-and-showcase) | Easy for anyone to verify | ⏳ Not started | `v1.0` | | |
 | [9 Widen scope](#stage-9-stretch-widen-the-scope) (stretch) | All cancer, then more areas | ⏳ Not started | `v1.1-oncology` | | |
 
-### What's next (Stage 3)
+### What's next (Stage 4)
 
-1. ~~Fixed RAG on TREC 2021 and 2022~~ done 21 Dec 2026, plus a keyword run on the same parsed query.
-2. ~~Write the benchmark results, with a fair comparison to published numbers~~ done ([EVAL_REPORT.md, Section 6](EVAL_REPORT.md)).
-3. ~~Exclusion check, 2021~~ done 28 Dec 2026: 54 of 86 excluded trials flagged (0.63), and 35 of 113 eligible ones wrongly flagged (0.31).
-4. ~~Keyword baseline on the raw topic, 2021 only~~ (too slow for both years; owner's decision 21 Dec 2026) done 28 Dec 2026: nDCG@10 0.008, a weak baseline ([why](EVAL_REPORT.md)).
-5. **Gemma label check:** 54 of 70 pairs, reported in [EVAL_REPORT.md, Section 4](EVAL_REPORT.md). The owner decides whether to wait for the rest.
-6. **Close the stage:** owner's go-ahead, then tag `v0.3-eval`. Checkpoint note: [checkpoints/stage-3.md](checkpoints/stage-3.md).
+1. **Kaggle notebook** that turns eligibility rules into structured fields (age, stage, biomarkers, prior treatments, performance status).
+2. **Check extraction quality** on a labelled sample, and report precision per field.
+3. **Use the fields in the matcher,** so filters check those rules first and fewer go to the live LLM.
+4. **Re-run the Stage 3 evaluation** and compare.
+
+Left over from Stage 3, not blocking: the last 13 Gemma label pairs, and the optional variance runs.
 
 ---
 
@@ -329,7 +329,7 @@ The pipeline's steps are drawn and explained in [ARCHITECTURE.md, Section 2](ARC
 
 ### Stage 3: Evaluation set and baselines
 
-**Goal:** Measure before improving. This is the stage that separates the project from existing demos. · **Depends on:** Checkpoint 2 · **Status:** 🔄 In progress since 18 Dec 2026
+**Goal:** Measure before improving. This is the stage that separates the project from existing demos. · **Depends on:** Checkpoint 2 · **Status:** ✅ Done, `v0.3-eval`, 28 Dec 2026
 
 Stage 3 has two parts: **3a**, our own fictional set, which is done; and **3b**, the public TREC benchmark, which needs its own index; its runs finished on 28 Dec 2026.
 
@@ -340,7 +340,7 @@ Stage 3 has two parts: **3a**, our own fictional set, which is done; and **3b**,
 - [x] Label relevant trials per case, and label a sample of per-criterion verdicts by hand. Write the labelling guide in `eval/labels/GUIDE.md`.
   - *702 labelled pairs (269 eligible, 90 excluded, 343 not relevant) and 2,183 per-rule labels. **Not by hand:** Claude Opus 5.5 made the labels, reading each trial's full eligibility text; the owner did not label. [EVAL_REPORT.md, Section 4](EVAL_REPORT.md) says so.*
 - [x] Check the labels with a second labeller and report agreement.
-  - *No second person labelled. Instead, three AI labellers from other model families graded 70 blind pairs (`eval/labels/ai_check.py`); agreement and its limits are in [EVAL_REPORT.md, Section 4](EVAL_REPORT.md). Gemma 4 has done 54 of the 70.*
+  - *No second person labelled. Instead, three AI labellers from other model families graded 70 blind pairs (`eval/labels/ai_check.py`); agreement and its limits are in [EVAL_REPORT.md, Section 4](EVAL_REPORT.md). Gemma 4 had done 57 of the 70 when the stage closed.*
 - [x] Filter-only baseline: structured filters plus keyword search, no LLM.
 - [x] Run filter-only and fixed RAG on the own set and save results files.
   - *`eval/results/own_v1-scores-2026-12-18.json`: P@10 0.363 (filter-only) vs 0.439 (fixed RAG).*
@@ -395,7 +395,7 @@ Stage 3 has two parts: **3a**, our own fictional set, which is done; and **3b**,
 - [x] Labelling guide and agreement check written (if a second person labels a subset, report agreement; if not, say so).
   - *Guide in `eval/labels/GUIDE.md`; AI label check reported, and the report says no human second labeller was used.*
 
-**Evidence:** `eval/results/*.json`, `docs/EVAL_REPORT.md` v1, labelling guide, the benchmark section in `docs/DATA.md`, ADR-0010, `docs/checkpoints/stage-3.md` (to write).
+**Evidence:** `eval/results/*.json`, `docs/EVAL_REPORT.md` v1, labelling guide, the benchmark section in `docs/DATA.md`, ADR-0010, [docs/checkpoints/stage-3.md](checkpoints/stage-3.md).
 
 ---
 
@@ -630,7 +630,7 @@ An estimate for part-time work (about 10-15 hours a week), with actual dates fil
 | 1 | 0 Groundwork | `v0.0-groundwork` | Done 18 Dec 2026 |
 | 2 | 1 Data ingestion | `v0.1-data` | Done 18 Dec 2026 |
 | 3-4 | 2 Fixed RAG pipeline | `v0.2-rag` | Done 18 Dec 2026 |
-| 5-6 | 3 Evaluation set and baselines | `v0.3-eval` | In progress |
+| 5-6 | 3 Evaluation set and baselines | `v0.3-eval` | Done 28 Dec 2026 |
 | 7 | 4 Kaggle GPU job | `v0.4-extract` | |
 | 8-9 | 5 Reranker and agent | `v0.5-agent` | |
 | 10 | 6 Deployment | `v0.6-deploy` | |

@@ -14,6 +14,7 @@
 {"case": "L01", "nct_id": "NCT04585750", "claude-opus-5.5": 2, "gpt-oss-120b": 2, "qwen3.8-27b": 1}
 {"case": "L03", "nct_id": "NCT05417308", "claude-opus-5.5": 0, "gpt-oss-120b": 2, "qwen3.8-27b": 2}
 {"case": "L04", "nct_id": "NCT06907095", "claude-opus-5.5": 0, "gpt-oss-120b": 1, "qwen3.8-27b": 0}
+{"case": "M02", "nct_id": "NCT04589468", "claude-opus-5.5": 1, "gpt-oss-120b": 1, "qwen3.8-27b": 1, "gemma-4-31b": 0}
 {"case": "M02", "nct_id": "NCT05417308", "claude-opus-5.5": 0, "gpt-oss-120b": 2, "qwen3.8-27b": 1}
 {"case": "M02", "nct_id": "NCT07757763", "claude-opus-5.5": 2, "gpt-oss-120b": 1, "qwen3.8-27b": 1}
 {"case": "M04", "nct_id": "NCT06324240", "claude-opus-5.5": 2, "gpt-oss-120b": 0, "qwen3.8-27b": 0}

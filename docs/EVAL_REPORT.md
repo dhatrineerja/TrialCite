@@ -1,6 +1,6 @@
 # TrialCite evaluation report
 
-**Version:** draft 3 (Stage 3), 28 December 2026. All own-set and benchmark runs are finished; the third AI labeller has done 54 of 70 pairs (Section 4). Every figure names its results file.
+**Version:** 1 (Stage 3, `v0.3-eval`), 28 December 2026. All own-set and benchmark runs are finished; the third AI labeller has done 57 of 70 pairs (Section 4). Every figure names its results file.
 
 **What this is not:** clinical validation. The cases are invented, the labels come from one labeller (so far), and the benchmark is a research test set.
 
@@ -48,11 +48,11 @@ Both own-set runs used the live index (2,453 recruiting breast cancer trials) on
   | Claude vs gpt-oss-120b (OpenAI) | 0.64, 0.47 | 0.83, 0.65 |
   | Claude vs Qwen 3.8 27B (Alibaba) | 0.69, 0.54 | 0.87, 0.73 |
   | gpt-oss-120b vs Qwen 3.8 27B | 0.73, 0.59 | 0.84, 0.67 |
-  | Claude vs Gemma 4 31B (Google), **54 rows** | 0.83, 0.73 | 0.94, 0.88 |
-  | gpt-oss-120b vs Gemma 4 31B, 54 rows | 0.72, 0.60 | 0.91, 0.81 |
-  | Qwen 3.8 27B vs Gemma 4 31B, 54 rows | 0.69, 0.54 | 0.89, 0.76 |
+  | Claude vs Gemma 4 31B (Google), **57 rows** | 0.82, 0.72 | 0.95, 0.89 |
+  | gpt-oss-120b vs Gemma 4 31B, 57 rows | 0.72, 0.59 | 0.91, 0.82 |
+  | Qwen 3.8 27B vs Gemma 4 31B, 57 rows | 0.68, 0.54 | 0.89, 0.77 |
 
-  Gemma had graded 54 of the 70 pairs by 28 Dec 2026, held up by Google's capacity limits. Its rows are not directly comparable with the 70-row ones, because they cover only part of the sample. The two paragraphs below were written from the two complete labellers; Gemma's disagreements have not been reviewed one by one.
+  Gemma had graded 57 of the 70 pairs by 28 Dec 2026, held up by Google's capacity limits. Its rows are not directly comparable with the 70-row ones, because they cover only part of the sample. The two paragraphs below were written from the two complete labellers; Gemma's disagreements have not been reviewed one by one.
 
   What it shows: on **eligible or not**, the line P@10 and recall use, Claude agrees with each model about as well as the two models agree with each other (kappa 0.65-0.73, "substantial"). On the **exact grade**, agreement is moderate, and almost all of the gap is one boundary: Claude graded 30 of the 70 pairs not relevant, the models 14 and 20, giving "excluded" instead. Most of those are trials for a receptor subtype the patient doesn't have (a triple-negative trial for a HER2-positive patient). Claude followed TREC, where a trial for a condition the patient doesn't have is not relevant; the guide's wording ("about this patient's situation") allowed both readings, so it was clarified afterwards (GUIDE.md 3.1). This boundary moves NDCG and excluded@10, not P@10 or recall.
 

@@ -2,16 +2,17 @@
 
 One entry per working session, newest first.
 
-## 2026-12-28 (Stage 3, in progress)
+## 2026-12-28 (Stage 3)
 
 - Did:
   - Restarted the three jobs that stopped when the laptop shut down on 22 Dec, and finished two: the exclusion check (54 of 86 excluded trials flagged, 35 of 113 eligible ones wrongly flagged, one unreadable answer left out) and the raw-text keyword baseline on 2021 (nDCG@10 0.008).
-  - Added Gemma's 54 of 70 label pairs to EVAL_REPORT Section 4: 94% agreement with Claude on eligible or not (kappa 0.88).
+  - Added Gemma's 57 of 70 label pairs to EVAL_REPORT Section 4: 95% agreement with Claude on eligible or not (kappa 0.89).
+  - Closed Stage 3 and tagged `v0.3-eval`, with the owner's go-ahead.
   - Kept the benchmark working files (TREC grades, topic text) out of git.
 - Learned:
   - The raw-text keyword baseline is weak because of its ranker: `ts_rank_cd` ignores word rarity and text length, so one trial was in the top 10 for 58 of 75 patients. BM25 would be a fairer baseline.
-- Blocked on: Google's busy free API (last 16 Gemma pairs).
-- Next: the owner decides whether to wait for Gemma or close Stage 3 and tag `v0.3-eval`.
+- Blocked on: nothing. The last 13 Gemma pairs wait on Google's busy free API, but don't hold anything up.
+- Next: Stage 4, extracting structured rule fields on Kaggle's free GPU.
 
 ## 2026-12-20 to 21 (Stage 3, in progress)
 

@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased (Stage 3, in progress)
+## v0.3-eval (28 Dec 2026)
+
+Stage 3 complete; see [docs/checkpoints/stage-3.md](docs/checkpoints/stage-3.md).
 
 - Own evaluation set: 41 fictional cases, labelling guide, 702 trial labels and 2,183 per-rule labels (a seeded half of the verdict sample).
 - Own-set results for the filter-only baseline and fixed RAG, per-rule verdict scores, and a first draft of `docs/EVAL_REPORT.md`.
@@ -10,7 +12,6 @@
 - Search can turn off the recruiting-only filter (for the benchmark); offline LLM chain for benchmark runs; `ir-measures` scoring; benchmark results record call counts, tokens and estimated cost.
 - AI label check (`eval/labels/ai_check.py`): models from other families grade 70 blind pairs; agreement reported in `docs/EVAL_REPORT.md` Section 4, and one label corrected after review. The labels are Claude's, not hand-made, and the report says so.
 - `python -m eval own | bench` and a Makefile to reproduce each run; `eval.benchmark.exclusion` for the exclusion check.
-- Stage 3 checkpoint note (draft): `docs/checkpoints/stage-3.md`.
 - `docs/ARCHITECTURE.md`: system design, RAG pipeline, planned agent and user flow, with diagrams.
 - `docs/PLAN.md` v1.3: restructured, with a status board and Stage 5 split into steps.
 

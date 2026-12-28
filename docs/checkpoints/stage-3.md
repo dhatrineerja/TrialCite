@@ -1,6 +1,6 @@
 # Stage 3 checkpoint: Evaluation set and baselines
 
-- Date / tag / commit: **draft**, 28 Dec 2026. All runs are finished. The stage closes, and `v0.3-eval` is tagged, when the owner agrees (see "Still open").
+- Date / tag / commit: 28 Dec 2026 / `v0.3-eval` / the commit this note is in. Closed with the owner's go-ahead.
 - Exit criteria (PLAN.md, Checkpoint 3):
 
   | Criterion | Result | Evidence |
@@ -27,8 +27,8 @@
   - **The laptop slept with the lid closed**, pausing jobs overnight; every job resumes where it stopped.
   - **A first draft of the 2022 comparison used the wrong P@10** (eligible or excluded); TREC's P@10 counts eligible only, and the report uses that.
   - **ARCHITECTURE.md was written late** (20 Dec, in this stage, not Stage 2), and the plan was restructured (v1.3).
-- Still open:
-  - Gemma 4 label check: 54 of 70 pairs (agrees with Claude on eligible-or-not in 94% of them). Owner to decide whether to wait.
+- Not finished when the stage closed:
+  - Gemma 4 label check: 57 of 70 pairs (agrees with Claude on eligible or not in 95% of them). The owner chose not to wait for the rest; they can be added to the report later.
   - Optional variance runs (not done).
 - Carried over to Stage 4 and 5:
   - Excluded trials still reach the top 10 (1.2 to 1.4 per topic on TREC); structured rule fields (Stage 4) and a reranker (Stage 5) target this.

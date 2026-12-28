@@ -4,7 +4,7 @@ How TrialCite is put together: the parts of the system, the RAG pipeline step by
 
 TrialCite finds recruiting clinical trials for a (fictional) patient description. It checks every eligibility rule of each trial it finds, and every verdict it shows quotes the rule and the patient text. It is a research project, not medical advice ([SAFETY.md](SAFETY.md)).
 
-**Status, 20 Dec 2026.** Stages 0 to 2 are built, and Stage 3 (evaluation) is in progress. The diagrams below show built parts with solid borders and planned parts with dashed borders. The stage that will add each planned part is given next to it ([PLAN.md](PLAN.md)).
+**Status, 28 Dec 2026.** Stages 0 to 3 are done. The diagrams below show built parts with solid borders and planned parts with dashed borders. The stage that will add each planned part is given next to it ([PLAN.md](PLAN.md)).
 
 | Part | Status | Where |
 |---|---|---|
@@ -13,7 +13,7 @@ TrialCite finds recruiting clinical trials for a (fictional) patient description
 | Fixed RAG pipeline | Built (Stage 2) | `matcher/pipeline.py` |
 | Citation check | Built (Stage 2) | `matcher/cite.py` |
 | LLM fallback chain | Built (Stage 2) | `matcher/llm.py` |
-| Evaluation: own set and TREC benchmark | In progress (Stage 3) | `eval/` |
+| Evaluation: own set and TREC benchmark | Built (Stage 3) | `eval/` |
 | Rule extraction on a free GPU (Kaggle) | Planned (Stage 4) | `extract/`, `notebooks/` |
 | Reranker and agent | Planned (Stage 5) | `retrieval/`, `agent/` |
 | API and website | Planned (Stage 6) | `api/`, `web/` |
@@ -309,7 +309,7 @@ Secrets live only in the GitHub, Vercel and Hugging Face secret settings, never 
 
 ---
 
-## 7. Evaluation (in progress, Stage 3)
+## 7. Evaluation (Stage 3)
 
 ```mermaid
 flowchart LR

@@ -10,11 +10,13 @@ Describe a fictional patient and get a shortlist of recruiting clinical trials. 
 
 ## Status
 
-🚧 **Stage 2 (first matching pipeline) built, 18 Dec 2026** ([checkpoint](docs/checkpoints/stage-2.md)): a command-line demo takes a fictional patient description and returns ranked recruiting breast cancer trials, with every met or not met call quoting both the trial rule and the patient description. Next: Stage 3, measuring it. No app yet. See the [build plan](docs/PLAN.md) for stages, checkpoints and how each result will be backed by evidence.
+🚧 **Stage 3 (evaluation) done, 28 Dec 2026** ([checkpoint](docs/checkpoints/stage-3.md)). A command-line demo takes a fictional patient description and returns ranked recruiting breast cancer trials, with every met or not met call quoting both the trial rule and the patient description. On our own 41 fictional cases, 44% of its top 10 trials were ones the patient could be eligible for, against 36% for filters and keyword search alone. On the public TREC 2022 benchmark it scored nDCG@10 0.346, below the leading systems of that year. The [evaluation report](docs/EVAL_REPORT.md) has the full results and their limits, including that the labels are AI-made and no clinician has checked them. Next: Stage 4, extracting structured rule fields on a free GPU. No app yet. See the [build plan](docs/PLAN.md) for stages, checkpoints and how each result will be backed by evidence.
 
 | Document | What it covers |
 |---|---|
 | [docs/PLAN.md](docs/PLAN.md) | Stages, checkpoints, evaluation protocol, risks |
+| [docs/EVAL_REPORT.md](docs/EVAL_REPORT.md) | Results, how they were measured, and their limits |
+| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | System design, RAG pipeline and user flow, with diagrams |
 | [docs/PITCH.md](docs/PITCH.md) | The project in two minutes |
 | [docs/DATA.md](docs/DATA.md) | Data sources, terms, provider limits and model licences, each with the date it was checked |
 | [docs/SAFETY.md](docs/SAFETY.md) | Fictional patients only, disclaimer wording, data handling |
