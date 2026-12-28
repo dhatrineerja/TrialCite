@@ -27,8 +27,8 @@ from typing import Any
 from eval.benchmark.run import BENCH, CACHE, load_qrels, load_topics
 
 SEED = 20261219
-WAITS = 10
-WAIT_S = 65
+WAITS = 144  # busy free API (HTTP 503) can last hours: wait up to ~12 h per trial
+WAIT_S = 300
 
 
 def sample(
@@ -135,7 +135,7 @@ def judge(args: argparse.Namespace, path: Path, done: set[tuple[str, str]]) -> i
                     if "per day" in str(e) or attempt == WAITS:
                         print(f"{topic} {nct}: no model available; stopping, re-run later.\n{e}")
                         return 1
-                    print(f"{topic} {nct}: rate limited, waiting {WAIT_S} s", flush=True)
+                    print(f"{topic} {nct}: busy or rate limited, waiting {WAIT_S} s", flush=True)
                     time.sleep(WAIT_S)
             assert v is not None
             row = {

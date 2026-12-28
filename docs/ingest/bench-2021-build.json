@@ -20,8 +20,8 @@
     ],
     "matches_expected": true,
     "rules": 4960463,
-    "trials_embedded": 0,
-    "database_bytes": 3289126579,
+    "trials_embedded": 375580,
+    "database_bytes": 4366595763,
     "judged_missing": {
       "2021": {
         "count": 0,
@@ -31,6 +31,21 @@
         "count": 0,
         "ids": []
       }
+    }
+  },
+  "embed": {
+    "date": "2026-12-19T21:05:44+00:00",
+    "trials_embedded": 352380,
+    "chunks_written": 415187,
+    "seconds": 37460,
+    "storage": {
+      "chunks": 444799,
+      "trials": 375580,
+      "chunks_per_trial": 1.18,
+      "table_total_bytes": 1077346304,
+      "vector_bytes": 685628980,
+      "text_bytes": 257764415,
+      "bytes_per_trial": 2868
     }
   }
 }

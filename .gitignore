@@ -24,3 +24,7 @@ data/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Benchmark working files: they hold TREC grades and parsed topic text (NIST data; ADR-0002)
+eval/results/trec*.progress.jsonl
+eval/results/trec*-exclusion.jsonl

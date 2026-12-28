@@ -2,6 +2,21 @@
 
 One entry per working session, newest first.
 
+## 2026-12-20 to 21 (Stage 3, in progress)
+
+- Did:
+  - Finished the fixed-RAG benchmark runs: TREC 2021 (dev) nDCG@10 0.299, P@10 0.213; TREC 2022 (test, run once) 0.346, 0.274.
+  - Added `--system keyword-query` to the benchmark runner: keyword search on the query and age/sex the RAG run already parsed, no new LLM calls. It isolates what vector search adds (nDCG@10 0.121 against RAG's 0.299 in 2021, 0.133 against 0.346 in 2022). The raw-text keyword run continues on 2021 only, at the owner's choice.
+  - Started the exclusion check on 2021 (200 trials from RAG's top 10s), at the owner's go-ahead: 178 done by 22 Dec, 47 of 77 excluded trials flagged as conflicts and 32 of 100 eligible ones.
+  - Compared 2022 with the published TREC 2022 results (overview, Table 4) and wrote EVAL_REPORT Section 6; drafted the Stage 3 checkpoint note.
+- Learned:
+  - Google's free Gemini API can refuse both offline models ("high demand") for hours. The RAG 2021 run failed at topic 50 on it; the runner and the exclusion check now wait 5 minutes between tries, for up to about 12 hours.
+  - The laptop sleeps with the lid closed even with a keep-awake script, so overnight jobs pause until it opens.
+  - TREC's P@10 counts eligible trials only; a first draft used eligible-or-excluded and was corrected before writing.
+  - About half of RAG's top 10 was never judged by TREC, so the benchmark numbers are lower bounds.
+- Blocked on: Google's busy free API (exclusion check, Gemma label check).
+- Next: finish the exclusion check, the raw-text keyword run and the Gemma check; put their final figures in the report; tag `v0.3-eval` when the owner agrees.
+
 ## 2026-12-19 evening to 20 (Stage 3, in progress)
 
 - Did:

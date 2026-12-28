@@ -1,6 +1,6 @@
 # TrialCite evaluation report
 
-**Version:** draft 1 (Stage 3), 18 December 2026. Numbers will change as the remaining runs finish; every figure names its results file.
+**Version:** draft 2 (Stage 3), 21 December 2026. Own set final; benchmark retrieval final; the exclusion check and the raw-text keyword baseline are still running (Section 6.5). Every figure names its results file.
 
 **What this is not:** clinical validation. The cases are invented, the labels come from one labeller (so far), and the benchmark is a research test set.
 
@@ -14,9 +14,10 @@
 | Own set, excluded trials in top 10 | **0.090** | 0.178 |
 | LLM calls per case (search only) | 0 | 1 |
 | Latency per case, p50 / p95 | 8.8 s / 12.9 s | 5.9 s / 7.6 s |
-| TREC 2021 (dev), 2022 (test) | pending | pending |
+| TREC 2021 (dev), nDCG@10 / P@10 | keyword on the parsed query: 0.121 / 0.089 | **0.299 / 0.213** |
+| TREC 2022 (test), nDCG@10 / P@10 | keyword on the parsed query: 0.133 / 0.104 | **0.346 / 0.274** (6th-best of 11 teams in 2022: 0.453 / 0.322; ours is a floor, Section 6.3) |
 | Per-rule verdicts: error when answering, citation faithfulness | n/a | 0.288, 0.790 (Section 7) |
-| Excluded trials flagged as conflict | n/a | 14 of 28 (0.50) |
+| Excluded trials flagged as conflict | n/a | own set 14 of 28 (0.50); TREC 2021 47 of 77 so far (0.61) |
 
 RAG finds more of the eligible trials and ranks them higher. It also brings more trials that the patient is clearly ruled out of: about 1.8 of its top 10 per case, against 0.9 for the baseline. That is the price of matching on meaning: those trials are about the right disease, which is why the per-rule check that follows search exists. Section 7 measures how well that check catches them.
 
@@ -25,8 +26,8 @@ RAG finds more of the eligible trials and ranks them higher. It also brings more
 | Set | Purpose | Size | Status |
 |---|---|---|---|
 | Own set v1 (`eval/datasets/own_v1/cases.jsonl`) | Realistic queries to the live product | 41 fictional cases: 10 easy, 8 synonym, 8 trap, 7 borderline, 4 missing details, 4 location | Frozen |
-| TREC Clinical Trials 2021 | Dev set (tuning allowed) | 75 topics, 35,832 judgements | Index built (375,580 trials); runs in progress (Section 6) |
-| TREC Clinical Trials 2022 | Held-out test (final numbers only) | 50 topics, 35,394 judgements | Same index |
+| TREC Clinical Trials 2021 | Dev set (tuning allowed) | 75 topics, 35,832 judgements | Index built (375,580 trials); retrieval runs done (Section 6) |
+| TREC Clinical Trials 2022 | Held-out test (final numbers only) | 50 topics, 35,394 judgements | Same index; run once |
 
 ## 3. Systems
 
@@ -95,13 +96,82 @@ Fields read correctly from the 41 descriptions: age 100%, sex 95.1%, city 100%, 
 
 ## 6. TREC benchmark
 
-**Status: index built; embedding and baseline runs in progress.** Per ADR-0010 (option A), the full 27 April 2021 snapshot is loaded into a local Postgres (`bench_2021`), with the same parser, rule splitter and embedding model as the live index: **375,580 trials** (the expected count), 0 parse failures, 4,960,463 rules, and every judged trial from both years present (DATA.md Section 15).
+### 6.1 Set-up
 
-The recruiting and location filters are off; the age and sex limits stay on. Runner: `python -m eval.benchmark.run --year 2021|2022 --system keyword|rag`. It scores with `ir_measures`: NDCG@10, P@10 and recall@10/50/100 with eligible as relevant, then P@10 and recall@50 with eligible or excluded as relevant, plus Judged@10. Results files record `index: bench_2021`, the design option, the filters that were off, and the split. 2021 is the dev split; 2022 is run once for final numbers.
+Per ADR-0010 (option A), the full 27 April 2021 snapshot is loaded into a local Postgres (`bench_2021`), with the same parser, rule splitter and embedding model as the live index: **375,580 trials** (the expected count), 0 parse failures, 4,960,463 rules, all embedded (20 Dec 2026), and every judged trial from both years present (DATA.md Section 15).
 
-The keyword baseline uses each whole topic (a paragraph of free text) as its query, which makes it slow at this size: about 4.5 minutes per topic alone and up to 12 minutes while embedding runs (DATA.md Section 15). Embedding the snapshot takes about 12 hours on the laptop CPU. RAG runs follow once it finishes.
+The recruiting and location filters are off; the age and sex limits stay on. Runner: `python -m eval.benchmark.run --year 2021|2022 --system keyword|keyword-query|rag`, scored with `ir_measures`. Results files record `index: bench_2021`, the design option, the filters that were off, the split, the query source, LLM calls, tokens and cost. 2021 is the dev split; 2022 was run once, for final numbers, with nothing tuned on it.
 
-**Exclusion check (planned).** `python -m eval.benchmark.exclusion --year 2021` takes up to 3 trials graded excluded and 3 graded eligible from each topic's RAG top 10, and runs the per-trial verdict step on them with the offline chain. It reports how often excluded trials are flagged "conflict" (the catch rate) and how often eligible ones are (false alarms).
+Three systems:
+
+| System | Query | Ranking | LLM calls |
+|---|---|---|---|
+| **RAG** (fixed pipeline, `v0.2-rag`) | The LLM parses each topic into age, sex and a short search query | Keyword top 50 + vector top 50, fused by RRF (so at most 100 results, often fewer when the two lists overlap) | 1 per topic (offline chain, ADR-0012) |
+| **Keyword on the parsed query** (`keyword-query`) | The same query, age and sex that the RAG run parsed, reused from its progress file | Keyword search only, top 100 | 0 new |
+| **Keyword on the raw topic** (`keyword`) | The whole topic paragraph, no age or sex filter | Keyword search only, top 100 | 0 |
+
+The first two differ only in the ranker, so their gap is what vector search and fusion add. The third is the "no AI at all" baseline. It is slow at this size (one long OR query over 375k trials takes 10 to 40 minutes a topic on the laptop), so it runs on 2021 only, and its result is added when it finishes (Section 6.5).
+
+### 6.2 Results
+
+TREC grades: 2 = eligible, 1 = excluded, 0 = not relevant. nDCG@10 uses the grades as gains (as the TREC overview does). **P@10 counts eligible only**, as TREC does; "P@10, eligible or excluded" is our second figure. Unjudged trials count as not relevant.
+
+| Run | Topics | nDCG@10 | P@10 | P@10, eligible or excluded | Recall@50 | Recall@100 | Judged@10 | Excluded in top 10 |
+|---|---|---|---|---|---|---|---|---|
+| RAG, 2021 (dev) | 75 | **0.299** | **0.213** | **0.355** | **0.160** | **0.215** | 0.421 | 1.4 |
+| Keyword on parsed query, 2021 | 75 | 0.121 | 0.089 | 0.161 | 0.083 | 0.141 | 0.199 | 0.7 |
+| RAG, 2022 (test) | 50 | **0.346** | **0.274** | **0.394** | 0.182 | 0.260 | 0.532 | 1.2 |
+| Keyword on parsed query, 2022 | 50 | 0.133 | 0.104 | 0.160 | 0.069 | 0.134 | 0.246 | 0.6 |
+
+Files: `eval/results/trec2021-rag-2026-12-21.json`, `trec2021-keyword-query-2026-12-21.json`, `trec2022-rag-2026-12-21.json`, `trec2022-keyword-query-2026-12-21.json`, with the `.run` files beside them. Recall counts eligible trials only.
+
+What it shows:
+
+- **Vector search more than doubles the keyword ranker on the same query**, on both years (2021: nDCG@10 0.30 vs 0.12, P@10 0.21 vs 0.09; 2022: 0.35 vs 0.13, 0.27 vs 0.10). Patients' wording rarely matches trial wording word for word; vectors close that gap, as on the own set's synonym cases.
+- **Like on the own set, RAG brings more excluded trials** (1.2 to 1.4 per top 10 against 0.6 to 0.7): trials about the right disease that a rule rules the patient out of. That is what the verdict step is for (Section 6.4).
+- **Judged@10 is low** (0.42 and 0.53): about half of RAG's top 10 was never judged by TREC, because the system did not exist when the pool was built. Those count as not relevant, so every figure here is a **floor**.
+- **Recall@100 is unequal**: RAG returns fewer than 100 trials for most topics (the union of two top-50 lists), the keyword run always 100.
+
+### 6.3 Against published results (2022 only)
+
+The TREC 2022 overview (Roberts et al., [Overview of the TREC 2022 Clinical Trials Track](https://trec.nist.gov/pubs/trec31/papers/Overview_trials.pdf), Table 4) lists the best run of each team. Its measures match ours (nDCG@10 with eligible 2, excluded 1; P@10 with eligible only):
+
+| | nDCG@10 | P@10 |
+|---|---|---|
+| Best team (h2oloo, query expansion plus monoT5 reranking) | 0.613 | 0.508 |
+| 2nd (DOSSIER) | 0.557 | 0.456 |
+| 6th of 11 teams (jbnu1) | 0.453 | 0.322 |
+| **TrialCite RAG** (no reranker, no tuning) | **0.346** | **0.274** |
+
+This is not a like-for-like ranking, and the gap is partly built in:
+
+- The official runs were **in the judging pool** (depth 40), so their top 10 was almost fully judged. Ours is about half judged; unjudged trials score 0. A pooled system with our ranking would score higher; how much higher is unknown.
+- The top runs rerank the candidates with neural models (monoT5, monoBERT and similar). TrialCite's fixed pipeline has no reranker (that is Stage 5).
+- One LLM parse per topic, from free models.
+
+Fair reading: TrialCite's fixed retrieval is below the middle of the 2022 field, as a lower bound. No 2021 comparison is given: the 2021 overview was not found on the TREC site (the trec30 proceedings index returned 404), so we report 2021 as our dev set only.
+
+### 6.4 Exclusion check (2021)
+
+`python -m eval.benchmark.exclusion --year 2021` takes up to 3 trials graded excluded and 3 graded eligible from each topic's RAG top 10 (200 in all) and runs the per-trial verdict step on them with the offline chain. A trial "flagged" means status "conflict": at least one rule cited as failed.
+
+**Status: 178 of 200 done** (topics 1 to 67; the run stopped when the laptop shut down on 22 Dec 2026). Google's free Gemini API answered "busy" for hours at a time, and the run waits 5 minutes after each refusal. One answer was not valid JSON and counts as a possible match. Figures so far (`eval/results/trec2021-exclusion-scores.json`):
+
+| TREC grade | Trials | Flagged conflict | An exclusion rule cited as met |
+|---|---|---|---|
+| 1, excluded (should be flagged) | 77 | **0.61** (47) | 0.32 |
+| 2, eligible (should not be) | 100 | 0.32 (32) | 0.11 |
+
+The verdict step catches about 60% of the excluded trials that search lets through, but also flags almost a third of the eligible ones. On the own set the figures were 0.50 and 0.13 (Section 7). The TREC topics are longer and state more facts, which may explain why both are higher; the samples are small. 176 of the 178 verdicts came from Gemini 3.5 Flash Lite, because Gemma was busy. Final figures replace these when the run finishes.
+
+### 6.5 Still running
+
+- **Exclusion check:** the other 100 trials.
+- **Keyword on the raw topic, 2021:** 41 of 75 topics when it stopped (laptop shut down, 22 Dec 2026); it resumes where it stopped. Early sign: on the first 17 topics it scored nDCG@10 0.008 against RAG's 0.207 on the same topics, because a paragraph-long OR query matches almost anything.
+
+### 6.6 Models and cost
+
+Parsing used Google's free API: for 2021 a mix of Gemma 4 31B and Gemini 3.5 Flash Lite (Gemma was often busy, and the chain falls back), for 2022 Flash Lite only. Which model parsed which topic was not recorded; the results file lists the models used. Calls: 125 parses (one per topic) and, for the exclusion check, one call per trial. Money: $0 (free tiers). Latency for a RAG topic (parse plus search on the laptop): p50 45 s / p95 257 s in 2021, 18 s / 78 s in 2022. The 2021 figure includes the laptop sharing the database with other runs.
 
 ## 7. Per-rule verdicts
 
@@ -165,7 +235,9 @@ The figures cover search only; the per-rule step adds one call per trial shown. 
 - 41 cases, one disease area. Category figures rest on 4 to 10 cases each.
 - The labels come from a language model, checked only against other language models (Section 4); no human or clinician has checked them.
 - Pool depth 10 from two systems: recall is relative to the pool.
-- Single run: no repeated runs for variance yet (PLAN 6.4).
+- Single run: no repeated runs for variance yet (PLAN 7.4).
+- Benchmark: TrialCite was not in the TREC judging pool, so about half its top 10 is unjudged and scored 0; benchmark figures are lower bounds (Section 6.3).
+- Benchmark parsing used a mix of free models, and which model parsed which 2021 topic was not recorded.
 
 ## 10. How to reproduce
 

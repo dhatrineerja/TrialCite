@@ -1,0 +1,39 @@
+{
+ "benchmark": "TREC CT 2021",
+ "system": "rag",
+ "index": "bench_2021",
+ "design": "ADR-0010 option A: full 2021-04-27 snapshot, local Docker Postgres",
+ "split": "dev",
+ "filters_off": [
+  "recruiting status",
+  "location"
+ ],
+ "topics": 75,
+ "depth": 100,
+ "date": "2026-12-21T12:22:05+00:00",
+ "git_sha": "c3540a1",
+ "measures": {
+  "R@50": 0.1278,
+  "P@10": 0.3547,
+  "P(rel=2)@10": 0.2133,
+  "R(rel=2)@100": 0.2146,
+  "Judged@10": 0.4213,
+  "R(rel=2)@50": 0.1596,
+  "R(rel=2)@10": 0.0599,
+  "nDCG@10": 0.2988
+ },
+ "excluded@10": 0.1413,
+ "latency_s": {
+  "p50": 45.22,
+  "p95": 257.27
+ },
+ "llm_calls_this_session": 26,
+ "llm_models": [
+  "gemini/gemini-3.5-flash-lite",
+  "gemini/gemma-4-31b-it"
+ ],
+ "input_tokens": 11469,
+ "output_tokens": 7413,
+ "estimated_cost_usd": 0.0,
+ "cost_basis": "free tiers (Gemini API, Gemma 4 / Flash Lite); no paid calls"
+}

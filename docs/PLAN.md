@@ -40,7 +40,7 @@
 | [0 Groundwork](#stage-0-groundwork) | Remove unknowns before writing pipeline code | ✅ Done | `v0.0-groundwork` | 18 Dec 2026 | Hosting works free on ZeroGPU (5/5 checks); 4 ADRs accepted; CI green |
 | [1 Data ingestion](#stage-1-data-ingestion) | A clean copy of recruiting trials | ✅ Done | `v0.1-data` | 18 Dec 2026 | 2,453 trials, 48,083 rules, 48 MB; offsets exact; idempotent |
 | [2 Fixed RAG pipeline](#stage-2-fixed-rag-pipeline) | Patient text in, cited verdicts out | ✅ Done | `v0.2-rag` | 18 Dec 2026 | Example query returns ranked trials; no uncited verdict (tested) |
-| [3 Evaluation](#stage-3-evaluation-set-and-baselines) | Measure before improving | 🔄 In progress | `v0.3-eval` | started 18 Dec 2026 | Own set: RAG P@10 0.439 vs filter-only 0.363; benchmark index built (375,580 trials) |
+| [3 Evaluation](#stage-3-evaluation-set-and-baselines) | Measure before improving | 🔄 In progress | `v0.3-eval` | started 18 Dec 2026 | Own set: RAG P@10 0.439 vs filter-only 0.363. TREC 2022: RAG nDCG@10 0.346, P@10 0.274 (a floor; 6th of 11 teams 0.453 / 0.322) |
 | [4 Kaggle GPU job](#stage-4-kaggle-gpu-job) | Bulk rule extraction on free GPU | ⏳ Not started | `v0.4-extract` | | |
 | [5 Reranker and agent](#stage-5-reranker-and-limited-agent) | Smarter parts, only if they help | ⏳ Not started | `v0.5-agent` | | |
 | [6 Deployment](#stage-6-deployment) | Public demo on free tiers | ⏳ Not started | `v0.6-deploy` | | |
@@ -50,12 +50,12 @@
 
 ### What's next (Stage 3)
 
-1. **Keyword baseline on TREC 2021 and 2022.** Running since 20 Dec 2026; no LLM calls.
-2. **Fixed RAG on TREC 2021, then 2022,** on the offline Gemma chain (ADR-0012). Budget the LLM calls first.
-3. **Exclusion check:** for trials TREC graded *excluded*, does the matcher mark at least one exclusion rule against the patient? (`eval/benchmark/exclusion.py`)
-4. **Finish the Gemma label check** and add it to [EVAL_REPORT.md, Section 4](EVAL_REPORT.md).
-5. **Write the benchmark results** into EVAL_REPORT.md, with a fair comparison to published numbers.
-6. **Close the stage:** checkpoint note, CHANGELOG, tag `v0.3-eval`.
+1. ~~Fixed RAG on TREC 2021 and 2022~~ done 21 Dec 2026, plus a keyword run on the same parsed query.
+2. ~~Write the benchmark results, with a fair comparison to published numbers~~ done ([EVAL_REPORT.md, Section 6](EVAL_REPORT.md)).
+3. **Exclusion check, 2021:** 178 of 200 trials done; slowed by Google's busy free API.
+4. **Keyword baseline on the raw topic, 2021 only** (too slow for both years; owner's decision 21 Dec 2026): 41 of 75 topics.
+5. **Finish the Gemma label check** (51 of 70) and add it to [EVAL_REPORT.md, Section 4](EVAL_REPORT.md).
+6. **Close the stage:** final figures in the report, CHANGELOG, tag `v0.3-eval`. Checkpoint note: [checkpoints/stage-3.md](checkpoints/stage-3.md).
 
 ---
 
@@ -366,27 +366,31 @@ Stage 3 has two parts: **3a**, our own fictional set, which is done; and **3b**,
 - [x] Turn off the filters that don't apply to the benchmark: location, and "recruiting only". TREC topics have no location, and the snapshot holds every status. Record which filters were off in each results file.
 - [x] Use the official TREC measures from the overview paper (NDCG@10, P@10) alongside recall@k, scored with `ir_measures`, so the numbers are comparable.
 - [x] Split the topics: the 2021 topics (75) are the dev set for tuning, and the 2022 topics (50) are held out for final results only (recorded in ADR-0010).
-- [ ] Turn TREC topics into the patient-input format the pipeline expects. Keep the original text, and log any parsing failures.
-- [ ] Map TREC grades onto the evaluation:
+- [x] Turn TREC topics into the patient-input format the pipeline expects. Keep the original text, and log any parsing failures.
+  - *The topic text goes in as is; the parsed fields and query for each topic are kept in `eval/results/trec{year}-rag.progress.jsonl`. No topic failed to parse (125 of 125).*
+- [x] Map TREC grades onto the evaluation:
   - Retrieval: count grade 2 (eligible) as relevant. Report a second figure that also counts grade 1 (excluded) as relevant.
-  - Exclusion checking: for trials graded 1, check whether the matcher marks at least one exclusion rule against the patient. This tests the "reads the eligibility text" claim directly (`eval/benchmark/exclusion.py`, written, not yet run).
-- [ ] Budget LLM calls. Per-criterion checks on 50+ topics × top-k trials use a lot of free quota. Cache every LLM call and cap k (for example, k = 10 for the criterion stage). Put the call count and estimated cost in the results file.
-  - *Retrieval runs: 1 parse call per topic (125 in all), cached; call count, tokens and estimated cost ($0, free tiers) go in each results file. The exclusion check (up to 6 verdict calls per topic, about 750) still needs the owner's go-ahead.*
-- [ ] Optional: report variance by running the LLM steps 3 times on a subset (Section 7.4). Not done yet.
+  - Exclusion checking: for trials graded 1, check whether the matcher marks at least one exclusion rule against the patient. This tests the "reads the eligibility text" claim directly (`eval/benchmark/exclusion.py`; running, 100 of 200 trials so far).
+- [x] Budget LLM calls. Per-criterion checks on 50+ topics × top-k trials use a lot of free quota. Cache every LLM call and cap k (for example, k = 10 for the criterion stage). Put the call count and estimated cost in the results file.
+  - *Retrieval runs: 1 parse call per topic (125 in all), cached; call count, tokens and estimated cost ($0, free tiers) go in each results file. The exclusion check was run on 2021 only (200 trials, one verdict call each), with the owner's go-ahead.*
+- [ ] Optional: report variance by running the LLM steps 3 times on a subset (Section 7.4, honesty rules). Not done yet.
 
 *Runs*
 
-- [ ] Keyword baseline on 2021 and 2022 (running since 20 Dec 2026).
-- [ ] Fixed RAG on 2021 and 2022, then the exclusion check.
+- [x] Keyword baseline on the RAG-parsed query, 2021 and 2022 (`--system keyword-query`, no new LLM calls).
+- [ ] Keyword baseline on the raw topic text, 2021 only (running; too slow at 375k trials to run both years).
+- [x] Fixed RAG on 2021 and 2022 (21 Dec 2026).
+- [ ] Exclusion check on 2021 (178 of 200).
 - [x] Add `make bench` (`python -m eval bench`), which runs download → build → run → score, so anyone can reproduce the benchmark from a clean machine.
 
 **Checkpoint 3** (tag `v0.3-eval`)
 
 - [ ] One command reproduces each baseline run on the own set and on the benchmark.
-  - *Own set done (`python -m eval own`); benchmark command written, waiting on the runs.*
+  - *Own set done (`python -m eval own`); benchmark: `python -m eval bench` wraps `python -m eval.benchmark.run`, which made every benchmark results file. Ticked when the raw-text keyword run finishes.*
 - [x] The benchmark index is built from the April 27, 2021 snapshot. Its trial count matches the expected corpus size (375,580 or 375,581), or the difference is explained.
 - [x] Every judged trial ID in both judgement files is found in the benchmark index, or the missing ones are listed.
 - [ ] Results files exist for filter-only and fixed RAG on both sets. Each file records `index: bench_2021`, the design option (A or B), the filters that were off, and the dev or test split.
+  - *Own set: both. Benchmark: RAG both years and keyword on the parsed query both years; the no-LLM raw-text keyword run is still going (2021 only, by the owner's decision).*
 - [x] ADR-0002 (terms) and ADR-0010 (benchmark index design) are accepted.
 - [x] Labelling guide and agreement check written (if a second person labels a subset, report agreement; if not, say so).
   - *Guide in `eval/labels/GUIDE.md`; AI label check reported, and the report says no human second labeller was used.*
