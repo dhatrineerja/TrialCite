@@ -12,6 +12,7 @@ import psycopg
 import pytest
 
 from db import store
+from db.facts import load_facts, rule_facts
 from ingest.criteria import split_criteria
 from ingest.parse import Trial, parse_study
 
@@ -147,3 +148,51 @@ def test_batch_mixes_new_changed_and_unchanged(conn: psycopg.Connection[Any]) ->
         "SELECT nct_id, count(*) FROM rules GROUP BY nct_id ORDER BY nct_id"
     ).fetchall()
     assert rules == [("NCT00000001", 3), ("NCT00000002", 1), ("NCT00000003", 3)]
+
+
+def extracted(rule_id: str, content_hash: str, **changes: Any) -> dict[str, Any]:
+    fact = {"field": "biomarker", "name": "HER2", "status": "low", "quote": "HER2 \\ low\t≥1"}
+    row = {
+        "rule_id": rule_id,
+        "content_hash": content_hash,
+        "version": 1,
+        "model": "m",
+        "facts": [fact],
+        "join": "any",
+        "complete": True,
+        "error": None,
+    }
+    return {**row, **changes}
+
+
+def test_rule_facts_load_reload_and_go_stale(conn: psycopg.Connection[Any]) -> None:
+    trial = make_trial()
+    load(conn, trial)
+    rules = split_criteria(trial.nct_id, trial.criteria_text)
+    first, second, third = (r.rule_id for r in rules)
+    rows = [
+        extracted(first, trial.content_hash),
+        extracted(second, "older text"),
+        extracted(third, trial.content_hash, error="answer was not a JSON object"),
+        extracted("NCT0-gone", trial.content_hash),
+    ]
+    want = {"rows": 4, "errors": 1, "stored": 1, "outdated": 2}
+    assert load_facts(conn, rows) == want
+    assert load_facts(conn, rows) == want  # loading again changes nothing
+    assert rule_facts(conn, [trial.nct_id], 1) == {
+        first: {"facts": rows[0]["facts"], "join": "any", "complete": True}
+    }
+    assert rule_facts(conn, [trial.nct_id], 2) == {}
+    # a changed trial loses its facts, so its rules go back to the LLM
+    load(conn, make_trial(criteria="Inclusion Criteria:\n1. LVEF <= 35%\n"))
+    assert rule_facts(conn, [trial.nct_id], 1) == {}
+
+
+def test_schema_upgrades_from_version_2(conn: psycopg.Connection[Any]) -> None:
+    load(conn, make_trial())
+    conn.execute("DROP TABLE rule_facts")
+    conn.execute("UPDATE schema_info SET version = 2")
+    store.apply_schema(conn)
+    row = conn.execute("SELECT (SELECT version FROM schema_info), count(*) FROM trials").fetchone()
+    assert row == (3, 1)
+    assert rule_facts(conn, ["NCT09999999"], 1) == {}

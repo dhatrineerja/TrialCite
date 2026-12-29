@@ -12,7 +12,15 @@ from ingest.parse import Trial
 
 UpsertResult = Literal["new", "changed", "unchanged"]
 
-TABLES = ("trials", "trial_areas", "locations", "rules", "ingest_runs", "trial_chunks")
+TABLES = (
+    "trials",
+    "trial_areas",
+    "locations",
+    "rules",
+    "ingest_runs",
+    "trial_chunks",
+    "rule_facts",
+)
 
 
 def connect(url: str) -> psycopg.Connection[Any]:

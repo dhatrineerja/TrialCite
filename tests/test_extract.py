@@ -7,7 +7,8 @@ import pytest
 
 from extract import job
 from extract.export import read_rows, write_rows
-from extract.fields import EXAMPLES, cues, parse
+from extract.fields import EXAMPLES, EXTRACT_VERSION, cues, parse
+from extract.load import read_results
 
 
 def answer(*facts: dict[str, Any], join: str = "all", complete: bool = True) -> str:
@@ -165,3 +166,20 @@ def test_kaggle_notebook_is_clean_and_compiles() -> None:
     for c in code:
         assert c["outputs"] == []
         compile("".join(c["source"]), "cell", "exec")
+
+
+def test_load_refuses_other_versions_and_mixed_models(tmp_path: Path) -> None:
+    path = tmp_path / "extracted.jsonl"
+
+    def write(*rows: dict[str, Any]) -> None:
+        path.write_text("".join(json.dumps(r) + "\n" for r in rows), encoding="utf-8")
+
+    good = {"version": EXTRACT_VERSION, "model": "a"}
+    write(good, good)
+    assert len(read_results(path)) == 2
+    write(good, {**good, "version": EXTRACT_VERSION + 1})
+    with pytest.raises(ValueError, match="versions"):
+        read_results(path)
+    write(good, {**good, "model": "b"})
+    with pytest.raises(ValueError, match="models"):
+        read_results(path)

@@ -2,9 +2,10 @@
 
 Version 1 (Stage 1): trials, areas, sites, rules, runs.
 Version 2 (Stage 2): trial_chunks with pgvector embeddings.
+Version 3 (Stage 4): rule_facts, the structured facts extracted from rules.
 """
 
-SCHEMA_VERSION = 2  # 2: trial_chunks (Stage 2)
+SCHEMA_VERSION = 3  # 3: rule_facts (Stage 4)
 
 SCHEMA = """
 CREATE EXTENSION IF NOT EXISTS vector;
@@ -102,5 +103,19 @@ CREATE TABLE IF NOT EXISTS trial_chunks (
     model       text NOT NULL,
     source_hash text NOT NULL,  -- trials.content_hash the chunk was built from
     PRIMARY KEY (nct_id, chunk_idx)
+);
+
+-- Stage 4: facts extracted from each rule, one row per extraction version.
+-- When a trial changes its rules are replaced, so its facts go too (cascade)
+-- and those rules are left to the LLM until they are extracted again.
+CREATE TABLE IF NOT EXISTS rule_facts (
+    rule_id   text NOT NULL REFERENCES rules (rule_id) ON DELETE CASCADE,
+    version   integer NOT NULL,  -- extract.fields.EXTRACT_VERSION
+    model     text NOT NULL,
+    facts     jsonb NOT NULL,
+    join_type text NOT NULL CHECK (join_type IN ('all', 'any')),
+    complete  boolean NOT NULL,
+    loaded_at timestamptz NOT NULL DEFAULT now(),
+    PRIMARY KEY (rule_id, version)
 );
 """

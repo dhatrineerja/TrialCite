@@ -409,8 +409,12 @@ Stage 3 has two parts: **3a**, our own fictional set, which is done; and **3b**,
   - *Notebook written (`notebooks/extract_rules_kaggle.ipynb`, logic in `extract/`), not yet run. It doesn't embed: Stage 2 already embedded every trial on CPU.*
 - [ ] Save checkpoints often, since sessions time out.
 - [ ] Load results into the index with a version number.
+  - *Loader written and tested (`python -m extract.load`, table `rule_facts`, schema version 3); nothing loaded yet.*
 - [ ] Check extraction quality on a hand-labelled sample of rules; report precision per field.
+  - *Sample of 150 rules labelled by Claude, not by hand, on 29 Dec 2026, before any model output (`eval/labels/extract_v1/`). Scorer: `eval/labels/extraction_score.py`.*
+  - *Found while labelling: "no prior chemotherapy **for advanced disease**" must not fail a patient who had chemotherapy earlier. A "not received" fact may only fail a patient when the facts cover the whole rule.*
 - [ ] Update the matcher so rules covered by structured fields are checked by filters first, and only the rest go to the live LLM.
+  - *The check itself is written and tested (`matcher/structured.py`), not wired in yet. The matcher makes one LLM call per trial, so calls fall only when code settles the whole trial, for example by finding a clear conflict.*
 - [ ] Re-run the evaluation; record the change in live LLM calls per query.
 - [ ] Record the extraction model and fields as ADR-0006.
 
