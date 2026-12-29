@@ -8,7 +8,7 @@
 | **Project name** | TrialCite |
 | **Owner** | Dhatri Neerja |
 | **Plan version** | 1.3, 20 Dec 2026 (restructured: status board, one layout per stage, Stage 5 split into steps) |
-| **Status** | Stages 0-3 done; next is **Stage 4 (Kaggle GPU job)** |
+| **Status** | Stages 0-3 done; **Stage 4 (Kaggle GPU job) in progress** |
 | **Companion documents** | [ARCHITECTURE.md](ARCHITECTURE.md) (system design, RAG pipeline, agent, user flow) · [EVAL_REPORT.md](EVAL_REPORT.md) · [PITCH.md](PITCH.md) |
 
 **Not medical advice.** TrialCite is a research project. It uses fictional patients only. It helps a doctor check trials faster and does not make decisions.
@@ -41,7 +41,7 @@
 | [1 Data ingestion](#stage-1-data-ingestion) | A clean copy of recruiting trials | ✅ Done | `v0.1-data` | 18 Dec 2026 | 2,453 trials, 48,083 rules, 48 MB; offsets exact; idempotent |
 | [2 Fixed RAG pipeline](#stage-2-fixed-rag-pipeline) | Patient text in, cited verdicts out | ✅ Done | `v0.2-rag` | 18 Dec 2026 | Example query returns ranked trials; no uncited verdict (tested) |
 | [3 Evaluation](#stage-3-evaluation-set-and-baselines) | Measure before improving | ✅ Done | `v0.3-eval` | 28 Dec 2026 | Own set: RAG P@10 0.439 vs filter-only 0.363. TREC 2022: RAG nDCG@10 0.346, P@10 0.274 (a floor; 6th of 11 teams 0.453 / 0.322) |
-| [4 Kaggle GPU job](#stage-4-kaggle-gpu-job) | Bulk rule extraction on free GPU | ⏳ Not started | `v0.4-extract` | | |
+| [4 Kaggle GPU job](#stage-4-kaggle-gpu-job) | Bulk rule extraction on free GPU | 🔄 In progress | `v0.4-extract` | started 29 Dec 2026 | |
 | [5 Reranker and agent](#stage-5-reranker-and-limited-agent) | Smarter parts, only if they help | ⏳ Not started | `v0.5-agent` | | |
 | [6 Deployment](#stage-6-deployment) | Public demo on free tiers | ⏳ Not started | `v0.6-deploy` | | |
 | [7 Operations](#stage-7-operations) | Keeps working without you | ⏳ Not started | `v0.7-ops` | | |
@@ -401,11 +401,12 @@ Stage 3 has two parts: **3a**, our own fictional set, which is done; and **3b**,
 
 ### Stage 4: Kaggle GPU job
 
-**Goal:** Use free GPU time for the bulk work so the live app stays on CPU. · **Depends on:** Checkpoint 3 · **Status:** ⏳ Not started
+**Goal:** Use free GPU time for the bulk work so the live app stays on CPU. · **Depends on:** Checkpoint 3 · **Status:** 🔄 In progress since 29 Dec 2026
 
 **Tasks**
 
 - [ ] Kaggle notebook that embeds all trials and runs an open LLM to turn eligibility rules into structured fields (minimum and maximum age, cancer stage, biomarkers, prior treatments required or excluded, performance status).
+  - *Notebook written (`notebooks/extract_rules_kaggle.ipynb`, logic in `extract/`), not yet run. It doesn't embed: Stage 2 already embedded every trial on CPU.*
 - [ ] Save checkpoints often, since sessions time out.
 - [ ] Load results into the index with a version number.
 - [ ] Check extraction quality on a hand-labelled sample of rules; report precision per field.
